@@ -1,710 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "games": [
-   {
-    "rank": 1,
-    "appid": "730",
-    "name": "Counter-Strike 2",
-    "current": 689641,
-    "peak_today": 1119032
-   },
-   {
-    "rank": 2,
-    "appid": "570",
-    "name": "Dota 2",
-    "current": 686738,
-    "peak_today": 999917
-   },
-   {
-    "rank": 3,
-    "appid": "578080",
-    "name": "PUBG: BATTLEGROUNDS",
-    "current": 383785,
-    "peak_today": 828497
-   },
-   {
-    "rank": 4,
-    "appid": "431960",
-    "name": "Wallpaper Engine",
-    "current": 90388,
-    "peak_today": 106207
-   },
-   {
-    "rank": 5,
-    "appid": "4262460",
-    "name": "ROB RUN",
-    "current": 168088,
-    "peak_today": 392900
-   },
-   {
-    "rank": 6,
-    "appid": "1422450",
-    "name": "Deadlock",
-    "current": 0,
-    "peak_today": 175917
-   },
-   {
-    "rank": 7,
-    "appid": "1172470",
-    "name": "Apex Legends™",
-    "current": 92369,
-    "peak_today": 214530
-   },
-   {
-    "rank": 8,
-    "appid": "2868840",
-    "name": "Slay the Spire 2",
-    "current": 71870,
-    "peak_today": 116432
-   },
-   {
-    "rank": 9,
-    "appid": "359550",
-    "name": "Tom Clancy's Rainbow Six Siege",
-    "current": 32965,
-    "peak_today": 84337
-   },
-   {
-    "rank": 10,
-    "appid": "1938090",
-    "name": "Call of Duty®",
-    "current": 61458,
-    "peak_today": 90191
-   },
-   {
-    "rank": 11,
-    "appid": "3240220",
-    "name": "Grand Theft Auto V Enhanced",
-    "current": 73648,
-    "peak_today": 108997
-   },
-   {
-    "rank": 12,
-    "appid": "236390",
-    "name": "War Thunder",
-    "current": 50389,
-    "peak_today": 69530
-   },
-   {
-    "rank": 13,
-    "appid": "1091500",
-    "name": "Cyberpunk 2077",
-    "current": 51483,
-    "peak_today": 74405
-   },
-   {
-    "rank": 14,
-    "appid": "1174180",
-    "name": "Red Dead Redemption 2",
-    "current": 53288,
-    "peak_today": 79335
-   },
-   {
-    "rank": 15,
-    "appid": "1973530",
-    "name": "Limbus Company",
-    "current": 56865,
-    "peak_today": 78626
-   },
-   {
-    "rank": 16,
-    "appid": "322170",
-    "name": "Geometry Dash",
-    "current": 26114,
-    "peak_today": 50740
-   },
-   {
-    "rank": 17,
-    "appid": "381210",
-    "name": "Dead by Daylight",
-    "current": 30346,
-    "peak_today": 50398
-   },
-   {
-    "rank": 18,
-    "appid": "2767030",
-    "name": "Marvel Rivals",
-    "current": 28864,
-    "peak_today": 57970
-   },
-   {
-    "rank": 19,
-    "appid": "2357570",
-    "name": "Overwatch®",
-    "current": 27151,
-    "peak_today": 51938
-   },
-   {
-    "rank": 20,
-    "appid": "230410",
-    "name": "Warframe",
-    "current": 42823,
-    "peak_today": 57841
-   },
-   {
-    "rank": 21,
-    "appid": "4115450",
-    "name": "Phantom Blade Zero",
-    "current": 46775,
-    "peak_today": 96618
-   },
-   {
-    "rank": 22,
-    "appid": "250900",
-    "name": "The Binding of Isaac: Rebirth",
-    "current": 27014,
-    "peak_today": 38014
-   },
-   {
-    "rank": 23,
-    "appid": "271590",
-    "name": "Grand Theft Auto V Legacy",
-    "current": 62329,
-    "peak_today": 78604
-   },
-   {
-    "rank": 24,
-    "appid": "413150",
-    "name": "Stardew Valley",
-    "current": 39610,
-    "peak_today": 67382
-   },
-   {
-    "rank": 25,
-    "appid": "252490",
-    "name": "Rust",
-    "current": 84211,
-    "peak_today": 130590
-   },
-   {
-    "rank": 26,
-    "appid": "440",
-    "name": "Team Fortress 2",
-    "current": 99661,
-    "peak_today": 110915
-   },
-   {
-    "rank": 27,
-    "appid": "4080220",
-    "name": "App 4080220",
-    "current": 29357,
-    "peak_today": 65846
-   },
-   {
-    "rank": 28,
-    "appid": "227300",
-    "name": "Euro Truck Simulator 2",
-    "current": 22971,
-    "peak_today": 43728
-   },
-   {
-    "rank": 29,
-    "appid": "105600",
-    "name": "Terraria",
-    "current": 21182,
-    "peak_today": 32348
-   },
-   {
-    "rank": 30,
-    "appid": "3393110",
-    "name": "AION 2",
-    "current": 76669,
-    "peak_today": 108291
-   },
-   {
-    "rank": 31,
-    "appid": "438100",
-    "name": "VRChat",
-    "current": 35844,
-    "peak_today": 54661
-   },
-   {
-    "rank": 32,
-    "appid": "2507950",
-    "name": "Delta Force",
-    "current": 56008,
-    "peak_today": 90432
-   },
-   {
-    "rank": 33,
-    "appid": "322330",
-    "name": "Don't Starve Together",
-    "current": 31383,
-    "peak_today": 50747
-   },
-   {
-    "rank": 34,
-    "appid": "2272360",
-    "name": "Warhammer 40,000: Dawn of War IV",
-    "current": 37112,
-    "peak_today": 69232
-   },
-   {
-    "rank": 35,
-    "appid": "2807960",
-    "name": "Battlefield™ 6",
-    "current": 15092,
-    "peak_today": 25884
-   },
-   {
-    "rank": 36,
-    "appid": "550",
-    "name": "Left 4 Dead 2",
-    "current": 13845,
-    "peak_today": 27057
-   },
-   {
-    "rank": 37,
-    "appid": "553850",
-    "name": "HELLDIVERS™ 2",
-    "current": 13275,
-    "peak_today": 24307
-   },
-   {
-    "rank": 38,
-    "appid": "3241660",
-    "name": "R.E.P.O.",
-    "current": 10188,
-    "peak_today": 27005
-   },
-   {
-    "rank": 39,
-    "appid": "1867240",
-    "name": "WARDOGS",
-    "current": 23573,
-    "peak_today": 46687
-   },
-   {
-    "rank": 40,
-    "appid": "960090",
-    "name": "Bloons TD 6",
-    "current": 10129,
-    "peak_today": 19244
-   },
-   {
-    "rank": 41,
-    "appid": "1086940",
-    "name": "Baldur's Gate 3",
-    "current": 21902,
-    "peak_today": 38499
-   },
-   {
-    "rank": 42,
-    "appid": "1808500",
-    "name": "ARC Raiders",
-    "current": 18709,
-    "peak_today": 39383
-   },
-   {
-    "rank": 43,
-    "appid": "394360",
-    "name": "Hearts of Iron IV",
-    "current": 27928,
-    "peak_today": 37644
-   },
-   {
-    "rank": 44,
-    "appid": "284160",
-    "name": "BeamNG.drive",
-    "current": 12961,
-    "peak_today": 23945
-   },
-   {
-    "rank": 45,
-    "appid": "252950",
-    "name": "Rocket League®",
-    "current": 7740,
-    "peak_today": 25367
-   },
-   {
-    "rank": 46,
-    "appid": "1203220",
-    "name": "NARAKA: BLADEPOINT",
-    "current": 34484,
-    "peak_today": 54220
-   },
-   {
-    "rank": 47,
-    "appid": "4348910",
-    "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-    "current": 34545,
-    "peak_today": 53477
-   },
-   {
-    "rank": 48,
-    "appid": "1449850",
-    "name": "Yu-Gi-Oh! Master Duel",
-    "current": 27550,
-    "peak_today": 15892
-   },
-   {
-    "rank": 49,
-    "appid": "108600",
-    "name": "Project Zomboid",
-    "current": 20607,
-    "peak_today": 31309
-   },
-   {
-    "rank": 50,
-    "appid": "4000",
-    "name": "Garry's Mod",
-    "current": 17835,
-    "peak_today": 27367
-   },
-   {
-    "rank": 51,
-    "appid": "3419430",
-    "name": "Bongo Cat",
-    "current": 177329,
-    "peak_today": 201607
-   },
-   {
-    "rank": 52,
-    "appid": "2483190",
-    "name": "Forza Horizon 6",
-    "current": 13492,
-    "peak_today": 25906
-   },
-   {
-    "rank": 53,
-    "appid": "489830",
-    "name": "The Elder Scrolls V: Skyrim Special Edition",
-    "current": 16309,
-    "peak_today": 29640
-   },
-   {
-    "rank": 54,
-    "appid": "1962700",
-    "name": "Subnautica 2",
-    "current": 11516,
-    "peak_today": 23770
-   },
-   {
-    "rank": 55,
-    "appid": "1665460",
-    "name": "eFootball™",
-    "current": 12885,
-    "peak_today": 22114
-   },
-   {
-    "rank": 56,
-    "appid": "1222670",
-    "name": "The Sims™ 4",
-    "current": 15841,
-    "peak_today": 26266
-   },
-   {
-    "rank": 57,
-    "appid": "4162040",
-    "name": "Zenless Zone Zero",
-    "current": 12519,
-    "peak_today": 19693
-   },
-   {
-    "rank": 58,
-    "appid": "1426210",
-    "name": "It Takes Two",
-    "current": 19156,
-    "peak_today": 51272
-   },
-   {
-    "rank": 59,
-    "appid": "1905180",
-    "name": "OBS Studio",
-    "current": 21539,
-    "peak_today": 30533
-   },
-   {
-    "rank": 60,
-    "appid": "3405690",
-    "name": "EA SPORTS FC™ 26",
-    "current": 12049,
-    "peak_today": 20511
-   },
-   {
-    "rank": 61,
-    "appid": "892970",
-    "name": "Valheim",
-    "current": 14334,
-    "peak_today": 35472
-   },
-   {
-    "rank": 62,
-    "appid": "4530370",
-    "name": "Football Manager 27",
-    "current": 36819,
-    "peak_today": 56936
-   },
-   {
-    "rank": 63,
-    "appid": "1245620",
-    "name": "ELDEN RING",
-    "current": 16995,
-    "peak_today": 25469
-   },
-   {
-    "rank": 64,
-    "appid": "292030",
-    "name": "The Witcher 3: Wild Hunt - Complete Edition",
-    "current": 14601,
-    "peak_today": 23893
-   },
-   {
-    "rank": 65,
-    "appid": "1364780",
-    "name": "Street Fighter™ 6",
-    "current": 16543,
-    "peak_today": 27983
-   },
-   {
-    "rank": 66,
-    "appid": "4126040",
-    "name": "Aniimo",
-    "current": 13476,
-    "peak_today": 18804
-   },
-   {
-    "rank": 67,
-    "appid": "1366800",
-    "name": "Crosshair X",
-    "current": 25303,
-    "peak_today": 40280
-   },
-   {
-    "rank": 68,
-    "appid": "289070",
-    "name": "Sid Meier’s Civilization® VI",
-    "current": 24515,
-    "peak_today": 32898
-   },
-   {
-    "rank": 69,
-    "appid": "291550",
-    "name": "Brawlhalla",
-    "current": 5178,
-    "peak_today": 12477
-   },
-   {
-    "rank": 70,
-    "appid": "3678970",
-    "name": "TBH: Task Bar Hero",
-    "current": 41890,
-    "peak_today": 64749
-   },
-   {
-    "rank": 71,
-    "appid": "1281930",
-    "name": "tModLoader",
-    "current": 15989,
-    "peak_today": 23830
-   },
-   {
-    "rank": 72,
-    "appid": "1030300",
-    "name": "Hollow Knight: Silksong",
-    "current": 11124,
-    "peak_today": 17033
-   },
-   {
-    "rank": 73,
-    "appid": "1142710",
-    "name": "Total War: WARHAMMER III",
-    "current": 16976,
-    "peak_today": 24432
-   },
-   {
-    "rank": 74,
-    "appid": "3513350",
-    "name": "Wuthering Waves",
-    "current": 5713,
-    "peak_today": 9223
-   },
-   {
-    "rank": 75,
-    "appid": "2183900",
-    "name": "Warhammer 40,000: Space Marine 2",
-    "current": 11044,
-    "peak_today": 17538
-   },
-   {
-    "rank": 76,
-    "appid": "244210",
-    "name": "Assetto Corsa",
-    "current": 6311,
-    "peak_today": 13637
-   },
-   {
-    "rank": 77,
-    "appid": "238960",
-    "name": "Path of Exile",
-    "current": 18827,
-    "peak_today": 31772
-   },
-   {
-    "rank": 78,
-    "appid": "221100",
-    "name": "DayZ",
-    "current": 21401,
-    "peak_today": 39294
-   },
-   {
-    "rank": 79,
-    "appid": "2300320",
-    "name": "Farming Simulator 25",
-    "current": 14823,
-    "peak_today": 34698
-   },
-   {
-    "rank": 80,
-    "appid": "3224770",
-    "name": "Umamusume: Pretty Derby",
-    "current": 6637,
-    "peak_today": 13812
-   },
-   {
-    "rank": 81,
-    "appid": "548430",
-    "name": "Deep Rock Galactic",
-    "current": 11619,
-    "peak_today": 25578
-   },
-   {
-    "rank": 82,
-    "appid": "294100",
-    "name": "RimWorld",
-    "current": 22915,
-    "peak_today": 28337
-   },
-   {
-    "rank": 83,
-    "appid": "1623730",
-    "name": "Palworld",
-    "current": 21055,
-    "peak_today": 30793
-   },
-   {
-    "rank": 84,
-    "appid": "714010",
-    "name": "Aimlabs",
-    "current": 5025,
-    "peak_today": 6081
-   },
-   {
-    "rank": 85,
-    "appid": "1942280",
-    "name": "Brotato",
-    "current": 12053,
-    "peak_today": 17548
-   },
-   {
-    "rank": 86,
-    "appid": "1203620",
-    "name": "Enshrouded",
-    "current": 12388,
-    "peak_today": 27683
-   },
-   {
-    "rank": 87,
-    "appid": "813780",
-    "name": "Age of Empires II: Definitive Edition",
-    "current": 12413,
-    "peak_today": 19507
-   },
-   {
-    "rank": 88,
-    "appid": "261550",
-    "name": "Mount & Blade II: Bannerlord",
-    "current": 18635,
-    "peak_today": 26254
-   },
-   {
-    "rank": 89,
-    "appid": "594650",
-    "name": "Hunt: Showdown 1896",
-    "current": 11163,
-    "peak_today": 23388
-   },
-   {
-    "rank": 90,
-    "appid": "3527290",
-    "name": "PEAK",
-    "current": 5117,
-    "peak_today": 13173
-   },
-   {
-    "rank": 91,
-    "appid": "2246340",
-    "name": "Monster Hunter Wilds",
-    "current": 13004,
-    "peak_today": 20832
-   },
-   {
-    "rank": 92,
-    "appid": "2073620",
-    "name": "Arena Breakout: Infinite",
-    "current": 13731,
-    "peak_today": 22743
-   },
-   {
-    "rank": 93,
-    "appid": "1329410",
-    "name": "App 1329410",
-    "current": 8051,
-    "peak_today": 12985
-   },
-   {
-    "rank": 94,
-    "appid": "1085660",
-    "name": "Destiny 2",
-    "current": 10328,
-    "peak_today": 20383
-   },
-   {
-    "rank": 95,
-    "appid": "739630",
-    "name": "Phasmophobia",
-    "current": 4217,
-    "peak_today": 11470
-   },
-   {
-    "rank": 96,
-    "appid": "552990",
-    "name": "World of Warships",
-    "current": 29706,
-    "peak_today": 17771
-   },
-   {
-    "rank": 97,
-    "appid": "2073850",
-    "name": "THE FINALS",
-    "current": 5411,
-    "peak_today": 13500
-   },
-   {
-    "rank": 98,
-    "appid": "3321460",
-    "name": "Crimson Desert Enhanced",
-    "current": 13950,
-    "peak_today": 20815
-   },
-   {
-    "rank": 99,
-    "appid": "1158310",
-    "name": "Crusader Kings III",
-    "current": 14546,
-    "peak_today": 19332
-   },
-   {
-    "rank": 100,
-    "appid": "251570",
-    "name": "7 Days to Die",
-    "current": 13792,
-    "peak_today": 22294
-   }
-  ]
- },
- {
   "date": "2026-12-05",
   "games": [
    {
@@ -4931,6 +4226,711 @@
     "name": "It Takes Two",
     "current": 8224,
     "peak_today": 31610
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "games": [
+   {
+    "rank": 1,
+    "appid": "730",
+    "name": "Counter-Strike 2",
+    "current": 740512,
+    "peak_today": 1140053
+   },
+   {
+    "rank": 2,
+    "appid": "570",
+    "name": "Dota 2",
+    "current": 575098,
+    "peak_today": 882344
+   },
+   {
+    "rank": 3,
+    "appid": "578080",
+    "name": "PUBG: BATTLEGROUNDS",
+    "current": 466216,
+    "peak_today": 872265
+   },
+   {
+    "rank": 4,
+    "appid": "431960",
+    "name": "Wallpaper Engine",
+    "current": 91624,
+    "peak_today": 104161
+   },
+   {
+    "rank": 5,
+    "appid": "4262460",
+    "name": "ROB RUN",
+    "current": 175152,
+    "peak_today": 401595
+   },
+   {
+    "rank": 6,
+    "appid": "1422450",
+    "name": "Deadlock",
+    "current": 0,
+    "peak_today": 199359
+   },
+   {
+    "rank": 7,
+    "appid": "1172470",
+    "name": "Apex Legends™",
+    "current": 101448,
+    "peak_today": 220937
+   },
+   {
+    "rank": 8,
+    "appid": "4150720",
+    "name": "Drunken Goddess Reflux",
+    "current": 70834,
+    "peak_today": 115332
+   },
+   {
+    "rank": 9,
+    "appid": "2868840",
+    "name": "Slay the Spire 2",
+    "current": 78296,
+    "peak_today": 115668
+   },
+   {
+    "rank": 10,
+    "appid": "230410",
+    "name": "Warframe",
+    "current": 82164,
+    "peak_today": 125283
+   },
+   {
+    "rank": 11,
+    "appid": "1973530",
+    "name": "Limbus Company",
+    "current": 76508,
+    "peak_today": 117823
+   },
+   {
+    "rank": 12,
+    "appid": "359550",
+    "name": "Tom Clancy's Rainbow Six Siege",
+    "current": 31699,
+    "peak_today": 76646
+   },
+   {
+    "rank": 13,
+    "appid": "236390",
+    "name": "War Thunder",
+    "current": 53145,
+    "peak_today": 75130
+   },
+   {
+    "rank": 14,
+    "appid": "1938090",
+    "name": "Call of Duty®",
+    "current": 52509,
+    "peak_today": 77649
+   },
+   {
+    "rank": 15,
+    "appid": "381210",
+    "name": "Dead by Daylight",
+    "current": 33266,
+    "peak_today": 56873
+   },
+   {
+    "rank": 16,
+    "appid": "2357570",
+    "name": "Overwatch®",
+    "current": 30247,
+    "peak_today": 59297
+   },
+   {
+    "rank": 17,
+    "appid": "3240220",
+    "name": "Grand Theft Auto V Enhanced",
+    "current": 71454,
+    "peak_today": 102432
+   },
+   {
+    "rank": 18,
+    "appid": "1091500",
+    "name": "Cyberpunk 2077",
+    "current": 45689,
+    "peak_today": 66350
+   },
+   {
+    "rank": 19,
+    "appid": "2767030",
+    "name": "Marvel Rivals",
+    "current": 12682,
+    "peak_today": 66093
+   },
+   {
+    "rank": 20,
+    "appid": "322170",
+    "name": "Geometry Dash",
+    "current": 25502,
+    "peak_today": 48863
+   },
+   {
+    "rank": 21,
+    "appid": "1174180",
+    "name": "Red Dead Redemption 2",
+    "current": 47974,
+    "peak_today": 69163
+   },
+   {
+    "rank": 22,
+    "appid": "553850",
+    "name": "HELLDIVERS™ 2",
+    "current": 24517,
+    "peak_today": 44713
+   },
+   {
+    "rank": 23,
+    "appid": "440",
+    "name": "Team Fortress 2",
+    "current": 91917,
+    "peak_today": 119006
+   },
+   {
+    "rank": 24,
+    "appid": "252490",
+    "name": "Rust",
+    "current": 81055,
+    "peak_today": 107826
+   },
+   {
+    "rank": 25,
+    "appid": "250900",
+    "name": "The Binding of Isaac: Rebirth",
+    "current": 26571,
+    "peak_today": 35911
+   },
+   {
+    "rank": 26,
+    "appid": "413150",
+    "name": "Stardew Valley",
+    "current": 39305,
+    "peak_today": 63848
+   },
+   {
+    "rank": 27,
+    "appid": "271590",
+    "name": "Grand Theft Auto V Legacy",
+    "current": 55648,
+    "peak_today": 71878
+   },
+   {
+    "rank": 28,
+    "appid": "105600",
+    "name": "Terraria",
+    "current": 22238,
+    "peak_today": 31866
+   },
+   {
+    "rank": 29,
+    "appid": "438100",
+    "name": "VRChat",
+    "current": 32687,
+    "peak_today": 52360
+   },
+   {
+    "rank": 30,
+    "appid": "4080220",
+    "name": "App 4080220",
+    "current": 26958,
+    "peak_today": 55204
+   },
+   {
+    "rank": 31,
+    "appid": "227300",
+    "name": "Euro Truck Simulator 2",
+    "current": 22119,
+    "peak_today": 39743
+   },
+   {
+    "rank": 32,
+    "appid": "2507950",
+    "name": "Delta Force",
+    "current": 64100,
+    "peak_today": 83899
+   },
+   {
+    "rank": 33,
+    "appid": "4115450",
+    "name": "Phantom Blade Zero",
+    "current": 37594,
+    "peak_today": 67374
+   },
+   {
+    "rank": 34,
+    "appid": "2807960",
+    "name": "Battlefield™ 6",
+    "current": 16912,
+    "peak_today": 29004
+   },
+   {
+    "rank": 35,
+    "appid": "550",
+    "name": "Left 4 Dead 2",
+    "current": 14546,
+    "peak_today": 27657
+   },
+   {
+    "rank": 36,
+    "appid": "108600",
+    "name": "Project Zomboid",
+    "current": 27962,
+    "peak_today": 41050
+   },
+   {
+    "rank": 37,
+    "appid": "3393110",
+    "name": "AION 2",
+    "current": 61719,
+    "peak_today": 82280
+   },
+   {
+    "rank": 38,
+    "appid": "1808500",
+    "name": "ARC Raiders",
+    "current": 19890,
+    "peak_today": 45726
+   },
+   {
+    "rank": 39,
+    "appid": "322330",
+    "name": "Don't Starve Together",
+    "current": 31276,
+    "peak_today": 45517
+   },
+   {
+    "rank": 40,
+    "appid": "2272360",
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "current": 18832,
+    "peak_today": 35973
+   },
+   {
+    "rank": 41,
+    "appid": "1203220",
+    "name": "NARAKA: BLADEPOINT",
+    "current": 31919,
+    "peak_today": 59146
+   },
+   {
+    "rank": 42,
+    "appid": "3241660",
+    "name": "R.E.P.O.",
+    "current": 10697,
+    "peak_today": 23327
+   },
+   {
+    "rank": 43,
+    "appid": "3065800",
+    "name": "Marathon",
+    "current": 12731,
+    "peak_today": 39394
+   },
+   {
+    "rank": 44,
+    "appid": "252950",
+    "name": "Rocket League®",
+    "current": 8359,
+    "peak_today": 26960
+   },
+   {
+    "rank": 45,
+    "appid": "1030300",
+    "name": "Hollow Knight: Silksong",
+    "current": 24909,
+    "peak_today": 27847
+   },
+   {
+    "rank": 46,
+    "appid": "1086940",
+    "name": "Baldur's Gate 3",
+    "current": 21052,
+    "peak_today": 37364
+   },
+   {
+    "rank": 47,
+    "appid": "1449850",
+    "name": "Yu-Gi-Oh! Master Duel",
+    "current": 17338,
+    "peak_today": 23432
+   },
+   {
+    "rank": 48,
+    "appid": "394360",
+    "name": "Hearts of Iron IV",
+    "current": 28715,
+    "peak_today": 36154
+   },
+   {
+    "rank": 49,
+    "appid": "284160",
+    "name": "BeamNG.drive",
+    "current": 13515,
+    "peak_today": 23571
+   },
+   {
+    "rank": 50,
+    "appid": "1665460",
+    "name": "eFootball™",
+    "current": 12408,
+    "peak_today": 23478
+   },
+   {
+    "rank": 51,
+    "appid": "3419430",
+    "name": "Bongo Cat",
+    "current": 207138,
+    "peak_today": 213063
+   },
+   {
+    "rank": 52,
+    "appid": "1867240",
+    "name": "WARDOGS",
+    "current": 22020,
+    "peak_today": 43522
+   },
+   {
+    "rank": 53,
+    "appid": "204450",
+    "name": "Call of Juarez: Gunslinger",
+    "current": 6922,
+    "peak_today": 11515
+   },
+   {
+    "rank": 54,
+    "appid": "4000",
+    "name": "Garry's Mod",
+    "current": 17258,
+    "peak_today": 27058
+   },
+   {
+    "rank": 55,
+    "appid": "489830",
+    "name": "The Elder Scrolls V: Skyrim Special Edition",
+    "current": 15586,
+    "peak_today": 27854
+   },
+   {
+    "rank": 56,
+    "appid": "2694490",
+    "name": "Path of Exile 2",
+    "current": 2745,
+    "peak_today": 14892
+   },
+   {
+    "rank": 57,
+    "appid": "3405690",
+    "name": "EA SPORTS FC™ 26",
+    "current": 12730,
+    "peak_today": 20178
+   },
+   {
+    "rank": 58,
+    "appid": "4530370",
+    "name": "Football Manager 27",
+    "current": 38707,
+    "peak_today": 57740
+   },
+   {
+    "rank": 59,
+    "appid": "1905180",
+    "name": "OBS Studio",
+    "current": 22300,
+    "peak_today": 30216
+   },
+   {
+    "rank": 60,
+    "appid": "2483190",
+    "name": "Forza Horizon 6",
+    "current": 12786,
+    "peak_today": 21771
+   },
+   {
+    "rank": 61,
+    "appid": "1222670",
+    "name": "The Sims™ 4",
+    "current": 15928,
+    "peak_today": 24985
+   },
+   {
+    "rank": 62,
+    "appid": "4348910",
+    "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+    "current": 29017,
+    "peak_today": 40904
+   },
+   {
+    "rank": 63,
+    "appid": "1364780",
+    "name": "Street Fighter™ 6",
+    "current": 18722,
+    "peak_today": 28985
+   },
+   {
+    "rank": 64,
+    "appid": "1245620",
+    "name": "ELDEN RING",
+    "current": 17082,
+    "peak_today": 25717
+   },
+   {
+    "rank": 65,
+    "appid": "291550",
+    "name": "Brawlhalla",
+    "current": 5503,
+    "peak_today": 13732
+   },
+   {
+    "rank": 66,
+    "appid": "960090",
+    "name": "Bloons TD 6",
+    "current": 7709,
+    "peak_today": 13023
+   },
+   {
+    "rank": 67,
+    "appid": "1361210",
+    "name": "Warhammer 40,000: Darktide",
+    "current": 12254,
+    "peak_today": 23425
+   },
+   {
+    "rank": 68,
+    "appid": "892970",
+    "name": "Valheim",
+    "current": 13704,
+    "peak_today": 32374
+   },
+   {
+    "rank": 69,
+    "appid": "1366800",
+    "name": "Crosshair X",
+    "current": 26611,
+    "peak_today": 40681
+   },
+   {
+    "rank": 70,
+    "appid": "739630",
+    "name": "Phasmophobia",
+    "current": 6725,
+    "peak_today": 16357
+   },
+   {
+    "rank": 71,
+    "appid": "1623730",
+    "name": "Palworld",
+    "current": 28538,
+    "peak_today": 37868
+   },
+   {
+    "rank": 72,
+    "appid": "4126040",
+    "name": "Aniimo",
+    "current": 21222,
+    "peak_today": 33234
+   },
+   {
+    "rank": 73,
+    "appid": "292030",
+    "name": "The Witcher 3: Wild Hunt - Complete Edition",
+    "current": 15796,
+    "peak_today": 21840
+   },
+   {
+    "rank": 74,
+    "appid": "2246340",
+    "name": "Monster Hunter Wilds",
+    "current": 15593,
+    "peak_today": 30101
+   },
+   {
+    "rank": 75,
+    "appid": "3678970",
+    "name": "TBH: Task Bar Hero",
+    "current": 60196,
+    "peak_today": 63928
+   },
+   {
+    "rank": 76,
+    "appid": "289070",
+    "name": "Sid Meier’s Civilization® VI",
+    "current": 24393,
+    "peak_today": 31622
+   },
+   {
+    "rank": 77,
+    "appid": "4162040",
+    "name": "Zenless Zone Zero",
+    "current": 8036,
+    "peak_today": 11296
+   },
+   {
+    "rank": 78,
+    "appid": "294100",
+    "name": "RimWorld",
+    "current": 23989,
+    "peak_today": 30232
+   },
+   {
+    "rank": 79,
+    "appid": "1281930",
+    "name": "tModLoader",
+    "current": 15740,
+    "peak_today": 23397
+   },
+   {
+    "rank": 80,
+    "appid": "221100",
+    "name": "DayZ",
+    "current": 21817,
+    "peak_today": 40548
+   },
+   {
+    "rank": 81,
+    "appid": "594650",
+    "name": "Hunt: Showdown 1896",
+    "current": 15528,
+    "peak_today": 28984
+   },
+   {
+    "rank": 82,
+    "appid": "1304930",
+    "name": "The Outlast Trials",
+    "current": 9045,
+    "peak_today": 17706
+   },
+   {
+    "rank": 83,
+    "appid": "2300320",
+    "name": "Farming Simulator 25",
+    "current": 15501,
+    "peak_today": 34820
+   },
+   {
+    "rank": 84,
+    "appid": "3513350",
+    "name": "Wuthering Waves",
+    "current": 5608,
+    "peak_today": 7563
+   },
+   {
+    "rank": 85,
+    "appid": "261550",
+    "name": "Mount & Blade II: Bannerlord",
+    "current": 24713,
+    "peak_today": 30099
+   },
+   {
+    "rank": 86,
+    "appid": "4019220",
+    "name": "Dressmaker",
+    "current": 7285,
+    "peak_today": 18231
+   },
+   {
+    "rank": 87,
+    "appid": "244210",
+    "name": "Assetto Corsa",
+    "current": 6818,
+    "peak_today": 12773
+   },
+   {
+    "rank": 88,
+    "appid": "1818450",
+    "name": "STALZONE",
+    "current": 26591,
+    "peak_today": 39589
+   },
+   {
+    "rank": 89,
+    "appid": "1142710",
+    "name": "Total War: WARHAMMER III",
+    "current": 16298,
+    "peak_today": 22978
+   },
+   {
+    "rank": 90,
+    "appid": "1144200",
+    "name": "Ready or Not",
+    "current": 7631,
+    "peak_today": 13322
+   },
+   {
+    "rank": 91,
+    "appid": "813780",
+    "name": "Age of Empires II: Definitive Edition",
+    "current": 12617,
+    "peak_today": 19550
+   },
+   {
+    "rank": 92,
+    "appid": "367520",
+    "name": "Hollow Knight",
+    "current": 11357,
+    "peak_today": 15235
+   },
+   {
+    "rank": 93,
+    "appid": "714010",
+    "name": "Aimlabs",
+    "current": 4758,
+    "peak_today": 6033
+   },
+   {
+    "rank": 94,
+    "appid": "3224770",
+    "name": "Umamusume: Pretty Derby",
+    "current": 5002,
+    "peak_today": 11106
+   },
+   {
+    "rank": 95,
+    "appid": "2183900",
+    "name": "Warhammer 40,000: Space Marine 2",
+    "current": 9428,
+    "peak_today": 14577
+   },
+   {
+    "rank": 96,
+    "appid": "2073620",
+    "name": "Arena Breakout: Infinite",
+    "current": 14037,
+    "peak_today": 22662
+   },
+   {
+    "rank": 97,
+    "appid": "251570",
+    "name": "7 Days to Die",
+    "current": 15549,
+    "peak_today": 23350
+   },
+   {
+    "rank": 98,
+    "appid": "552990",
+    "name": "World of Warships",
+    "current": 13355,
+    "peak_today": 21417
+   },
+   {
+    "rank": 99,
+    "appid": "3527290",
+    "name": "PEAK",
+    "current": 5290,
+    "peak_today": 11928
+   },
+   {
+    "rank": 100,
+    "appid": "1942280",
+    "name": "Brotato",
+    "current": 10987,
+    "peak_today": 15496
    }
   ]
  }
