@@ -1,33 +1,69 @@
 {
- "generated_at": "2026-12-26T01:53:54.849660+00:00",
+ "generated_at": "2026-12-27T01:04:20.495319+00:00",
  "youtube": {
   "KR": {
    "name": "한국",
    "videos": [
     {
+     "id": "IdPWeZyp89g",
+     "title": "F1 드라이버",
+     "channel": "PAKA",
+     "publishedAt": "2026-12-26T08:30:55Z",
+     "views": 396998,
+     "thumbnail": "https://i.ytimg.com/vi/IdPWeZyp89g/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=IdPWeZyp89g"
+    },
+    {
+     "id": "3dHrqhhRYFM",
+     "title": "마인크래프트 서버에서 모든 권력 빼앗기",
+     "channel": "우융",
+     "publishedAt": "2026-12-26T03:00:21Z",
+     "views": 576009,
+     "thumbnail": "https://i.ytimg.com/vi/3dHrqhhRYFM/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=3dHrqhhRYFM"
+    },
+    {
+     "id": "Q2j164el6OM",
+     "title": "산악회 복귀 기념, 한동숙 로아 연대기 몰아보기 1화",
+     "channel": "동수칸TV",
+     "publishedAt": "2026-12-26T04:47:49Z",
+     "views": 501611,
+     "thumbnail": "https://i.ytimg.com/vi/Q2j164el6OM/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=Q2j164el6OM"
+    },
+    {
+     "id": "7xflJplL4No",
+     "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+     "channel": "Brawl Stars",
+     "publishedAt": "2026-12-26T07:59:20Z",
+     "views": 7461534,
+     "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=7xflJplL4No"
+    },
+    {
+     "id": "uZtSHz0aiTA",
+     "title": "와...리뷰 말 안된다;; 리뷰 3000개중 2999개가 극찬인 ≪죽을 때까지 술 마시는 게임≫",
+     "channel": "혜안",
+     "publishedAt": "2026-12-26T10:15:27Z",
+     "views": 330208,
+     "thumbnail": "https://i.ytimg.com/vi/uZtSHz0aiTA/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=uZtSHz0aiTA"
+    },
+    {
      "id": "qepMx4GZioM",
      "title": "[빅보스 12. 25 ] 리니지M : 전섭최초 유일검 도전",
      "channel": "빅보스",
      "publishedAt": "2026-12-25T18:34:58Z",
-     "views": 378778,
+     "views": 467806,
      "thumbnail": "https://i.ytimg.com/vi/qepMx4GZioM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=qepMx4GZioM"
-    },
-    {
-     "id": "RHHU3o7XgVE",
-     "title": "올라갈게요",
-     "channel": "랄로",
-     "publishedAt": "2026-12-24T08:59:41Z",
-     "views": 1019571,
-     "thumbnail": "https://i.ytimg.com/vi/RHHU3o7XgVE/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=RHHU3o7XgVE"
     },
     {
      "id": "xfSTCe7S5kE",
      "title": "죽음의 바론 벨튀 트리오 [치지직 제작지원]",
      "channel": "괴물쥐 유튜브",
      "publishedAt": "2026-12-25T13:00:21Z",
-     "views": 330699,
+     "views": 508594,
      "thumbnail": "https://i.ytimg.com/vi/xfSTCe7S5kE/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=xfSTCe7S5kE"
     },
@@ -36,153 +72,117 @@
      "title": "챌섭의 봄",
      "channel": "채널 명예훈장",
      "publishedAt": "2026-12-25T12:07:30Z",
-     "views": 298099,
+     "views": 478445,
      "thumbnail": "https://i.ytimg.com/vi/bBXORBRpeMo/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=bBXORBRpeMo"
     },
     {
-     "id": "bRUBwr1YFkQ",
-     "title": "실수로 주문한 레몬 *1,000,000,000*개 처리하는 게임",
-     "channel": "YouTube지누",
-     "publishedAt": "2026-12-25T04:45:16Z",
-     "views": 375770,
-     "thumbnail": "https://i.ytimg.com/vi/bRUBwr1YFkQ/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=bRUBwr1YFkQ"
+     "id": "RHHU3o7XgVE",
+     "title": "올라갈게요",
+     "channel": "랄로",
+     "publishedAt": "2026-12-24T08:59:41Z",
+     "views": 1171170,
+     "thumbnail": "https://i.ytimg.com/vi/RHHU3o7XgVE/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=RHHU3o7XgVE"
     },
     {
-     "id": "-NsQCr6gC8M",
-     "title": "괴물컵 내전 체험기",
-     "channel": "PAKA",
-     "publishedAt": "2026-12-24T08:30:20Z",
-     "views": 569948,
-     "thumbnail": "https://i.ytimg.com/vi/-NsQCr6gC8M/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=-NsQCr6gC8M"
+     "id": "pEusrUyk8Ns",
+     "title": "한 편의 재난 영화 같은 마인크래프트 무인도 조난기",
+     "channel": "잠뜰 TV",
+     "publishedAt": "2026-12-26T09:01:04Z",
+     "views": 236369,
+     "thumbnail": "https://i.ytimg.com/vi/pEusrUyk8Ns/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=pEusrUyk8Ns"
+    },
+    {
+     "id": "mydWT23B-5o",
+     "title": "거상 유저들 격분! 내부자 비리 의혹 파파괴",
+     "channel": "김성회의 G식백과",
+     "publishedAt": "2026-12-26T05:15:29Z",
+     "views": 728395,
+     "thumbnail": "https://i.ytimg.com/vi/mydWT23B-5o/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=mydWT23B-5o"
+    },
+    {
+     "id": "XaazimhWotM",
+     "title": "아이브님들 눈앞에서 보고 기절할 뻔 했습니다",
+     "channel": "김블루",
+     "publishedAt": "2026-12-26T03:00:04Z",
+     "views": 903157,
+     "thumbnail": "https://i.ytimg.com/vi/XaazimhWotM/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=XaazimhWotM"
+    },
+    {
+     "id": "GZdc6qp9kYg",
+     "title": "공룡시대에 폐급맨 데리고 살아남기 [아크 서바이벌]",
+     "channel": "말왕TV",
+     "publishedAt": "2026-12-26T07:30:05Z",
+     "views": 383002,
+     "thumbnail": "https://i.ytimg.com/vi/GZdc6qp9kYg/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=GZdc6qp9kYg"
     },
     {
      "id": "bRGMQXZpUgk",
      "title": "제가 잠든 사이에 반란이 일어났습니다 [팡이요,  메이플스토리]",
      "channel": "팡이요",
      "publishedAt": "2026-12-25T11:03:50Z",
-     "views": 382700,
+     "views": 536321,
      "thumbnail": "https://i.ytimg.com/vi/bRGMQXZpUgk/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=bRGMQXZpUgk"
-    },
-    {
-     "id": "tdWtSQvetrE",
-     "title": "엌ㅋㅋㅋㅋㅋㅋ이게 벌써 게임으로 나왔다고?? ≪혜순채 1인칭 토스트 알바 시뮬레이터≫",
-     "channel": "혜안",
-     "publishedAt": "2026-12-25T10:17:24Z",
-     "views": 315604,
-     "thumbnail": "https://i.ytimg.com/vi/tdWtSQvetrE/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=tdWtSQvetrE"
-    },
-    {
-     "id": "fZ224GHaKPY",
-     "title": "뒤가 없는 두팀의 간절한 경기력, \"오늘만 이기면 돼\" | 2026 SLL WINTER 결승진출전",
-     "channel": "스맵",
-     "publishedAt": "2026-12-24T09:33:10Z",
-     "views": 471757,
-     "thumbnail": "https://i.ytimg.com/vi/fZ224GHaKPY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=fZ224GHaKPY"
-    },
-    {
-     "id": "gUmk37EoqFM",
-     "title": "SLL 4강에서 성사된 상교록｜SLL EP.18",
-     "channel": "튜브김민교",
-     "publishedAt": "2026-12-23T06:03:56Z",
-     "views": 1052393,
-     "thumbnail": "https://i.ytimg.com/vi/gUmk37EoqFM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=gUmk37EoqFM"
     },
     {
      "id": "vlXHwKp8ZuM",
      "title": "'인간'만 태워야 하는 엘리베이터 공포게임 (왜 인기 있는 걸까?)",
      "channel": "수탉",
      "publishedAt": "2026-12-25T12:34:16Z",
-     "views": 255229,
+     "views": 506365,
      "thumbnail": "https://i.ytimg.com/vi/vlXHwKp8ZuM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=vlXHwKp8ZuM"
     },
     {
-     "id": "Qy_VIxG7u_I",
-     "title": "1000억 아란 랭커 도전!!",
-     "channel": "레고77",
-     "publishedAt": "2026-12-25T07:03:04Z",
-     "views": 228186,
-     "thumbnail": "https://i.ytimg.com/vi/Qy_VIxG7u_I/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=Qy_VIxG7u_I"
-    },
-    {
-     "id": "tShaovxy-XU",
-     "title": "\"내가 너무 미안합니다\" 결국 눈물을 흘리는 이상호..! 그리고 역대급으로 웃겼던 술먹방까지!     【2026 SLL Winter Ep.10】",
-     "channel": "이상호",
-     "publishedAt": "2026-12-24T12:10:22Z",
-     "views": 432127,
-     "thumbnail": "https://i.ytimg.com/vi/tShaovxy-XU/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=tShaovxy-XU"
-    },
-    {
-     "id": "IK0cJ6VmIyg",
-     "title": "메이플 리메이크 사기 스킬 모두 공개합니다.. | 메이플리메이크 [테스터훈]",
-     "channel": "테스터훈 TesterHoon",
-     "publishedAt": "2026-12-25T11:13:46Z",
-     "views": 201768,
-     "thumbnail": "https://i.ytimg.com/vi/IK0cJ6VmIyg/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=IK0cJ6VmIyg"
-    },
-    {
-     "id": "jWgPMxabr_Q",
-     "title": "어젯밤, 산타가 각별을 훔쳐갔다🎅",
-     "channel": "잠뜰 TV",
-     "publishedAt": "2026-12-25T07:30:16Z",
-     "views": 190465,
-     "thumbnail": "https://i.ytimg.com/vi/jWgPMxabr_Q/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=jWgPMxabr_Q"
-    },
-    {
-     "id": "_iqbGZ3wksY",
-     "title": "크리스마스 악마의 집에서 100시간 살아남기!",
-     "channel": "흔한남매",
-     "publishedAt": "2026-12-25T10:00:02Z",
-     "views": 158072,
-     "thumbnail": "https://i.ytimg.com/vi/_iqbGZ3wksY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=_iqbGZ3wksY"
-    },
-    {
-     "id": "R_w9gNITSIs",
-     "title": "알파고를 매 판 4분 컷으로 순식간에 4연패 시키는 의문의 초고수 상대 등장ㄷㄷ;;",
-     "channel": "[ALTUBE] 김성현TV",
-     "publishedAt": "2026-12-25T02:39:33Z",
-     "views": 397723,
-     "thumbnail": "https://i.ytimg.com/vi/R_w9gNITSIs/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=R_w9gNITSIs"
-    },
-    {
-     "id": "G8xrcKrwpdY",
-     "title": "인간이 버린 지구를 청소하는 게임",
-     "channel": "왈도쿤",
-     "publishedAt": "2026-12-25T11:00:15Z",
-     "views": 216042,
-     "thumbnail": "https://i.ytimg.com/vi/G8xrcKrwpdY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=G8xrcKrwpdY"
-    },
-    {
-     "id": "y-86yVtgoWo",
-     "title": "산악회 복귀 제 1장 : 직변 가스라이팅",
-     "channel": "동수칸TV",
-     "publishedAt": "2026-12-23T07:02:59Z",
-     "views": 1089035,
-     "thumbnail": "https://i.ytimg.com/vi/y-86yVtgoWo/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=y-86yVtgoWo"
-    },
-    {
-     "id": "pb1-aoyqNUM",
-     "title": "모두를 미치게 만드는 슈퍼스타 비치댄서 누누",
+     "id": "PBLqVSxAp1M",
+     "title": "증강 효과를 바닥까지 싹싹 긁어먹는 진형유지 소나",
      "channel": "팔차선 [8LJAYWALKING]",
-     "publishedAt": "2026-12-25T09:00:25Z",
-     "views": 175915,
-     "thumbnail": "https://i.ytimg.com/vi/pb1-aoyqNUM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=pb1-aoyqNUM"
+     "publishedAt": "2026-12-26T09:00:07Z",
+     "views": 190335,
+     "thumbnail": "https://i.ytimg.com/vi/PBLqVSxAp1M/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=PBLqVSxAp1M"
+    },
+    {
+     "id": "bRUBwr1YFkQ",
+     "title": "실수로 주문한 레몬 *1,000,000,000*개 처리하는 게임",
+     "channel": "YouTube지누",
+     "publishedAt": "2026-12-25T04:45:16Z",
+     "views": 487849,
+     "thumbnail": "https://i.ytimg.com/vi/bRUBwr1YFkQ/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=bRUBwr1YFkQ"
+    },
+    {
+     "id": "JJVRzKaFY-w",
+     "title": "쇠공의 악마",
+     "channel": "Official dopa",
+     "publishedAt": "2026-12-26T02:03:36Z",
+     "views": 183180,
+     "thumbnail": "https://i.ytimg.com/vi/JJVRzKaFY-w/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=JJVRzKaFY-w"
+    },
+    {
+     "id": "TczXCU_NPBY",
+     "title": "초반러쉬를 극도로 싫어하는 상대한테 2분 극초반 러쉬를 해본다면?ㅋㅋ",
+     "channel": "[ALTUBE] 김성현TV",
+     "publishedAt": "2026-12-26T09:30:32Z",
+     "views": 143693,
+     "thumbnail": "https://i.ytimg.com/vi/TczXCU_NPBY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=TczXCU_NPBY"
+    },
+    {
+     "id": "qJR3G0tihhQ",
+     "title": "콤보1당 100원이라니 월급 주실 생각이십니까?",
+     "channel": "레고77",
+     "publishedAt": "2026-12-26T02:43:17Z",
+     "views": 225045,
+     "thumbnail": "https://i.ytimg.com/vi/qJR3G0tihhQ/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=qJR3G0tihhQ"
     }
    ]
   },
@@ -190,166 +190,175 @@
    "name": "미국",
    "videos": [
     {
+     "id": "7xflJplL4No",
+     "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+     "channel": "Brawl Stars",
+     "publishedAt": "2026-12-26T07:59:20Z",
+     "views": 7461534,
+     "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=7xflJplL4No"
+    },
+    {
+     "id": "CNSiuTnb0Aw",
+     "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
+     "channel": "Clash Royale",
+     "publishedAt": "2026-12-26T15:00:32Z",
+     "views": 775221,
+     "thumbnail": "https://i.ytimg.com/vi/CNSiuTnb0Aw/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw"
+    },
+    {
+     "id": "DeR53ltwhnk",
+     "title": "This Pokemon Tournament Forces You To Use ONE Type",
+     "channel": "WolfeyVGC",
+     "publishedAt": "2026-12-26T16:00:07Z",
+     "views": 456820,
+     "thumbnail": "https://i.ytimg.com/vi/DeR53ltwhnk/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=DeR53ltwhnk"
+    },
+    {
      "id": "Cu2Le1GsOzM",
      "title": "Krillion But Every Plankton = Punishment",
      "channel": "Joe Bart Games",
      "publishedAt": "2026-12-25T13:42:16Z",
-     "views": 920610,
+     "views": 2720373,
      "thumbnail": "https://i.ytimg.com/vi/Cu2Le1GsOzM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=Cu2Le1GsOzM"
+    },
+    {
+     "id": "GMsqt81-RYY",
+     "title": "ROBLOX THE HOB CHAPTER 2...",
+     "channel": "Techys",
+     "publishedAt": "2026-12-26T16:00:06Z",
+     "views": 346957,
+     "thumbnail": "https://i.ytimg.com/vi/GMsqt81-RYY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=GMsqt81-RYY"
+    },
+    {
+     "id": "NEKqK3rkTqQ",
+     "title": "ONE NINJA Trapped On A GIRLS ONLY Island!",
+     "channel": "Cash",
+     "publishedAt": "2026-12-26T15:00:07Z",
+     "views": 368399,
+     "thumbnail": "https://i.ytimg.com/vi/NEKqK3rkTqQ/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=NEKqK3rkTqQ"
+    },
+    {
+     "id": "n_DQUtbAf0M",
+     "title": "I Got A Truck Driving Job…",
+     "channel": "CaseOh",
+     "publishedAt": "2026-12-25T23:00:08Z",
+     "views": 900821,
+     "thumbnail": "https://i.ytimg.com/vi/n_DQUtbAf0M/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=n_DQUtbAf0M"
+    },
+    {
+     "id": "qqHiI_UJsII",
+     "title": "Pretending to be a Fake Hacker, then HACKING MY FRIENDS...",
+     "channel": "TechyCraft",
+     "publishedAt": "2026-12-26T13:00:34Z",
+     "views": 347453,
+     "thumbnail": "https://i.ytimg.com/vi/qqHiI_UJsII/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=qqHiI_UJsII"
+    },
+    {
+     "id": "gPwAB7WvjaY",
+     "title": "they remember you…",
+     "channel": "More Techy",
+     "publishedAt": "2026-12-26T17:00:34Z",
+     "views": 250266,
+     "thumbnail": "https://i.ytimg.com/vi/gPwAB7WvjaY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=gPwAB7WvjaY"
+    },
+    {
+     "id": "TuiFBA4w9W8",
+     "title": "HE ATE THEM CHAPTER 4.. (FANMADE)",
+     "channel": "steak",
+     "publishedAt": "2026-12-26T20:11:15Z",
+     "views": 378039,
+     "thumbnail": "https://i.ytimg.com/vi/TuiFBA4w9W8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=TuiFBA4w9W8"
+    },
+    {
+     "id": "F9VBvD4c7S0",
+     "title": "1000 Hunters vs Minecraft's Best Trappers",
+     "channel": "Karl",
+     "publishedAt": "2026-12-26T18:00:29Z",
+     "views": 891457,
+     "thumbnail": "https://i.ytimg.com/vi/F9VBvD4c7S0/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=F9VBvD4c7S0"
+    },
+    {
+     "id": "QtQ3CEF_h1Y",
+     "title": "Playing as an ELEMENTAL FAMILY in GTA 5...",
+     "channel": "TechyCrew",
+     "publishedAt": "2026-12-26T14:00:04Z",
+     "views": 352100,
+     "thumbnail": "https://i.ytimg.com/vi/QtQ3CEF_h1Y/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=QtQ3CEF_h1Y"
+    },
+    {
+     "id": "ZTJwWOwOhSo",
+     "title": "ROBLOX THINK FAST...",
+     "channel": "Techy Plays",
+     "publishedAt": "2026-12-26T15:00:28Z",
+     "views": 248599,
+     "thumbnail": "https://i.ytimg.com/vi/ZTJwWOwOhSo/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=ZTJwWOwOhSo"
+    },
+    {
+     "id": "LFi_0d8n47E",
+     "title": "Living SCARY ENTITIES Life For 24 Hours In Minecraft…",
+     "channel": "PrestonPlayz",
+     "publishedAt": "2026-12-26T15:15:23Z",
+     "views": 169892,
+     "thumbnail": "https://i.ytimg.com/vi/LFi_0d8n47E/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=LFi_0d8n47E"
+    },
+    {
+     "id": "6L3JIaIq-LM",
+     "title": "My Guests Ruined This Video",
+     "channel": "Magic The Noah",
+     "publishedAt": "2026-12-26T16:00:33Z",
+     "views": 320111,
+     "thumbnail": "https://i.ytimg.com/vi/6L3JIaIq-LM/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=6L3JIaIq-LM"
+    },
+    {
+     "id": "zOXji0m5pPg",
+     "title": "Gilla VR with VIEWERS!",
+     "channel": "brdy",
+     "publishedAt": "2026-12-26T19:48:52Z",
+     "views": 1188866,
+     "thumbnail": "https://i.ytimg.com/vi/zOXji0m5pPg/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=zOXji0m5pPg"
+    },
+    {
+     "id": "hwQcpNVA9fY",
+     "title": "WORLD CHESS CHAMPIONSHIP DRAMA",
+     "channel": "GothamChess",
+     "publishedAt": "2026-12-26T19:07:35Z",
+     "views": 551541,
+     "thumbnail": "https://i.ytimg.com/vi/hwQcpNVA9fY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=hwQcpNVA9fY"
     },
     {
      "id": "xaNsmsON4fM",
      "title": "7 Days DOG Sitting With Moody! (Roblox)",
      "channel": "Cutie The Bunny",
      "publishedAt": "2026-12-19T14:15:31Z",
-     "views": 599103,
+     "views": 1152432,
      "thumbnail": "https://i.ytimg.com/vi/xaNsmsON4fM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=xaNsmsON4fM"
     },
     {
-     "id": "S9CttoKQVNU",
-     "title": "We Celebrated Christmas In GTA 5…",
-     "channel": "TechyCrew",
-     "publishedAt": "2026-12-25T14:00:03Z",
-     "views": 482285,
-     "thumbnail": "https://i.ytimg.com/vi/S9CttoKQVNU/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=S9CttoKQVNU"
-    },
-    {
-     "id": "8cbSFm5uvUE",
-     "title": "🔴LIVE | CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | #BUNGULATE",
-     "channel": "TheBurntPeanut",
-     "publishedAt": "2026-12-25T07:35:16Z",
-     "views": 1253034,
-     "thumbnail": "https://i.ytimg.com/vi/8cbSFm5uvUE/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=8cbSFm5uvUE"
-    },
-    {
-     "id": "kn39z3PzCCk",
-     "title": "Christmas Morning",
-     "channel": "Smosh Games",
-     "publishedAt": "2026-12-25T18:00:25Z",
-     "views": 285461,
-     "thumbnail": "https://i.ytimg.com/vi/kn39z3PzCCk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=kn39z3PzCCk"
-    },
-    {
-     "id": "Du7TRQ9i2pY",
-     "title": "I let nearly 4,000,000 people create a Pokémon game",
-     "channel": "Jacob Alpharad",
-     "publishedAt": "2026-12-25T17:16:27Z",
-     "views": 296415,
-     "thumbnail": "https://i.ytimg.com/vi/Du7TRQ9i2pY/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=Du7TRQ9i2pY"
-    },
-    {
-     "id": "8XLwIdatlpg",
-     "title": "I Opened The ULTIMATE School in Gilla",
-     "channel": "Slat",
-     "publishedAt": "2026-12-25T17:00:35Z",
-     "views": 162644,
-     "thumbnail": "https://i.ytimg.com/vi/8XLwIdatlpg/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=8XLwIdatlpg"
-    },
-    {
-     "id": "GeWXm287gIo",
-     "title": "PINKIE PIE STOLE CHRISTMAS IN ROBLOX!",
-     "channel": "ItsFunneh",
-     "publishedAt": "2026-12-25T20:00:34Z",
-     "views": 130654,
-     "thumbnail": "https://i.ytimg.com/vi/GeWXm287gIo/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=GeWXm287gIo"
-    },
-    {
-     "id": "dxuckUJV-Uk",
-     "title": "WE FOUND THE NEW GILLA MONSTERS...",
-     "channel": "Techy Plays",
-     "publishedAt": "2026-12-25T15:00:18Z",
-     "views": 230163,
-     "thumbnail": "https://i.ytimg.com/vi/dxuckUJV-Uk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=dxuckUJV-Uk"
-    },
-    {
-     "id": "4Bj7ZJLb89k",
-     "title": "ROBLOX CAR CRASH SIMULATOR..",
-     "channel": "Foltyn",
-     "publishedAt": "2026-12-25T17:44:19Z",
-     "views": 288804,
-     "thumbnail": "https://i.ytimg.com/vi/4Bj7ZJLb89k/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=4Bj7ZJLb89k"
-    },
-    {
-     "id": "r-ZDt-jTTP4",
-     "title": "The Bagman…",
-     "channel": "CaseOh",
-     "publishedAt": "2026-12-24T23:00:10Z",
-     "views": 753368,
-     "thumbnail": "https://i.ytimg.com/vi/r-ZDt-jTTP4/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=r-ZDt-jTTP4"
-    },
-    {
-     "id": "EOEVYQpW7Ko",
-     "title": "I Can't Stop Playing This",
-     "channel": "penguinz0",
-     "publishedAt": "2026-12-25T17:30:27Z",
-     "views": 1224323,
-     "thumbnail": "https://i.ytimg.com/vi/EOEVYQpW7Ko/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=EOEVYQpW7Ko"
-    },
-    {
-     "id": "MjadgkqoWzs",
-     "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
-     "channel": "GothamChess",
-     "publishedAt": "2026-12-24T18:40:30Z",
-     "views": 2498869,
-     "thumbnail": "https://i.ytimg.com/vi/MjadgkqoWzs/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=MjadgkqoWzs"
-    },
-    {
-     "id": "uR1g1d_n25Q",
-     "title": "Minecraft, but I CAN’T TOUCH THE COLOR BLUE!",
-     "channel": "Cash",
-     "publishedAt": "2026-12-25T15:00:12Z",
-     "views": 288167,
-     "thumbnail": "https://i.ytimg.com/vi/uR1g1d_n25Q/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=uR1g1d_n25Q"
-    },
-    {
-     "id": "EHLDRKzTg50",
-     "title": "Irradiating Minecraft with Create",
-     "channel": "RagePlaysGames",
-     "publishedAt": "2026-12-25T15:00:34Z",
-     "views": 323459,
-     "thumbnail": "https://i.ytimg.com/vi/EHLDRKzTg50/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=EHLDRKzTg50"
-    },
-    {
-     "id": "o9jJsY6pskA",
-     "title": "We Survived The Minecraft 2011 Jupiter Incident…",
-     "channel": "TechyCraft",
-     "publishedAt": "2026-12-25T13:30:02Z",
-     "views": 265167,
-     "thumbnail": "https://i.ytimg.com/vi/o9jJsY6pskA/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=o9jJsY6pskA"
-    },
-    {
-     "id": "g9E5O4jczjA",
-     "title": "GREEN BAY PACKERS vs CHICAGO BEARS LIVE | Christmas Day | Play by Play & Reaction",
-     "channel": "Football Nation",
-     "publishedAt": "2026-12-25T21:28:40Z",
-     "views": 410676,
-     "thumbnail": "https://i.ytimg.com/vi/g9E5O4jczjA/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=g9E5O4jczjA"
-    },
-    {
-     "id": "kaStXBD_sbQ",
-     "title": "I made a gameshow that lets them use ANY GAME",
-     "channel": "cjya",
-     "publishedAt": "2026-12-25T16:00:23Z",
-     "views": 193948,
-     "thumbnail": "https://i.ytimg.com/vi/kaStXBD_sbQ/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=kaStXBD_sbQ"
+     "id": "3ev_H68QpxA",
+     "title": "How did we end up in this situation again? [SMii7Y VOD]",
+     "channel": "SMii7Yminus",
+     "publishedAt": "2026-12-26T01:00:13Z",
+     "views": 183083,
+     "thumbnail": "https://i.ytimg.com/vi/3ev_H68QpxA/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=3ev_H68QpxA"
     }
    ]
   },
@@ -357,175 +366,175 @@
    "name": "캐나다",
    "videos": [
     {
+     "id": "7xflJplL4No",
+     "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+     "channel": "Brawl Stars",
+     "publishedAt": "2026-12-26T07:59:20Z",
+     "views": 7461534,
+     "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=7xflJplL4No"
+    },
+    {
+     "id": "CNSiuTnb0Aw",
+     "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
+     "channel": "Clash Royale",
+     "publishedAt": "2026-12-26T15:00:32Z",
+     "views": 775221,
+     "thumbnail": "https://i.ytimg.com/vi/CNSiuTnb0Aw/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw"
+    },
+    {
+     "id": "DeR53ltwhnk",
+     "title": "This Pokemon Tournament Forces You To Use ONE Type",
+     "channel": "WolfeyVGC",
+     "publishedAt": "2026-12-26T16:00:07Z",
+     "views": 456820,
+     "thumbnail": "https://i.ytimg.com/vi/DeR53ltwhnk/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=DeR53ltwhnk"
+    },
+    {
+     "id": "F9VBvD4c7S0",
+     "title": "1000 Hunters vs Minecraft's Best Trappers",
+     "channel": "Karl",
+     "publishedAt": "2026-12-26T18:00:29Z",
+     "views": 891457,
+     "thumbnail": "https://i.ytimg.com/vi/F9VBvD4c7S0/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=F9VBvD4c7S0"
+    },
+    {
+     "id": "NEKqK3rkTqQ",
+     "title": "ONE NINJA Trapped On A GIRLS ONLY Island!",
+     "channel": "Cash",
+     "publishedAt": "2026-12-26T15:00:07Z",
+     "views": 368399,
+     "thumbnail": "https://i.ytimg.com/vi/NEKqK3rkTqQ/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=NEKqK3rkTqQ"
+    },
+    {
      "id": "Cu2Le1GsOzM",
      "title": "Krillion But Every Plankton = Punishment",
      "channel": "Joe Bart Games",
      "publishedAt": "2026-12-25T13:42:16Z",
-     "views": 920610,
+     "views": 2720373,
      "thumbnail": "https://i.ytimg.com/vi/Cu2Le1GsOzM/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=Cu2Le1GsOzM"
     },
     {
-     "id": "xaNsmsON4fM",
-     "title": "7 Days DOG Sitting With Moody! (Roblox)",
-     "channel": "Cutie The Bunny",
-     "publishedAt": "2026-12-19T14:15:31Z",
-     "views": 599103,
-     "thumbnail": "https://i.ytimg.com/vi/xaNsmsON4fM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=xaNsmsON4fM"
+     "id": "hwQcpNVA9fY",
+     "title": "WORLD CHESS CHAMPIONSHIP DRAMA",
+     "channel": "GothamChess",
+     "publishedAt": "2026-12-26T19:07:35Z",
+     "views": 551541,
+     "thumbnail": "https://i.ytimg.com/vi/hwQcpNVA9fY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=hwQcpNVA9fY"
     },
     {
-     "id": "MjadgkqoWzs",
-     "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
-     "channel": "GothamChess",
-     "publishedAt": "2026-12-24T18:40:30Z",
-     "views": 2498869,
-     "thumbnail": "https://i.ytimg.com/vi/MjadgkqoWzs/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=MjadgkqoWzs"
+     "id": "LFi_0d8n47E",
+     "title": "Living SCARY ENTITIES Life For 24 Hours In Minecraft…",
+     "channel": "PrestonPlayz",
+     "publishedAt": "2026-12-26T15:15:23Z",
+     "views": 169892,
+     "thumbnail": "https://i.ytimg.com/vi/LFi_0d8n47E/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=LFi_0d8n47E"
+    },
+    {
+     "id": "TuiFBA4w9W8",
+     "title": "HE ATE THEM CHAPTER 4.. (FANMADE)",
+     "channel": "steak",
+     "publishedAt": "2026-12-26T20:11:15Z",
+     "views": 378039,
+     "thumbnail": "https://i.ytimg.com/vi/TuiFBA4w9W8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=TuiFBA4w9W8"
+    },
+    {
+     "id": "GMsqt81-RYY",
+     "title": "ROBLOX THE HOB CHAPTER 2...",
+     "channel": "Techys",
+     "publishedAt": "2026-12-26T16:00:06Z",
+     "views": 346957,
+     "thumbnail": "https://i.ytimg.com/vi/GMsqt81-RYY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=GMsqt81-RYY"
+    },
+    {
+     "id": "qqHiI_UJsII",
+     "title": "Pretending to be a Fake Hacker, then HACKING MY FRIENDS...",
+     "channel": "TechyCraft",
+     "publishedAt": "2026-12-26T13:00:34Z",
+     "views": 347453,
+     "thumbnail": "https://i.ytimg.com/vi/qqHiI_UJsII/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=qqHiI_UJsII"
+    },
+    {
+     "id": "XeRVR8HRM3A",
+     "title": "Pretending to be a Statue, then EXPOSING MY FRIENDS...",
+     "channel": "Dash",
+     "publishedAt": "2026-12-26T19:02:02Z",
+     "views": 97090,
+     "thumbnail": "https://i.ytimg.com/vi/XeRVR8HRM3A/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=XeRVR8HRM3A"
+    },
+    {
+     "id": "gPwAB7WvjaY",
+     "title": "they remember you…",
+     "channel": "More Techy",
+     "publishedAt": "2026-12-26T17:00:34Z",
+     "views": 250266,
+     "thumbnail": "https://i.ytimg.com/vi/gPwAB7WvjaY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=gPwAB7WvjaY"
+    },
+    {
+     "id": "ZTJwWOwOhSo",
+     "title": "ROBLOX THINK FAST...",
+     "channel": "Techy Plays",
+     "publishedAt": "2026-12-26T15:00:28Z",
+     "views": 248599,
+     "thumbnail": "https://i.ytimg.com/vi/ZTJwWOwOhSo/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=ZTJwWOwOhSo"
+    },
+    {
+     "id": "FYVVYfLEqxc",
+     "title": "The Last Tower! Hermitcraft 11 - Episode 32",
+     "channel": "GeminiTay",
+     "publishedAt": "2026-12-26T15:30:37Z",
+     "views": 194109,
+     "thumbnail": "https://i.ytimg.com/vi/FYVVYfLEqxc/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=FYVVYfLEqxc"
+    },
+    {
+     "id": "6L3JIaIq-LM",
+     "title": "My Guests Ruined This Video",
+     "channel": "Magic The Noah",
+     "publishedAt": "2026-12-26T16:00:33Z",
+     "views": 320111,
+     "thumbnail": "https://i.ytimg.com/vi/6L3JIaIq-LM/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=6L3JIaIq-LM"
+    },
+    {
+     "id": "n_DQUtbAf0M",
+     "title": "I Got A Truck Driving Job…",
+     "channel": "CaseOh",
+     "publishedAt": "2026-12-25T23:00:08Z",
+     "views": 900821,
+     "thumbnail": "https://i.ytimg.com/vi/n_DQUtbAf0M/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=n_DQUtbAf0M"
+    },
+    {
+     "id": "XjnMK-BpnnY",
+     "title": "Busting 33 Myths in Roblox Realistic Ragdoll",
+     "channel": "DJHatesGames",
+     "publishedAt": "2026-12-26T15:27:24Z",
+     "views": 221127,
+     "thumbnail": "https://i.ytimg.com/vi/XjnMK-BpnnY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=XjnMK-BpnnY"
     },
     {
      "id": "Du7TRQ9i2pY",
      "title": "I let nearly 4,000,000 people create a Pokémon game",
      "channel": "Jacob Alpharad",
      "publishedAt": "2026-12-25T17:16:27Z",
-     "views": 296415,
+     "views": 685074,
      "thumbnail": "https://i.ytimg.com/vi/Du7TRQ9i2pY/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=Du7TRQ9i2pY"
-    },
-    {
-     "id": "kn39z3PzCCk",
-     "title": "Christmas Morning",
-     "channel": "Smosh Games",
-     "publishedAt": "2026-12-25T18:00:25Z",
-     "views": 285461,
-     "thumbnail": "https://i.ytimg.com/vi/kn39z3PzCCk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=kn39z3PzCCk"
-    },
-    {
-     "id": "4Bj7ZJLb89k",
-     "title": "ROBLOX CAR CRASH SIMULATOR..",
-     "channel": "Foltyn",
-     "publishedAt": "2026-12-25T17:44:19Z",
-     "views": 288804,
-     "thumbnail": "https://i.ytimg.com/vi/4Bj7ZJLb89k/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=4Bj7ZJLb89k"
-    },
-    {
-     "id": "uR1g1d_n25Q",
-     "title": "Minecraft, but I CAN’T TOUCH THE COLOR BLUE!",
-     "channel": "Cash",
-     "publishedAt": "2026-12-25T15:00:12Z",
-     "views": 288167,
-     "thumbnail": "https://i.ytimg.com/vi/uR1g1d_n25Q/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=uR1g1d_n25Q"
-    },
-    {
-     "id": "OrifKP5qt3c",
-     "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
-     "channel": "Brawl Stars",
-     "publishedAt": "2026-12-24T07:59:23Z",
-     "views": 10634051,
-     "thumbnail": "https://i.ytimg.com/vi/OrifKP5qt3c/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=OrifKP5qt3c"
-    },
-    {
-     "id": "EOEVYQpW7Ko",
-     "title": "I Can't Stop Playing This",
-     "channel": "penguinz0",
-     "publishedAt": "2026-12-25T17:30:27Z",
-     "views": 1224323,
-     "thumbnail": "https://i.ytimg.com/vi/EOEVYQpW7Ko/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=EOEVYQpW7Ko"
-    },
-    {
-     "id": "kaStXBD_sbQ",
-     "title": "I made a gameshow that lets them use ANY GAME",
-     "channel": "cjya",
-     "publishedAt": "2026-12-25T16:00:23Z",
-     "views": 193948,
-     "thumbnail": "https://i.ytimg.com/vi/kaStXBD_sbQ/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=kaStXBD_sbQ"
-    },
-    {
-     "id": "EHLDRKzTg50",
-     "title": "Irradiating Minecraft with Create",
-     "channel": "RagePlaysGames",
-     "publishedAt": "2026-12-25T15:00:34Z",
-     "views": 323459,
-     "thumbnail": "https://i.ytimg.com/vi/EHLDRKzTg50/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=EHLDRKzTg50"
-    },
-    {
-     "id": "8cbSFm5uvUE",
-     "title": "🔴LIVE | CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | #BUNGULATE",
-     "channel": "TheBurntPeanut",
-     "publishedAt": "2026-12-25T07:35:16Z",
-     "views": 1253034,
-     "thumbnail": "https://i.ytimg.com/vi/8cbSFm5uvUE/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=8cbSFm5uvUE"
-    },
-    {
-     "id": "1Wp773NhQMg",
-     "title": "J’ai Tenté de Voler les Véhicules de Noël sur Beam NG !",
-     "channel": "StundZow Gaming",
-     "publishedAt": "2026-12-25T16:00:32Z",
-     "views": 175364,
-     "thumbnail": "https://i.ytimg.com/vi/1Wp773NhQMg/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=1Wp773NhQMg"
-    },
-    {
-     "id": "S9CttoKQVNU",
-     "title": "We Celebrated Christmas In GTA 5…",
-     "channel": "TechyCrew",
-     "publishedAt": "2026-12-25T14:00:03Z",
-     "views": 482285,
-     "thumbnail": "https://i.ytimg.com/vi/S9CttoKQVNU/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=S9CttoKQVNU"
-    },
-    {
-     "id": "ByvpaGnAF28",
-     "title": "I Joined a Christmas Minecraft SMP",
-     "channel": "Freshlol",
-     "publishedAt": "2026-12-25T14:00:10Z",
-     "views": 325082,
-     "thumbnail": "https://i.ytimg.com/vi/ByvpaGnAF28/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=ByvpaGnAF28"
-    },
-    {
-     "id": "T3wwmrFW8UU",
-     "title": "Venom Rework Update Was NOT What You Think...",
-     "channel": "MeEnyu",
-     "publishedAt": "2026-12-25T13:14:41Z",
-     "views": 335600,
-     "thumbnail": "https://i.ytimg.com/vi/T3wwmrFW8UU/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=T3wwmrFW8UU"
-    },
-    {
-     "id": "SgTTrUOA-oA",
-     "title": "Cabela's Survival: A Grizzly Business Game",
-     "channel": "MandaloreGaming",
-     "publishedAt": "2026-12-25T15:45:28Z",
-     "views": 352674,
-     "thumbnail": "https://i.ytimg.com/vi/SgTTrUOA-oA/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=SgTTrUOA-oA"
-    },
-    {
-     "id": "8XLwIdatlpg",
-     "title": "I Opened The ULTIMATE School in Gilla",
-     "channel": "Slat",
-     "publishedAt": "2026-12-25T17:00:35Z",
-     "views": 162644,
-     "thumbnail": "https://i.ytimg.com/vi/8XLwIdatlpg/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=8XLwIdatlpg"
-    },
-    {
-     "id": "GeWXm287gIo",
-     "title": "PINKIE PIE STOLE CHRISTMAS IN ROBLOX!",
-     "channel": "ItsFunneh",
-     "publishedAt": "2026-12-25T20:00:34Z",
-     "views": 130654,
-     "thumbnail": "https://i.ytimg.com/vi/GeWXm287gIo/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=GeWXm287gIo"
     }
    ]
   },
@@ -533,184 +542,184 @@
    "name": "일본",
    "videos": [
     {
-     "id": "NlWyZj0gLlw",
-     "title": "【VCR STORY】コンテナ泥棒【GTA】#9",
+     "id": "w9oSBxWq2tU",
+     "title": "ゲーム実況で奇跡を起こし続けた男たちの奇跡 最終回",
+     "channel": "キヨ。",
+     "publishedAt": "2026-12-26T08:30:05Z",
+     "views": 830255,
+     "thumbnail": "https://i.ytimg.com/vi/w9oSBxWq2tU/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=w9oSBxWq2tU"
+    },
+    {
+     "id": "7xflJplL4No",
+     "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+     "channel": "Brawl Stars",
+     "publishedAt": "2026-12-26T07:59:20Z",
+     "views": 7461534,
+     "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=7xflJplL4No"
+    },
+    {
+     "id": "9sOytMqYLG8",
+     "title": "【VCR STORY】アイリス王【GTA】#10",
      "channel": "Kuzuha Channel",
-     "publishedAt": "2026-12-25T18:43:43Z",
-     "views": 1058315,
-     "thumbnail": "https://i.ytimg.com/vi/NlWyZj0gLlw/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=NlWyZj0gLlw"
+     "publishedAt": "2026-12-26T18:33:06Z",
+     "views": 546293,
+     "thumbnail": "https://i.ytimg.com/vi/9sOytMqYLG8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=9sOytMqYLG8"
+    },
+    {
+     "id": "FPylllU3AVc",
+     "title": "プロスピA ファンフェスタ in 大阪 / スピリーグ 日本一決定戦 / ダルビッシュジェネレーションカップ 決勝大会 2026シーズン #7",
+     "channel": "パワプロ・プロスピ公式チャンネル",
+     "publishedAt": "2026-12-26T09:54:38Z",
+     "views": 689071,
+     "thumbnail": "https://i.ytimg.com/vi/FPylllU3AVc/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=FPylllU3AVc"
+    },
+    {
+     "id": "HMX1wzOPUlI",
+     "title": "「ウマ娘 プリティーダービー」ぱかライブTV' #10",
+     "channel": "ぱかチューブっ!【ウマ娘公式】",
+     "publishedAt": "2026-12-26T13:48:59Z",
+     "views": 927947,
+     "thumbnail": "https://i.ytimg.com/vi/HMX1wzOPUlI/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=HMX1wzOPUlI"
+    },
+    {
+     "id": "Lr4JVpxFJdg",
+     "title": "【VCR STORY】年末チル雑談もしながら DAY9",
+     "channel": "らっだぁの寝床",
+     "publishedAt": "2026-12-26T17:27:42Z",
+     "views": 594938,
+     "thumbnail": "https://i.ytimg.com/vi/Lr4JVpxFJdg/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=Lr4JVpxFJdg"
+    },
+    {
+     "id": "9iUmOCq_rrg",
+     "title": "【死んだらヤバイ】巨大なアルプスの山を登頂するまで終われません！【マイクラリレー2026】",
+     "channel": "ドズル社",
+     "publishedAt": "2026-12-26T11:30:10Z",
+     "views": 278641,
+     "thumbnail": "https://i.ytimg.com/vi/9iUmOCq_rrg/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=9iUmOCq_rrg"
+    },
+    {
+     "id": "8yBYa2qUp_Q",
+     "title": "熱を出した人を上手に看病できるのはどっち？【 マインクラフト 】",
+     "channel": "ちろぴの",
+     "publishedAt": "2026-12-26T08:00:20Z",
+     "views": 339284,
+     "thumbnail": "https://i.ytimg.com/vi/8yBYa2qUp_Q/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=8yBYa2qUp_Q"
+    },
+    {
+     "id": "PX8DjS9-Mr8",
+     "title": "「赤い袋はあけないでください」雪にかくれたゴミ処理場のヒミツ【マインクラフト】",
+     "channel": "カラフルピーチ",
+     "publishedAt": "2026-12-26T06:30:08Z",
+     "views": 441581,
+     "thumbnail": "https://i.ytimg.com/vi/PX8DjS9-Mr8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=PX8DjS9-Mr8"
+    },
+    {
+     "id": "RTbR5JmfDhw",
+     "title": "過去最高難易度の「大型貨物船」リベンジするぞ！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+     "channel": "エクス・アルビオ -Ex Albio-",
+     "publishedAt": "2026-12-26T18:35:46Z",
+     "views": 534164,
+     "thumbnail": "https://i.ytimg.com/vi/RTbR5JmfDhw/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=RTbR5JmfDhw"
+    },
+    {
+     "id": "osRJg2sfwNY",
+     "title": "配信者として大切なもの守るため踏みとどまったk4sen【VCR STORY】",
+     "channel": "k4sen / かせん",
+     "publishedAt": "2026-12-26T09:00:24Z",
+     "views": 360087,
+     "thumbnail": "https://i.ytimg.com/vi/osRJg2sfwNY/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=osRJg2sfwNY"
+    },
+    {
+     "id": "2G7nxY2wNj8",
+     "title": "【VCR STORY】大型リベンジ feat.デスライド君【ローレン・イロアス/にじさんじ】",
+     "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+     "publishedAt": "2026-12-26T18:27:52Z",
+     "views": 447787,
+     "thumbnail": "https://i.ytimg.com/vi/2G7nxY2wNj8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=2G7nxY2wNj8"
+    },
+    {
+     "id": "IVZ_MJhfbeU",
+     "title": "【GTA6】大晦日に全クリするヒカキンのグラセフ6実況生配信【Day9】ストーリー終盤戦へ",
+     "channel": "HikakinGames",
+     "publishedAt": "2026-12-26T17:37:22Z",
+     "views": 786040,
+     "thumbnail": "https://i.ytimg.com/vi/IVZ_MJhfbeU/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=IVZ_MJhfbeU"
+    },
+    {
+     "id": "HUUe2wBgBcI",
+     "title": "【最後のエレベーター】Xで今話題の人以外を乗せてはいけない絶叫ホラーゲーム #shorts",
+     "channel": "さきと",
+     "publishedAt": "2026-12-26T17:44:09Z",
+     "views": 3888196,
+     "thumbnail": "https://i.ytimg.com/vi/HUUe2wBgBcI/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=HUUe2wBgBcI"
+    },
+    {
+     "id": "WSkcajhbm5g",
+     "title": "第五人格 Fan Meeting&2026秋季IJL決勝戦『荘園クリスマスマーケット』Day1",
+     "channel": "『IdentityV 第五人格』公式チャンネル",
+     "publishedAt": "2026-12-26T12:27:35Z",
+     "views": 351419,
+     "thumbnail": "https://i.ytimg.com/vi/WSkcajhbm5g/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=WSkcajhbm5g"
+    },
+    {
+     "id": "WPMEHb1wB98",
+     "title": "【Among Us#373】ろくろ首再び！最強のポジションが発見され、神キルが通るも・・・？【ゆっくり実況】",
+     "channel": "めめんともり",
+     "publishedAt": "2026-12-26T07:30:18Z",
+     "views": 161319,
+     "thumbnail": "https://i.ytimg.com/vi/WPMEHb1wB98/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=WPMEHb1wB98"
+    },
+    {
+     "id": "cVr48up9BvM",
+     "title": "【グラブルフェス2026】Day1生中継",
+     "channel": "グランブルーファンタジー公式チャンネル",
+     "publishedAt": "2026-12-26T12:19:41Z",
+     "views": 683502,
+     "thumbnail": "https://i.ytimg.com/vi/cVr48up9BvM/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=cVr48up9BvM"
     },
     {
      "id": "LixeGWwDDL4",
      "title": "【マインクラフト】相手の思考を読んでだるまを落としてください【日常組】",
      "channel": "日常組",
      "publishedAt": "2026-12-25T08:00:24Z",
-     "views": 492633,
+     "views": 757786,
      "thumbnail": "https://i.ytimg.com/vi/LixeGWwDDL4/mqdefault.jpg",
      "url": "https://www.youtube.com/watch?v=LixeGWwDDL4"
     },
     {
-     "id": "mVJta09kusM",
-     "title": "【VCR STORY】タイミー警察  DAY8",
-     "channel": "らっだぁの寝床",
-     "publishedAt": "2026-12-25T18:25:03Z",
-     "views": 518605,
-     "thumbnail": "https://i.ytimg.com/vi/mVJta09kusM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=mVJta09kusM"
-    },
-    {
-     "id": "SWEER41a5RM",
-     "title": "【早い者勝ち】フル装備早抜け選手権！【マイクラ】",
-     "channel": "ドズル社",
-     "publishedAt": "2026-12-25T09:15:09Z",
-     "views": 355124,
-     "thumbnail": "https://i.ytimg.com/vi/SWEER41a5RM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=SWEER41a5RM"
-    },
-    {
-     "id": "f6LyCXlfLVQ",
-     "title": "怪人が街にいる世界 全世界S級ヒーロー大会編",
-     "channel": "しいちゃんねる",
-     "publishedAt": "2026-12-25T07:30:17Z",
-     "views": 399312,
-     "thumbnail": "https://i.ytimg.com/vi/f6LyCXlfLVQ/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=f6LyCXlfLVQ"
-    },
-    {
-     "id": "efHMFykjotc",
-     "title": "街の様々な飲食店をレビューするグルメブロガーk4sen【VCR STORY】",
-     "channel": "k4sen / かせん",
-     "publishedAt": "2026-12-25T09:03:06Z",
-     "views": 319084,
-     "thumbnail": "https://i.ytimg.com/vi/efHMFykjotc/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=efHMFykjotc"
-    },
-    {
-     "id": "U7m-NazaKuM",
-     "title": "みんなのランキングでワイワイするだけのはずが強制プライベート露出させられる被害者が出てしまう【みんなでティア表!】",
-     "channel": "らっだぁ",
-     "publishedAt": "2026-12-25T09:00:23Z",
-     "views": 303156,
-     "thumbnail": "https://i.ytimg.com/vi/U7m-NazaKuM/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=U7m-NazaKuM"
-    },
-    {
-     "id": "7FXQml0Py-k",
-     "title": "ゲームがクソ要素でいっぱいになってるクソゲー【交響詩篇エウレカセブンPSP】",
-     "channel": "からすまAチャンネル",
-     "publishedAt": "2026-12-25T11:01:19Z",
-     "views": 358463,
-     "thumbnail": "https://i.ytimg.com/vi/7FXQml0Py-k/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=7FXQml0Py-k"
-    },
-    {
-     "id": "lcLfZ5JaCK8",
-     "title": "【#2期生クリパ】ホロライブ2期生クリスマスパーティやるしゅばああああああああああああああああああああああ！！！！！！【ホロライブ/大空スバル】",
-     "channel": "Subaru Ch. 大空スバル",
-     "publishedAt": "2026-12-25T13:21:24Z",
-     "views": 544550,
-     "thumbnail": "https://i.ytimg.com/vi/lcLfZ5JaCK8/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=lcLfZ5JaCK8"
-    },
-    {
-     "id": "DdFAnRoQ6fE",
-     "title": "【VCR STORY】全ての大型を成功させる方法３選【ローレン・イロアス/にじさんじ】",
-     "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
-     "publishedAt": "2026-12-25T18:29:24Z",
-     "views": 420538,
-     "thumbnail": "https://i.ytimg.com/vi/DdFAnRoQ6fE/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=DdFAnRoQ6fE"
-    },
-    {
-     "id": "g0tiHrdzcIA",
-     "title": "＃11 クリスマスだってよ今日 | #VCRSTORY【にじさんじ/叶】",
-     "channel": "Kanae Channel",
-     "publishedAt": "2026-12-25T18:23:57Z",
-     "views": 447605,
-     "thumbnail": "https://i.ytimg.com/vi/g0tiHrdzcIA/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=g0tiHrdzcIA"
-    },
-    {
-     "id": "jiY8AyUCErk",
-     "title": "おじさん4人でやる地獄の最俺クリスマスリズム天国",
-     "channel": "キヨ。",
-     "publishedAt": "2026-12-24T08:15:50Z",
-     "views": 1179706,
-     "thumbnail": "https://i.ytimg.com/vi/jiY8AyUCErk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=jiY8AyUCErk"
-    },
-    {
-     "id": "IkSEr07LDDg",
-     "title": "メリークリスマス",
-     "channel": "葉ちゅべ",
-     "publishedAt": "2026-12-25T09:08:47Z",
-     "views": 192749,
-     "thumbnail": "https://i.ytimg.com/vi/IkSEr07LDDg/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=IkSEr07LDDg"
-    },
-    {
-     "id": "5zypKMXYpeU",
-     "title": "サーバールーム初挑戦で目指せ完全利確！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
-     "channel": "エクス・アルビオ -Ex Albio-",
-     "publishedAt": "2026-12-25T18:59:53Z",
-     "views": 356509,
-     "thumbnail": "https://i.ytimg.com/vi/5zypKMXYpeU/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=5zypKMXYpeU"
-    },
-    {
-     "id": "JpEBss6KgBA",
-     "title": "【9日目Part1多視点】初のサーバールーム！りりむとかるびが不在になった途端にポンをやらかす葛葉、大逆転劇で特大利確【にじさんじ/切り抜き/葛葉/エビオ/ぺいんと/藍沢エマ/VCRSTORY】",
-     "channel": "びーの【にじさんじ切り抜き】",
-     "publishedAt": "2026-12-25T19:45:16Z",
-     "views": 61785,
-     "thumbnail": "https://i.ytimg.com/vi/JpEBss6KgBA/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=JpEBss6KgBA"
-    },
-    {
-     "id": "_7Jk4lxah7U",
-     "title": "GTA6でコンテナを大量に開けてみたら..",
+     "id": "Rcy8vvRkoGo",
+     "title": "人間以外を絶対にエレベーターに乗せてはいけない..",
      "channel": "マエスケ",
-     "publishedAt": "2026-12-25T09:32:47Z",
-     "views": 176886,
-     "thumbnail": "https://i.ytimg.com/vi/_7Jk4lxah7U/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=_7Jk4lxah7U"
+     "publishedAt": "2026-12-26T09:42:37Z",
+     "views": 198567,
+     "thumbnail": "https://i.ytimg.com/vi/Rcy8vvRkoGo/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=Rcy8vvRkoGo"
     },
     {
-     "id": "7KJo3qP418Q",
-     "title": "【 VCR STORY 】Day5 さあ行こう 犯罪へ！！！！！！",
-     "channel": "なるせ部",
-     "publishedAt": "2026-12-25T18:43:04Z",
-     "views": 285088,
-     "thumbnail": "https://i.ytimg.com/vi/7KJo3qP418Q/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=7KJo3qP418Q"
-    },
-    {
-     "id": "LY6CBT5-vUk",
-     "title": "【最後のエレベーター】Xで今話題の人以外を乗せてはいけない絶叫ホラーゲーム #shorts",
-     "channel": "さきと",
-     "publishedAt": "2026-12-25T14:10:41Z",
-     "views": 3886120,
-     "thumbnail": "https://i.ytimg.com/vi/LY6CBT5-vUk/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=LY6CBT5-vUk"
-    },
-    {
-     "id": "HOfbes9i2Ls",
-     "title": "カワノケン苦節10時間、覚醒し無差別帯22連勝のままザンギとのレジェンド昇格戦を迎える【スト6】",
-     "channel": "カワノKawano",
-     "publishedAt": "2026-12-25T22:21:21Z",
-     "views": 60450,
-     "thumbnail": "https://i.ytimg.com/vi/HOfbes9i2Ls/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=HOfbes9i2Ls"
-    },
-    {
-     "id": "M9ohze8uTXA",
-     "title": "なぞの黒い円が危険すぎた【 マイクラ / マインクラフト 】",
-     "channel": "ウォーターチャレンジ",
-     "publishedAt": "2026-12-25T06:42:28Z",
-     "views": 155326,
-     "thumbnail": "https://i.ytimg.com/vi/M9ohze8uTXA/mqdefault.jpg",
-     "url": "https://www.youtube.com/watch?v=M9ohze8uTXA"
+     "id": "LNmrStFUkr8",
+     "title": "【複数視点】全力で逃げようとするみみたやｗ／お嬢２人からのプレゼントに喜ぶ叶（VCRSTORY１１日目）【にじさんじ切り抜き/叶/一ノ瀬うるは/らむち/兎咲ミミ/ぶいすぽ/ぺいんと/Mondo】",
+     "channel": "白瀬",
+     "publishedAt": "2026-12-26T08:35:48Z",
+     "views": 101561,
+     "thumbnail": "https://i.ytimg.com/vi/LNmrStFUkr8/mqdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=LNmrStFUkr8"
     }
    ]
   }
@@ -722,57 +731,57 @@
     "appid": "730",
     "name": "Counter-Strike 2",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg",
-    "current": 576687,
-    "peak_today": 1255940,
+    "current": 661683,
+    "peak_today": 1280744,
     "last_week_rank": 1,
     "weekly_rank_change": 0,
-    "delta_current": 100751,
-    "delta_percent": 21.2,
+    "delta_current": 84996,
+    "delta_percent": 14.7,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/730"
    },
    {
     "rank": 2,
-    "appid": "570",
-    "name": "Dota 2",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/570/header.jpg",
-    "current": 405873,
-    "peak_today": 774351,
-    "last_week_rank": 2,
-    "weekly_rank_change": 0,
-    "delta_current": 53196,
-    "delta_percent": 15.1,
-    "delta_rank": 0,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/570"
-   },
-   {
-    "rank": 3,
     "appid": "578080",
     "name": "PUBG: BATTLEGROUNDS",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/578080/header.jpg",
-    "current": 139055,
-    "peak_today": 891468,
+    "current": 127073,
+    "peak_today": 1094507,
     "last_week_rank": 3,
-    "weekly_rank_change": 0,
-    "delta_current": 8145,
-    "delta_percent": 6.2,
-    "delta_rank": 0,
+    "weekly_rank_change": 1,
+    "delta_current": -11982,
+    "delta_percent": -8.6,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/578080"
+   },
+   {
+    "rank": 3,
+    "appid": "570",
+    "name": "Dota 2",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/570/header.jpg",
+    "current": 427249,
+    "peak_today": 809588,
+    "last_week_rank": 2,
+    "weekly_rank_change": -1,
+    "delta_current": 21376,
+    "delta_percent": 5.3,
+    "delta_rank": -1,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/570"
    },
    {
     "rank": 4,
     "appid": "431960",
     "name": "Wallpaper Engine",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/431960/header.jpg",
-    "current": 66439,
-    "peak_today": 112194,
-    "last_week_rank": 5,
-    "weekly_rank_change": 1,
-    "delta_current": 6277,
-    "delta_percent": 10.4,
+    "current": 63258,
+    "peak_today": 116822,
+    "last_week_rank": 4,
+    "weekly_rank_change": 0,
+    "delta_current": -3181,
+    "delta_percent": -4.8,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/431960"
@@ -782,12 +791,12 @@
     "appid": "2694490",
     "name": "Path of Exile 2",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2694490/header.jpg",
-    "current": 339561,
-    "peak_today": 425430,
-    "last_week_rank": 4,
-    "weekly_rank_change": -1,
-    "delta_current": 48969,
-    "delta_percent": 16.9,
+    "current": 390991,
+    "peak_today": 470798,
+    "last_week_rank": 5,
+    "weekly_rank_change": 0,
+    "delta_current": 51430,
+    "delta_percent": 15.1,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2694490"
@@ -797,12 +806,12 @@
     "appid": "4262460",
     "name": "ROB RUN",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/4262460/header.jpg",
-    "current": 248428,
-    "peak_today": 324095,
+    "current": 291502,
+    "peak_today": 364288,
     "last_week_rank": 6,
     "weekly_rank_change": 0,
-    "delta_current": 49351,
-    "delta_percent": 24.8,
+    "delta_current": 43074,
+    "delta_percent": 17.3,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/4262460"
@@ -813,7 +822,7 @@
     "name": "Deadlock",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1422450/header.jpg",
     "current": 0,
-    "peak_today": 182586,
+    "peak_today": 175467,
     "last_week_rank": 7,
     "weekly_rank_change": 0,
     "delta_current": 0,
@@ -827,12 +836,12 @@
     "appid": "1172470",
     "name": "Apex Legends™",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
-    "current": 56365,
-    "peak_today": 200389,
+    "current": 55408,
+    "peak_today": 198352,
     "last_week_rank": 8,
     "weekly_rank_change": 0,
-    "delta_current": 10344,
-    "delta_percent": 22.5,
+    "delta_current": -957,
+    "delta_percent": -1.7,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1172470"
@@ -842,12 +851,12 @@
     "appid": "2868840",
     "name": "Slay the Spire 2",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2868840/header.jpg",
-    "current": 59715,
-    "peak_today": 119800,
+    "current": 59419,
+    "peak_today": 123104,
     "last_week_rank": 9,
     "weekly_rank_change": 0,
-    "delta_current": 8101,
-    "delta_percent": 15.7,
+    "delta_current": -296,
+    "delta_percent": -0.5,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2868840"
@@ -857,12 +866,12 @@
     "appid": "236390",
     "name": "War Thunder",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/236390/header.jpg",
-    "current": 50919,
-    "peak_today": 112240,
+    "current": 51655,
+    "peak_today": 104126,
     "last_week_rank": 10,
     "weekly_rank_change": 0,
-    "delta_current": 7842,
-    "delta_percent": 18.2,
+    "delta_current": 736,
+    "delta_percent": 1.4,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/236390"
@@ -872,12 +881,12 @@
     "appid": "359550",
     "name": "Tom Clancy's Rainbow Six Siege",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/359550/header.jpg",
-    "current": 76426,
-    "peak_today": 84656,
+    "current": 84433,
+    "peak_today": 85329,
     "last_week_rank": 11,
     "weekly_rank_change": 0,
-    "delta_current": 16588,
-    "delta_percent": 27.7,
+    "delta_current": 8007,
+    "delta_percent": 10.5,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/359550"
@@ -887,598 +896,598 @@
     "appid": "2767030",
     "name": "Marvel Rivals",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2767030/header.jpg",
-    "current": 75493,
-    "peak_today": 78842,
+    "current": 79658,
+    "peak_today": 75009,
     "last_week_rank": 14,
     "weekly_rank_change": 2,
-    "delta_current": 13974,
-    "delta_percent": 22.7,
+    "delta_current": 4165,
+    "delta_percent": 5.5,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2767030"
    },
    {
     "rank": 13,
-    "appid": "1938090",
-    "name": "Call of Duty®",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1938090/header.jpg",
-    "current": 69436,
-    "peak_today": 74802,
-    "last_week_rank": 13,
-    "weekly_rank_change": 0,
-    "delta_current": 14435,
-    "delta_percent": 26.2,
-    "delta_rank": 1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1938090"
-   },
-   {
-    "rank": 14,
     "appid": "381210",
     "name": "Dead by Daylight",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/381210/header.jpg",
-    "current": 42609,
-    "peak_today": 56530,
-    "last_week_rank": 16,
-    "weekly_rank_change": 2,
-    "delta_current": 10079,
-    "delta_percent": 31.0,
-    "delta_rank": -1,
+    "current": 44354,
+    "peak_today": 56664,
+    "last_week_rank": 18,
+    "weekly_rank_change": 5,
+    "delta_current": 1745,
+    "delta_percent": 4.1,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/381210"
    },
    {
-    "rank": 15,
-    "appid": "1973530",
-    "name": "Limbus Company",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1973530/header.jpg",
-    "current": 36913,
-    "peak_today": 80061,
-    "last_week_rank": 15,
-    "weekly_rank_change": 0,
-    "delta_current": 1123,
-    "delta_percent": 3.1,
-    "delta_rank": 8,
+    "rank": 14,
+    "appid": "1938090",
+    "name": "Call of Duty®",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1938090/header.jpg",
+    "current": 72184,
+    "peak_today": 75122,
+    "last_week_rank": 12,
+    "weekly_rank_change": -2,
+    "delta_current": 2748,
+    "delta_percent": 4.0,
+    "delta_rank": -1,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1973530"
+    "url": "https://store.steampowered.com/app/1938090"
    },
    {
-    "rank": 16,
+    "rank": 15,
     "appid": "322170",
     "name": "Geometry Dash",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/322170/header.jpg",
-    "current": 38531,
-    "peak_today": 53845,
-    "last_week_rank": 17,
-    "weekly_rank_change": 1,
-    "delta_current": 3699,
-    "delta_percent": 10.6,
-    "delta_rank": -1,
+    "current": 40442,
+    "peak_today": 56495,
+    "last_week_rank": 15,
+    "weekly_rank_change": 0,
+    "delta_current": 1911,
+    "delta_percent": 5.0,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/322170"
    },
    {
-    "rank": 17,
+    "rank": 16,
     "appid": "413150",
     "name": "Stardew Valley",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg",
-    "current": 40952,
-    "peak_today": 103294,
-    "last_week_rank": 28,
-    "weekly_rank_change": 11,
-    "delta_current": 9993,
-    "delta_percent": 32.3,
-    "delta_rank": -1,
+    "current": 42661,
+    "peak_today": 105166,
+    "last_week_rank": 17,
+    "weekly_rank_change": 1,
+    "delta_current": 1709,
+    "delta_percent": 4.2,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/413150"
    },
    {
-    "rank": 18,
-    "appid": "230410",
-    "name": "Warframe",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/230410/header.jpg",
-    "current": 61123,
-    "peak_today": 79300,
-    "last_week_rank": 12,
-    "weekly_rank_change": -6,
-    "delta_current": 8908,
-    "delta_percent": 17.1,
-    "delta_rank": 0,
+    "rank": 17,
+    "appid": "1973530",
+    "name": "Limbus Company",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1973530/header.jpg",
+    "current": 29594,
+    "peak_today": 62963,
+    "last_week_rank": 19,
+    "weekly_rank_change": 2,
+    "delta_current": -7319,
+    "delta_percent": -19.8,
+    "delta_rank": -2,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/230410"
+    "url": "https://store.steampowered.com/app/1973530"
    },
    {
-    "rank": 19,
+    "rank": 18,
     "appid": "252490",
     "name": "Rust",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/252490/header.jpg",
-    "current": 72824,
-    "peak_today": 116043,
-    "last_week_rank": 23,
-    "weekly_rank_change": 4,
-    "delta_current": 6250,
-    "delta_percent": 9.4,
-    "delta_rank": 0,
+    "current": 86152,
+    "peak_today": 129810,
+    "last_week_rank": 20,
+    "weekly_rank_change": 2,
+    "delta_current": 13328,
+    "delta_percent": 18.3,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/252490"
+   },
+   {
+    "rank": 19,
+    "appid": "230410",
+    "name": "Warframe",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/230410/header.jpg",
+    "current": 60534,
+    "peak_today": 83086,
+    "last_week_rank": 13,
+    "weekly_rank_change": -6,
+    "delta_current": -589,
+    "delta_percent": -1.0,
+    "delta_rank": -1,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/230410"
    },
    {
     "rank": 20,
     "appid": "105600",
     "name": "Terraria",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg",
-    "current": 25164,
-    "peak_today": 46801,
+    "current": 26947,
+    "peak_today": 49284,
     "last_week_rank": 29,
     "weekly_rank_change": 9,
-    "delta_current": 6484,
-    "delta_percent": 34.7,
-    "delta_rank": 1,
+    "delta_current": 1783,
+    "delta_percent": 7.1,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/105600"
    },
    {
     "rank": 21,
+    "appid": "550",
+    "name": "Left 4 Dead 2",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/550/header.jpg",
+    "current": 32278,
+    "peak_today": 58384,
+    "last_week_rank": 27,
+    "weekly_rank_change": 6,
+    "delta_current": -4506,
+    "delta_percent": -12.2,
+    "delta_rank": 3,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/550"
+   },
+   {
+    "rank": 22,
+    "appid": "3240220",
+    "name": "Grand Theft Auto V Enhanced",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/header.jpg",
+    "current": 32212,
+    "peak_today": 83966,
+    "last_week_rank": 16,
+    "weekly_rank_change": -6,
+    "delta_current": -441,
+    "delta_percent": -1.4,
+    "delta_rank": 1,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/3240220"
+   },
+   {
+    "rank": 23,
     "appid": "553850",
     "name": "HELLDIVERS™ 2",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/553850/header.jpg",
-    "current": 30218,
-    "peak_today": 45034,
-    "last_week_rank": 20,
-    "weekly_rank_change": -1,
-    "delta_current": 6175,
-    "delta_percent": 25.7,
-    "delta_rank": -4,
+    "current": 32229,
+    "peak_today": 44114,
+    "last_week_rank": 23,
+    "weekly_rank_change": 0,
+    "delta_current": 2011,
+    "delta_percent": 6.7,
+    "delta_rank": -2,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/553850"
    },
    {
-    "rank": 22,
+    "rank": 24,
     "appid": "2357570",
     "name": "Overwatch®",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2357570/header.jpg",
-    "current": 45343,
-    "peak_today": 48482,
-    "last_week_rank": 19,
-    "weekly_rank_change": -3,
-    "delta_current": 10297,
-    "delta_percent": 29.4,
+    "current": 47271,
+    "peak_today": 48830,
+    "last_week_rank": 22,
+    "weekly_rank_change": -2,
+    "delta_current": 1928,
+    "delta_percent": 4.3,
     "delta_rank": -2,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2357570"
    },
    {
-    "rank": 23,
-    "appid": "3240220",
-    "name": "Grand Theft Auto V Enhanced",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/header.jpg",
-    "current": 32653,
-    "peak_today": 83588,
-    "last_week_rank": 18,
-    "weekly_rank_change": -5,
-    "delta_current": 5096,
-    "delta_percent": 18.5,
-    "delta_rank": -1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/3240220"
-   },
-   {
-    "rank": 24,
-    "appid": "550",
-    "name": "Left 4 Dead 2",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/550/header.jpg",
-    "current": 36784,
-    "peak_today": 51712,
-    "last_week_rank": 37,
-    "weekly_rank_change": 13,
-    "delta_current": 12654,
-    "delta_percent": 52.4,
-    "delta_rank": 0,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/550"
-   },
-   {
     "rank": 25,
-    "appid": "440",
-    "name": "Team Fortress 2",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/440/header.jpg",
-    "current": 110325,
-    "peak_today": 122988,
-    "last_week_rank": 24,
-    "weekly_rank_change": -1,
-    "delta_current": -503,
-    "delta_percent": -0.5,
-    "delta_rank": 0,
+    "appid": "250900",
+    "name": "The Binding of Isaac: Rebirth",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/250900/header.jpg",
+    "current": 25337,
+    "peak_today": 39363,
+    "last_week_rank": 30,
+    "weekly_rank_change": 5,
+    "delta_current": -424,
+    "delta_percent": -1.6,
+    "delta_rank": 3,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/440"
+    "url": "https://store.steampowered.com/app/250900"
    },
    {
     "rank": 26,
     "appid": "1174180",
     "name": "Red Dead Redemption 2",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
-    "current": 39333,
-    "peak_today": 60329,
-    "last_week_rank": 26,
-    "weekly_rank_change": 0,
-    "delta_current": 8539,
-    "delta_percent": 27.7,
+    "current": 41307,
+    "peak_today": 61279,
+    "last_week_rank": 25,
+    "weekly_rank_change": -1,
+    "delta_current": 1974,
+    "delta_percent": 5.0,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1174180"
    },
    {
     "rank": 27,
+    "appid": "440",
+    "name": "Team Fortress 2",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/440/header.jpg",
+    "current": 101040,
+    "peak_today": 129627,
+    "last_week_rank": 28,
+    "weekly_rank_change": 1,
+    "delta_current": -9285,
+    "delta_percent": -8.4,
+    "delta_rank": -2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/440"
+   },
+   {
+    "rank": 28,
     "appid": "1091500",
     "name": "Cyberpunk 2077",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
-    "current": 44318,
-    "peak_today": 58549,
-    "last_week_rank": 25,
+    "current": 48190,
+    "peak_today": 59973,
+    "last_week_rank": 26,
     "weekly_rank_change": -2,
-    "delta_current": 9031,
-    "delta_percent": 25.6,
-    "delta_rank": 0,
+    "delta_current": 3872,
+    "delta_percent": 8.7,
+    "delta_rank": -1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1091500"
    },
    {
-    "rank": 28,
-    "appid": "250900",
-    "name": "The Binding of Isaac: Rebirth",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/250900/header.jpg",
-    "current": 25761,
-    "peak_today": 38398,
-    "last_week_rank": 27,
-    "weekly_rank_change": -1,
-    "delta_current": 4877,
-    "delta_percent": 23.4,
-    "delta_rank": 0,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/250900"
-   },
-   {
     "rank": 29,
-    "appid": "4080220",
-    "name": "App 4080220",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4080220/header.jpg",
-    "current": 43435,
-    "peak_today": 59223,
-    "last_week_rank": 33,
-    "weekly_rank_change": 4,
-    "delta_current": 13832,
-    "delta_percent": 46.7,
-    "delta_rank": 0,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/4080220"
-   },
-   {
-    "rank": 30,
     "appid": "227300",
     "name": "Euro Truck Simulator 2",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/227300/header.jpg",
-    "current": 18230,
-    "peak_today": 45924,
-    "last_week_rank": 34,
-    "weekly_rank_change": 4,
-    "delta_current": 4155,
-    "delta_percent": 29.5,
-    "delta_rank": 0,
+    "current": 22387,
+    "peak_today": 50672,
+    "last_week_rank": 31,
+    "weekly_rank_change": 2,
+    "delta_current": 4157,
+    "delta_percent": 22.8,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/227300"
    },
    {
-    "rank": 31,
-    "appid": "1030300",
-    "name": "Hollow Knight: Silksong",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1030300/header.jpg",
-    "current": 26990,
-    "peak_today": 44419,
-    "last_week_rank": 22,
-    "weekly_rank_change": -9,
-    "delta_current": 4962,
-    "delta_percent": 22.5,
-    "delta_rank": 0,
+    "rank": 30,
+    "appid": "4080220",
+    "name": "App 4080220",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4080220/header.jpg",
+    "current": 46659,
+    "peak_today": 72152,
+    "last_week_rank": 32,
+    "weekly_rank_change": 2,
+    "delta_current": 3224,
+    "delta_percent": 7.4,
+    "delta_rank": -1,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1030300"
+    "url": "https://store.steampowered.com/app/4080220"
    },
    {
-    "rank": 32,
+    "rank": 31,
     "appid": "438100",
     "name": "VRChat",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/438100/header.jpg",
-    "current": 51205,
-    "peak_today": 60212,
-    "last_week_rank": 30,
-    "weekly_rank_change": -2,
-    "delta_current": 10044,
-    "delta_percent": 24.4,
-    "delta_rank": 0,
+    "current": 53824,
+    "peak_today": 63895,
+    "last_week_rank": 34,
+    "weekly_rank_change": 3,
+    "delta_current": 2619,
+    "delta_percent": 5.1,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/438100"
    },
    {
-    "rank": 33,
+    "rank": 32,
     "appid": "284160",
     "name": "BeamNG.drive",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/284160/header.jpg",
-    "current": 20237,
-    "peak_today": 32139,
-    "last_week_rank": 32,
-    "weekly_rank_change": -1,
-    "delta_current": 2821,
-    "delta_percent": 16.2,
+    "current": 21181,
+    "peak_today": 36488,
+    "last_week_rank": 35,
+    "weekly_rank_change": 3,
+    "delta_current": 944,
+    "delta_percent": 4.7,
     "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/284160"
    },
    {
-    "rank": 34,
-    "appid": "1203220",
-    "name": "NARAKA: BLADEPOINT",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1203220/header.jpg",
-    "current": 9374,
-    "peak_today": 73274,
-    "last_week_rank": 48,
-    "weekly_rank_change": 14,
-    "delta_current": -67,
-    "delta_percent": -0.7,
-    "delta_rank": -1,
+    "rank": 33,
+    "appid": "1030300",
+    "name": "Hollow Knight: Silksong",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1030300/header.jpg",
+    "current": 26470,
+    "peak_today": 42134,
+    "last_week_rank": 24,
+    "weekly_rank_change": -9,
+    "delta_current": -520,
+    "delta_percent": -1.9,
+    "delta_rank": -2,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1203220"
+    "url": "https://store.steampowered.com/app/1030300"
+   },
+   {
+    "rank": 34,
+    "appid": "322330",
+    "name": "Don't Starve Together",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/322330/header.jpg",
+    "current": 14938,
+    "peak_today": 58567,
+    "last_week_rank": 36,
+    "weekly_rank_change": 2,
+    "delta_current": -2045,
+    "delta_percent": -12.0,
+    "delta_rank": 2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/322330"
    },
    {
     "rank": 35,
     "appid": "271590",
     "name": "Grand Theft Auto V Legacy",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg",
-    "current": 31343,
-    "peak_today": 64040,
-    "last_week_rank": 31,
-    "weekly_rank_change": -4,
-    "delta_current": 5377,
-    "delta_percent": 20.7,
-    "delta_rank": 1,
+    "current": 33035,
+    "peak_today": 66880,
+    "last_week_rank": 33,
+    "weekly_rank_change": -2,
+    "delta_current": 1692,
+    "delta_percent": 5.4,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/271590"
    },
    {
     "rank": 36,
-    "appid": "322330",
-    "name": "Don't Starve Together",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/322330/header.jpg",
-    "current": 16983,
-    "peak_today": 52851,
-    "last_week_rank": 42,
-    "weekly_rank_change": 6,
-    "delta_current": 3138,
-    "delta_percent": 22.7,
-    "delta_rank": -1,
+    "appid": "1203220",
+    "name": "NARAKA: BLADEPOINT",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1203220/header.jpg",
+    "current": 6899,
+    "peak_today": 70240,
+    "last_week_rank": 49,
+    "weekly_rank_change": 13,
+    "delta_current": -2475,
+    "delta_percent": -26.4,
+    "delta_rank": -2,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/322330"
+    "url": "https://store.steampowered.com/app/1203220"
    },
    {
     "rank": 37,
     "appid": "2807960",
     "name": "Battlefield™ 6",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2807960/header.jpg",
-    "current": 21608,
-    "peak_today": 33380,
-    "last_week_rank": 41,
-    "weekly_rank_change": 4,
-    "delta_current": 5906,
-    "delta_percent": 37.6,
+    "current": 23613,
+    "peak_today": 34129,
+    "last_week_rank": 40,
+    "weekly_rank_change": 3,
+    "delta_current": 2005,
+    "delta_percent": 9.3,
     "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2807960"
    },
    {
     "rank": 38,
-    "appid": "108600",
-    "name": "Project Zomboid",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/108600/header.jpg",
-    "current": 36144,
-    "peak_today": 46331,
-    "last_week_rank": 39,
-    "weekly_rank_change": 1,
-    "delta_current": 8778,
-    "delta_percent": 32.1,
-    "delta_rank": 1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/108600"
-   },
-   {
-    "rank": 39,
-    "appid": "1623730",
-    "name": "Palworld",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1623730/header.jpg",
-    "current": 40489,
-    "peak_today": 69090,
-    "last_week_rank": 35,
-    "weekly_rank_change": -4,
-    "delta_current": 7510,
-    "delta_percent": 22.8,
-    "delta_rank": -1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1623730"
-   },
-   {
-    "rank": 40,
-    "appid": "2507950",
-    "name": "Delta Force",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2507950/header.jpg",
-    "current": 26467,
-    "peak_today": 79214,
-    "last_week_rank": 36,
-    "weekly_rank_change": -4,
-    "delta_current": 4180,
-    "delta_percent": 18.8,
-    "delta_rank": 1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/2507950"
-   },
-   {
-    "rank": 41,
     "appid": "4150720",
     "name": "Drunken Goddess Reflux",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/4150720/header.jpg",
-    "current": 11663,
-    "peak_today": 21950,
+    "current": 10388,
+    "peak_today": 23620,
     "last_week_rank": 21,
-    "weekly_rank_change": -20,
-    "delta_current": 2783,
-    "delta_percent": 31.3,
-    "delta_rank": -1,
+    "weekly_rank_change": -17,
+    "delta_current": -1275,
+    "delta_percent": -10.9,
+    "delta_rank": 3,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/4150720"
    },
    {
-    "rank": 42,
+    "rank": 39,
     "appid": "3241660",
     "name": "R.E.P.O.",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/3241660/header.jpg",
-    "current": 16975,
-    "peak_today": 30072,
-    "last_week_rank": 40,
-    "weekly_rank_change": -2,
-    "delta_current": 7474,
-    "delta_percent": 78.7,
-    "delta_rank": 0,
+    "current": 18750,
+    "peak_today": 32247,
+    "last_week_rank": 39,
+    "weekly_rank_change": 0,
+    "delta_current": 1775,
+    "delta_percent": 10.5,
+    "delta_rank": 3,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/3241660"
    },
    {
-    "rank": 43,
-    "appid": "1086940",
-    "name": "Baldur's Gate 3",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
-    "current": 38426,
-    "peak_today": 42000,
-    "last_week_rank": 45,
-    "weekly_rank_change": 2,
-    "delta_current": 9258,
-    "delta_percent": 31.7,
-    "delta_rank": 0,
+    "rank": 40,
+    "appid": "108600",
+    "name": "Project Zomboid",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/108600/header.jpg",
+    "current": 40846,
+    "peak_today": 48512,
+    "last_week_rank": 41,
+    "weekly_rank_change": 1,
+    "delta_current": 4702,
+    "delta_percent": 13.0,
+    "delta_rank": -2,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1086940"
+    "url": "https://store.steampowered.com/app/108600"
+   },
+   {
+    "rank": 41,
+    "appid": "1623730",
+    "name": "Palworld",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1623730/header.jpg",
+    "current": 43039,
+    "peak_today": 68793,
+    "last_week_rank": 38,
+    "weekly_rank_change": -3,
+    "delta_current": 2550,
+    "delta_percent": 6.3,
+    "delta_rank": -2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/1623730"
+   },
+   {
+    "rank": 42,
+    "appid": "2507950",
+    "name": "Delta Force",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2507950/header.jpg",
+    "current": 24278,
+    "peak_today": 85277,
+    "last_week_rank": 37,
+    "weekly_rank_change": -5,
+    "delta_current": -2189,
+    "delta_percent": -8.3,
+    "delta_rank": -2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/2507950"
+   },
+   {
+    "rank": 43,
+    "appid": "394360",
+    "name": "Hearts of Iron IV",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/394360/header.jpg",
+    "current": 27193,
+    "peak_today": 46821,
+    "last_week_rank": 43,
+    "weekly_rank_change": 0,
+    "delta_current": 2077,
+    "delta_percent": 8.3,
+    "delta_rank": 3,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/394360"
    },
    {
     "rank": 44,
     "appid": "1245620",
     "name": "ELDEN RING",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
-    "current": 28143,
-    "peak_today": 43008,
-    "last_week_rank": 64,
-    "weekly_rank_change": 20,
-    "delta_current": 6363,
-    "delta_percent": 29.2,
-    "delta_rank": 3,
+    "current": 31116,
+    "peak_today": 43675,
+    "last_week_rank": 50,
+    "weekly_rank_change": 6,
+    "delta_current": 2973,
+    "delta_percent": 10.6,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1245620"
    },
    {
     "rank": 45,
-    "appid": "1808500",
-    "name": "ARC Raiders",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1808500/header.jpg",
-    "current": 32762,
-    "peak_today": 39104,
-    "last_week_rank": 44,
-    "weekly_rank_change": -1,
-    "delta_current": 7066,
-    "delta_percent": 27.5,
-    "delta_rank": -1,
+    "appid": "1086940",
+    "name": "Baldur's Gate 3",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg",
+    "current": 46947,
+    "peak_today": 46752,
+    "last_week_rank": 46,
+    "weekly_rank_change": 1,
+    "delta_current": 8521,
+    "delta_percent": 22.2,
+    "delta_rank": -2,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1808500"
+    "url": "https://store.steampowered.com/app/1086940"
    },
    {
     "rank": 46,
-    "appid": "394360",
-    "name": "Hearts of Iron IV",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/394360/header.jpg",
-    "current": 25116,
-    "peak_today": 44506,
-    "last_week_rank": 47,
-    "weekly_rank_change": 1,
-    "delta_current": 4867,
-    "delta_percent": 24.0,
-    "delta_rank": 0,
+    "appid": "1281930",
+    "name": "tModLoader",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1281930/header.jpg",
+    "current": 21989,
+    "peak_today": 38832,
+    "last_week_rank": 69,
+    "weekly_rank_change": 23,
+    "delta_current": 2072,
+    "delta_percent": 10.4,
+    "delta_rank": 3,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/394360"
+    "url": "https://store.steampowered.com/app/1281930"
    },
    {
     "rank": 47,
-    "appid": "3393110",
-    "name": "AION 2",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3393110/header.jpg",
-    "current": 58169,
-    "peak_today": 81213,
-    "last_week_rank": 38,
-    "weekly_rank_change": -9,
-    "delta_current": 5261,
-    "delta_percent": 9.9,
-    "delta_rank": -2,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/3393110"
-   },
-   {
-    "rank": 48,
     "appid": "4000",
     "name": "Garry's Mod",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/4000/header.jpg",
-    "current": 21963,
-    "peak_today": 29339,
-    "last_week_rank": 49,
-    "weekly_rank_change": 1,
-    "delta_current": 4899,
-    "delta_percent": 28.7,
+    "current": 25469,
+    "peak_today": 32865,
+    "last_week_rank": 47,
+    "weekly_rank_change": 0,
+    "delta_current": 3506,
+    "delta_percent": 16.0,
     "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/4000"
    },
    {
-    "rank": 49,
-    "appid": "1281930",
-    "name": "tModLoader",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1281930/header.jpg",
-    "current": 19917,
-    "peak_today": 37202,
-    "last_week_rank": 72,
-    "weekly_rank_change": 23,
-    "delta_current": 4951,
-    "delta_percent": 33.1,
-    "delta_rank": 1,
+    "rank": 48,
+    "appid": "1808500",
+    "name": "ARC Raiders",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1808500/header.jpg",
+    "current": 37530,
+    "peak_today": 44098,
+    "last_week_rank": 44,
+    "weekly_rank_change": -4,
+    "delta_current": 4768,
+    "delta_percent": 14.6,
+    "delta_rank": -3,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1281930"
+    "url": "https://store.steampowered.com/app/1808500"
+   },
+   {
+    "rank": 49,
+    "appid": "5734740",
+    "name": "ALL PASSENGERS BUCKLE UP Demo",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/5734740/header.jpg",
+    "current": 3927,
+    "peak_today": 51055,
+    "last_week_rank": -1,
+    "weekly_rank_change": -50,
+    "delta_current": null,
+    "delta_percent": null,
+    "delta_rank": null,
+    "is_new_top100": true,
+    "url": "https://store.steampowered.com/app/5734740"
    },
    {
     "rank": 50,
-    "appid": "252950",
-    "name": "Rocket League®",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
-    "current": 17994,
-    "peak_today": 24426,
-    "last_week_rank": 43,
-    "weekly_rank_change": -7,
-    "delta_current": 2280,
-    "delta_percent": 14.5,
-    "delta_rank": -2,
+    "appid": "3393110",
+    "name": "AION 2",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3393110/header.jpg",
+    "current": 62506,
+    "peak_today": 79683,
+    "last_week_rank": 42,
+    "weekly_rank_change": -8,
+    "delta_current": 4337,
+    "delta_percent": 7.5,
+    "delta_rank": -3,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/252950"
+    "url": "https://store.steampowered.com/app/3393110"
    },
    {
     "rank": 51,
     "appid": "2483190",
     "name": "Forza Horizon 6",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2483190/header.jpg",
-    "current": 11760,
-    "peak_today": 26437,
-    "last_week_rank": 60,
-    "weekly_rank_change": 9,
-    "delta_current": 1476,
-    "delta_percent": 14.4,
-    "delta_rank": 11,
+    "current": 11457,
+    "peak_today": 23029,
+    "last_week_rank": 59,
+    "weekly_rank_change": 8,
+    "delta_current": -303,
+    "delta_percent": -2.6,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2483190"
    },
@@ -1487,735 +1496,735 @@
     "appid": "1665460",
     "name": "eFootball™",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1665460/header.jpg",
-    "current": 15079,
-    "peak_today": 25627,
-    "last_week_rank": 52,
-    "weekly_rank_change": 0,
-    "delta_current": 2492,
-    "delta_percent": 19.8,
-    "delta_rank": -1,
+    "current": 14788,
+    "peak_today": 22186,
+    "last_week_rank": 51,
+    "weekly_rank_change": -1,
+    "delta_current": -291,
+    "delta_percent": -1.9,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1665460"
    },
    {
     "rank": 53,
-    "appid": "4115450",
-    "name": "Phantom Blade Zero",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4115450/header.jpg",
-    "current": 14482,
-    "peak_today": 43127,
-    "last_week_rank": 46,
-    "weekly_rank_change": -7,
-    "delta_current": 3676,
-    "delta_percent": 34.0,
-    "delta_rank": 0,
+    "appid": "1426210",
+    "name": "It Takes Two",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1426210/header.jpg",
+    "current": 7079,
+    "peak_today": 47786,
+    "last_week_rank": 65,
+    "weekly_rank_change": 12,
+    "delta_current": 204,
+    "delta_percent": 3.0,
+    "delta_rank": 18,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/4115450"
+    "url": "https://store.steampowered.com/app/1426210"
    },
    {
     "rank": 54,
-    "appid": "489830",
-    "name": "The Elder Scrolls V: Skyrim Special Edition",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/489830/header.jpg",
-    "current": 25124,
-    "peak_today": 27410,
-    "last_week_rank": 61,
-    "weekly_rank_change": 7,
-    "delta_current": 4770,
-    "delta_percent": 23.4,
-    "delta_rank": 2,
+    "appid": "4115450",
+    "name": "Phantom Blade Zero",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4115450/header.jpg",
+    "current": 11809,
+    "peak_today": 42938,
+    "last_week_rank": 48,
+    "weekly_rank_change": -6,
+    "delta_current": -2673,
+    "delta_percent": -18.5,
+    "delta_rank": -1,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/489830"
+    "url": "https://store.steampowered.com/app/4115450"
    },
    {
     "rank": 55,
     "appid": "1905180",
     "name": "OBS Studio",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1905180/header.jpg",
-    "current": 15146,
-    "peak_today": 30489,
-    "last_week_rank": 57,
-    "weekly_rank_change": 2,
-    "delta_current": 2045,
-    "delta_percent": 15.6,
-    "delta_rank": 3,
+    "current": 16552,
+    "peak_today": 31456,
+    "last_week_rank": 54,
+    "weekly_rank_change": -1,
+    "delta_current": 1406,
+    "delta_percent": 9.3,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1905180"
    },
    {
     "rank": 56,
-    "appid": "1449850",
-    "name": "Yu-Gi-Oh! Master Duel",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1449850/header.jpg",
-    "current": 9260,
-    "peak_today": 14723,
-    "last_week_rank": 53,
-    "weekly_rank_change": -3,
-    "delta_current": 1543,
-    "delta_percent": 20.0,
-    "delta_rank": 3,
+    "appid": "252950",
+    "name": "Rocket League®",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg",
+    "current": 21987,
+    "peak_today": 24690,
+    "last_week_rank": 45,
+    "weekly_rank_change": -11,
+    "delta_current": 3993,
+    "delta_percent": 22.2,
+    "delta_rank": -6,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1449850"
+    "url": "https://store.steampowered.com/app/252950"
    },
    {
     "rank": 57,
-    "appid": "4348910",
-    "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4348910/header.jpg",
-    "current": 19857,
-    "peak_today": 44397,
-    "last_week_rank": 56,
-    "weekly_rank_change": -1,
-    "delta_current": 2390,
-    "delta_percent": 13.7,
-    "delta_rank": 10,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/4348910"
-   },
-   {
-    "rank": 58,
     "appid": "1364780",
     "name": "Street Fighter™ 6",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1364780/header.jpg",
-    "current": 10922,
-    "peak_today": 31754,
-    "last_week_rank": 50,
-    "weekly_rank_change": -8,
-    "delta_current": 2912,
-    "delta_percent": 36.4,
-    "delta_rank": 5,
+    "current": 9077,
+    "peak_today": 31384,
+    "last_week_rank": 52,
+    "weekly_rank_change": -5,
+    "delta_current": -1845,
+    "delta_percent": -16.9,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1364780"
+   },
+   {
+    "rank": 58,
+    "appid": "489830",
+    "name": "The Elder Scrolls V: Skyrim Special Edition",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/489830/header.jpg",
+    "current": 29757,
+    "peak_today": 30041,
+    "last_week_rank": 61,
+    "weekly_rank_change": 3,
+    "delta_current": 4633,
+    "delta_percent": 18.4,
+    "delta_rank": -4,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/489830"
    },
    {
     "rank": 59,
     "appid": "2246340",
     "name": "Monster Hunter Wilds",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2246340/header.jpg",
-    "current": 18583,
-    "peak_today": 37774,
-    "last_week_rank": 55,
-    "weekly_rank_change": -4,
-    "delta_current": 3996,
-    "delta_percent": 27.4,
-    "delta_rank": 2,
+    "current": 19242,
+    "peak_today": 38395,
+    "last_week_rank": 57,
+    "weekly_rank_change": -2,
+    "delta_current": 659,
+    "delta_percent": 3.5,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2246340"
    },
    {
     "rank": 60,
-    "appid": "1867240",
-    "name": "WARDOGS",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1867240/header.jpg",
-    "current": 25400,
-    "peak_today": 30413,
-    "last_week_rank": 54,
-    "weekly_rank_change": -6,
-    "delta_current": 4587,
-    "delta_percent": 22.0,
-    "delta_rank": -6,
+    "appid": "1449850",
+    "name": "Yu-Gi-Oh! Master Duel",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1449850/header.jpg",
+    "current": 8324,
+    "peak_today": 14622,
+    "last_week_rank": 56,
+    "weekly_rank_change": -4,
+    "delta_current": -936,
+    "delta_percent": -10.1,
+    "delta_rank": -4,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1867240"
+    "url": "https://store.steampowered.com/app/1449850"
    },
    {
     "rank": 61,
-    "appid": "3513350",
-    "name": "Wuthering Waves",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3513350/header.jpg",
-    "current": 10919,
-    "peak_today": 18758,
-    "last_week_rank": 79,
-    "weekly_rank_change": 18,
-    "delta_current": 645,
-    "delta_percent": 6.3,
-    "delta_rank": -6,
+    "appid": "4348910",
+    "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4348910/header.jpg",
+    "current": 17973,
+    "peak_today": 43017,
+    "last_week_rank": 58,
+    "weekly_rank_change": -3,
+    "delta_current": -1884,
+    "delta_percent": -9.5,
+    "delta_rank": -4,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/3513350"
+    "url": "https://store.steampowered.com/app/4348910"
    },
    {
     "rank": 62,
     "appid": "3419430",
     "name": "Bongo Cat",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/3419430/header.jpg",
-    "current": 168460,
-    "peak_today": 198383,
-    "last_week_rank": 51,
-    "weekly_rank_change": -11,
-    "delta_current": -3993,
-    "delta_percent": -2.3,
-    "delta_rank": -10,
+    "current": 173226,
+    "peak_today": 202351,
+    "last_week_rank": 55,
+    "weekly_rank_change": -7,
+    "delta_current": 4766,
+    "delta_percent": 2.8,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/3419430"
    },
    {
     "rank": 63,
-    "appid": "4530370",
-    "name": "Football Manager 27",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4530370/header.jpg",
-    "current": 30832,
-    "peak_today": 59434,
-    "last_week_rank": 58,
-    "weekly_rank_change": -5,
-    "delta_current": 3291,
-    "delta_percent": 11.9,
-    "delta_rank": -6,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/4530370"
-   },
-   {
-    "rank": 64,
-    "appid": "3405690",
-    "name": "EA SPORTS FC™ 26",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3405690/header.jpg",
-    "current": 13402,
-    "peak_today": 20461,
-    "last_week_rank": 65,
-    "weekly_rank_change": 1,
-    "delta_current": 3333,
-    "delta_percent": 33.1,
-    "delta_rank": 5,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/3405690"
-   },
-   {
-    "rank": 65,
-    "appid": "1366800",
-    "name": "Crosshair X",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1366800/header.jpg",
-    "current": 37084,
-    "peak_today": 42603,
-    "last_week_rank": 62,
-    "weekly_rank_change": -3,
-    "delta_current": 2770,
-    "delta_percent": 8.1,
-    "delta_rank": -1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1366800"
-   },
-   {
-    "rank": 66,
-    "appid": "261550",
-    "name": "Mount & Blade II: Bannerlord",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
-    "current": 20674,
-    "peak_today": 45146,
-    "last_week_rank": 66,
-    "weekly_rank_change": 0,
-    "delta_current": 2941,
-    "delta_percent": 16.6,
-    "delta_rank": 0,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/261550"
-   },
-   {
-    "rank": 67,
-    "appid": "289070",
-    "name": "Sid Meier’s Civilization® VI",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/289070/header.jpg",
-    "current": 23926,
-    "peak_today": 38427,
-    "last_week_rank": 68,
-    "weekly_rank_change": 1,
-    "delta_current": 3362,
-    "delta_percent": 16.3,
-    "delta_rank": -2,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/289070"
-   },
-   {
-    "rank": 68,
     "appid": "367520",
     "name": "Hollow Knight",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg",
-    "current": 12642,
-    "peak_today": 21665,
-    "last_week_rank": 78,
-    "weekly_rank_change": 10,
-    "delta_current": 3025,
-    "delta_percent": 31.5,
-    "delta_rank": 2,
+    "current": 12854,
+    "peak_today": 21425,
+    "last_week_rank": 71,
+    "weekly_rank_change": 8,
+    "delta_current": 212,
+    "delta_percent": 1.7,
+    "delta_rank": 5,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/367520"
    },
    {
-    "rank": 69,
+    "rank": 64,
+    "appid": "261550",
+    "name": "Mount & Blade II: Bannerlord",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/261550/header.jpg",
+    "current": 21811,
+    "peak_today": 45005,
+    "last_week_rank": 67,
+    "weekly_rank_change": 3,
+    "delta_current": 1137,
+    "delta_percent": 5.5,
+    "delta_rank": 2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/261550"
+   },
+   {
+    "rank": 65,
+    "appid": "289070",
+    "name": "Sid Meier’s Civilization® VI",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/289070/header.jpg",
+    "current": 25748,
+    "peak_today": 40041,
+    "last_week_rank": 68,
+    "weekly_rank_change": 3,
+    "delta_current": 1822,
+    "delta_percent": 7.6,
+    "delta_rank": 2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/289070"
+   },
+   {
+    "rank": 66,
     "appid": "1222670",
     "name": "The Sims™ 4",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1222670/header.jpg",
-    "current": 23507,
-    "peak_today": 24210,
-    "last_week_rank": 63,
-    "weekly_rank_change": -6,
-    "delta_current": 6615,
-    "delta_percent": 39.2,
-    "delta_rank": -9,
+    "current": 27390,
+    "peak_today": 29175,
+    "last_week_rank": 62,
+    "weekly_rank_change": -4,
+    "delta_current": 3883,
+    "delta_percent": 16.5,
+    "delta_rank": 3,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1222670"
    },
    {
-    "rank": 70,
+    "rank": 67,
+    "appid": "3513350",
+    "name": "Wuthering Waves",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3513350/header.jpg",
+    "current": 10316,
+    "peak_today": 17244,
+    "last_week_rank": 88,
+    "weekly_rank_change": 21,
+    "delta_current": -603,
+    "delta_percent": -5.5,
+    "delta_rank": -6,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/3513350"
+   },
+   {
+    "rank": 68,
+    "appid": "1366800",
+    "name": "Crosshair X",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1366800/header.jpg",
+    "current": 40313,
+    "peak_today": 45902,
+    "last_week_rank": 60,
+    "weekly_rank_change": -8,
+    "delta_current": 3229,
+    "delta_percent": 8.7,
+    "delta_rank": -3,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/1366800"
+   },
+   {
+    "rank": 69,
     "appid": "292030",
     "name": "The Witcher 3: Wild Hunt - Complete Edition",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg",
-    "current": 14286,
-    "peak_today": 26551,
-    "last_week_rank": 59,
-    "weekly_rank_change": -11,
-    "delta_current": 2764,
-    "delta_percent": 24.0,
-    "delta_rank": -2,
+    "current": 16873,
+    "peak_today": 27118,
+    "last_week_rank": 63,
+    "weekly_rank_change": -6,
+    "delta_current": 2587,
+    "delta_percent": 18.1,
+    "delta_rank": 1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/292030"
    },
    {
-    "rank": 71,
-    "appid": "1426210",
-    "name": "It Takes Two",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1426210/header.jpg",
-    "current": 6875,
-    "peak_today": 41260,
-    "last_week_rank": 113,
-    "weekly_rank_change": 42,
-    "delta_current": 2978,
-    "delta_percent": 76.4,
-    "delta_rank": 0,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1426210"
-   },
-   {
-    "rank": 72,
-    "appid": "291550",
-    "name": "Brawlhalla",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/291550/header.jpg",
-    "current": 11461,
-    "peak_today": 13022,
-    "last_week_rank": 67,
-    "weekly_rank_change": -5,
-    "delta_current": 2010,
-    "delta_percent": 21.3,
-    "delta_rank": 1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/291550"
-   },
-   {
-    "rank": 73,
+    "rank": 70,
     "appid": "244210",
     "name": "Assetto Corsa",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/244210/header.jpg",
-    "current": 9188,
-    "peak_today": 14104,
-    "last_week_rank": 82,
-    "weekly_rank_change": 9,
-    "delta_current": 1766,
-    "delta_percent": 23.8,
-    "delta_rank": 5,
+    "current": 10100,
+    "peak_today": 17033,
+    "last_week_rank": 75,
+    "weekly_rank_change": 5,
+    "delta_current": 912,
+    "delta_percent": 9.9,
+    "delta_rank": 3,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/244210"
    },
    {
-    "rank": 74,
-    "appid": "221100",
-    "name": "DayZ",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/221100/header.jpg",
-    "current": 29213,
-    "peak_today": 43131,
-    "last_week_rank": 69,
-    "weekly_rank_change": -5,
-    "delta_current": 5368,
-    "delta_percent": 22.5,
-    "delta_rank": -2,
+    "rank": 71,
+    "appid": "4530370",
+    "name": "Football Manager 27",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4530370/header.jpg",
+    "current": 37467,
+    "peak_today": 53479,
+    "last_week_rank": 64,
+    "weekly_rank_change": -7,
+    "delta_current": 6635,
+    "delta_percent": 21.5,
+    "delta_rank": -8,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/221100"
+    "url": "https://store.steampowered.com/app/4530370"
+   },
+   {
+    "rank": 72,
+    "appid": "1867240",
+    "name": "WARDOGS",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1867240/header.jpg",
+    "current": 31244,
+    "peak_today": 34995,
+    "last_week_rank": 53,
+    "weekly_rank_change": -19,
+    "delta_current": 5844,
+    "delta_percent": 23.0,
+    "delta_rank": -12,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/1867240"
+   },
+   {
+    "rank": 73,
+    "appid": "3405690",
+    "name": "EA SPORTS FC™ 26",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3405690/header.jpg",
+    "current": 12786,
+    "peak_today": 20128,
+    "last_week_rank": 66,
+    "weekly_rank_change": -7,
+    "delta_current": -616,
+    "delta_percent": -4.6,
+    "delta_rank": -9,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/3405690"
+   },
+   {
+    "rank": 74,
+    "appid": "3527290",
+    "name": "PEAK",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3527290/header.jpg",
+    "current": 13175,
+    "peak_today": 19231,
+    "last_week_rank": 80,
+    "weekly_rank_change": 6,
+    "delta_current": 1715,
+    "delta_percent": 15.0,
+    "delta_rank": 2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/3527290"
    },
    {
     "rank": 75,
     "appid": "1144200",
     "name": "Ready or Not",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1144200/header.jpg",
-    "current": 9521,
-    "peak_today": 16890,
-    "last_week_rank": 98,
-    "weekly_rank_change": 23,
-    "delta_current": 2828,
-    "delta_percent": 42.3,
-    "delta_rank": 2,
+    "current": 10276,
+    "peak_today": 18028,
+    "last_week_rank": 87,
+    "weekly_rank_change": 12,
+    "delta_current": 755,
+    "delta_percent": 7.9,
+    "delta_rank": 0,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1144200"
    },
    {
     "rank": 76,
-    "appid": "3527290",
-    "name": "PEAK",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3527290/header.jpg",
-    "current": 11460,
-    "peak_today": 16479,
-    "last_week_rank": 92,
-    "weekly_rank_change": 16,
-    "delta_current": 5427,
-    "delta_percent": 90.0,
-    "delta_rank": -1,
+    "appid": "5099290",
+    "name": "Dub Night Live",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/5099290/header.jpg",
+    "current": 10664,
+    "peak_today": 26875,
+    "last_week_rank": 145,
+    "weekly_rank_change": 69,
+    "delta_current": 1150,
+    "delta_percent": 12.1,
+    "delta_rank": 4,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/3527290"
+    "url": "https://store.steampowered.com/app/5099290"
    },
    {
     "rank": 77,
+    "appid": "221100",
+    "name": "DayZ",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/221100/header.jpg",
+    "current": 35669,
+    "peak_today": 48651,
+    "last_week_rank": 72,
+    "weekly_rank_change": -5,
+    "delta_current": 6456,
+    "delta_percent": 22.1,
+    "delta_rank": -3,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/221100"
+   },
+   {
+    "rank": 78,
     "appid": "2300320",
     "name": "Farming Simulator 25",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2300320/header.jpg",
-    "current": 15702,
-    "peak_today": 33011,
-    "last_week_rank": 83,
-    "weekly_rank_change": 6,
-    "delta_current": 2411,
-    "delta_percent": 18.1,
+    "current": 18973,
+    "peak_today": 38187,
+    "last_week_rank": 82,
+    "weekly_rank_change": 4,
+    "delta_current": 3271,
+    "delta_percent": 20.8,
     "delta_rank": -1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2300320"
    },
    {
-    "rank": 78,
+    "rank": 79,
+    "appid": "5538620",
+    "name": "Pigeon Agents",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/5538620/header.jpg",
+    "current": 1989,
+    "peak_today": 11732,
+    "last_week_rank": -1,
+    "weekly_rank_change": -80,
+    "delta_current": null,
+    "delta_percent": null,
+    "delta_rank": null,
+    "is_new_top100": true,
+    "url": "https://store.steampowered.com/app/5538620"
+   },
+   {
+    "rank": 80,
+    "appid": "1326470",
+    "name": "Sons Of The Forest",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1326470/header.jpg",
+    "current": 14883,
+    "peak_today": 29849,
+    "last_week_rank": 125,
+    "weekly_rank_change": 45,
+    "delta_current": 2779,
+    "delta_percent": 23.0,
+    "delta_rank": 2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/1326470"
+   },
+   {
+    "rank": 81,
+    "appid": "291550",
+    "name": "Brawlhalla",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/291550/header.jpg",
+    "current": 12333,
+    "peak_today": 13937,
+    "last_week_rank": 70,
+    "weekly_rank_change": -11,
+    "delta_current": 872,
+    "delta_percent": 7.6,
+    "delta_rank": -9,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/291550"
+   },
+   {
+    "rank": 82,
     "appid": "294100",
     "name": "RimWorld",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/294100/header.jpg",
-    "current": 24434,
-    "peak_today": 32109,
-    "last_week_rank": 75,
-    "weekly_rank_change": -3,
-    "delta_current": 3126,
-    "delta_percent": 14.7,
-    "delta_rank": 2,
+    "current": 26605,
+    "peak_today": 32657,
+    "last_week_rank": 78,
+    "weekly_rank_change": -4,
+    "delta_current": 2171,
+    "delta_percent": 8.9,
+    "delta_rank": -4,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/294100"
    },
    {
-    "rank": 79,
-    "appid": "892970",
-    "name": "Valheim",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/892970/header.jpg",
-    "current": 21087,
-    "peak_today": 26228,
-    "last_week_rank": 71,
-    "weekly_rank_change": -8,
-    "delta_current": 5202,
-    "delta_percent": 32.7,
-    "delta_rank": -5,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/892970"
-   },
-   {
-    "rank": 80,
-    "appid": "5099290",
-    "name": "Dub Night Live",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/5099290/header.jpg",
-    "current": 9514,
-    "peak_today": 24227,
-    "last_week_rank": 160,
-    "weekly_rank_change": 80,
-    "delta_current": 2753,
-    "delta_percent": 40.7,
-    "delta_rank": 13,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/5099290"
-   },
-   {
-    "rank": 81,
+    "rank": 83,
     "appid": "1142710",
     "name": "Total War: WARHAMMER III",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1142710/header.jpg",
-    "current": 19098,
-    "peak_today": 27731,
-    "last_week_rank": 88,
-    "weekly_rank_change": 7,
-    "delta_current": 3188,
-    "delta_percent": 20.0,
+    "current": 21653,
+    "peak_today": 27156,
+    "last_week_rank": 84,
+    "weekly_rank_change": 1,
+    "delta_current": 2555,
+    "delta_percent": 13.4,
     "delta_rank": -2,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1142710"
    },
    {
-    "rank": 82,
-    "appid": "1326470",
-    "name": "Sons Of The Forest",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1326470/header.jpg",
-    "current": 12104,
-    "peak_today": 28654,
-    "last_week_rank": 188,
-    "weekly_rank_change": 106,
-    "delta_current": 4733,
-    "delta_percent": 64.2,
-    "delta_rank": 0,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/1326470"
-   },
-   {
-    "rank": 83,
-    "appid": "3678970",
-    "name": "TBH: Task Bar Hero",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3678970/header.jpg",
-    "current": 54776,
-    "peak_today": 68985,
-    "last_week_rank": 74,
-    "weekly_rank_change": -9,
-    "delta_current": 632,
-    "delta_percent": 1.2,
-    "delta_rank": 1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/3678970"
-   },
-   {
     "rank": 84,
+    "appid": "892970",
+    "name": "Valheim",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/892970/header.jpg",
+    "current": 27163,
+    "peak_today": 32397,
+    "last_week_rank": 73,
+    "weekly_rank_change": -11,
+    "delta_current": 6076,
+    "delta_percent": 28.8,
+    "delta_rank": -5,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/892970"
+   },
+   {
+    "rank": 85,
     "appid": "2399830",
     "name": "ARK: Survival Ascended",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2399830/header.jpg",
-    "current": 30570,
-    "peak_today": 33439,
-    "last_week_rank": 76,
-    "weekly_rank_change": -8,
-    "delta_current": 6200,
-    "delta_percent": 25.4,
-    "delta_rank": 1,
+    "current": 36205,
+    "peak_today": 36869,
+    "last_week_rank": 79,
+    "weekly_rank_change": -6,
+    "delta_current": 5635,
+    "delta_percent": 18.4,
+    "delta_rank": -1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/2399830"
    },
    {
-    "rank": 85,
-    "appid": "960090",
-    "name": "Bloons TD 6",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/960090/header.jpg",
-    "current": 9568,
-    "peak_today": 11210,
+    "rank": 86,
+    "appid": "739630",
+    "name": "Phasmophobia",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/739630/header.jpg",
+    "current": 12257,
+    "peak_today": 15473,
     "last_week_rank": 77,
-    "weekly_rank_change": -8,
-    "delta_current": 504,
-    "delta_percent": 5.6,
-    "delta_rank": 1,
+    "weekly_rank_change": -9,
+    "delta_current": 1968,
+    "delta_percent": 19.1,
+    "delta_rank": 2,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/960090"
+    "url": "https://store.steampowered.com/app/739630"
    },
    {
-    "rank": 86,
+    "rank": 87,
+    "appid": "2183900",
+    "name": "Warhammer 40,000: Space Marine 2",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/header.jpg",
+    "current": 10707,
+    "peak_today": 17726,
+    "last_week_rank": 102,
+    "weekly_rank_change": 15,
+    "delta_current": 576,
+    "delta_percent": 5.7,
+    "delta_rank": 2,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/2183900"
+   },
+   {
+    "rank": 88,
+    "appid": "3678970",
+    "name": "TBH: Task Bar Hero",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/3678970/header.jpg",
+    "current": 51804,
+    "peak_today": 67279,
+    "last_week_rank": 81,
+    "weekly_rank_change": -7,
+    "delta_current": -2972,
+    "delta_percent": -5.4,
+    "delta_rank": -5,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/3678970"
+   },
+   {
+    "rank": 89,
+    "appid": "2622380",
+    "name": "ELDEN RING NIGHTREIGN",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2622380/header.jpg",
+    "current": 11573,
+    "peak_today": 33632,
+    "last_week_rank": 109,
+    "weekly_rank_change": 20,
+    "delta_current": -307,
+    "delta_percent": -2.6,
+    "delta_rank": 1,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/2622380"
+   },
+   {
+    "rank": 90,
+    "appid": "813780",
+    "name": "Age of Empires II: Definitive Edition",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/813780/header.jpg",
+    "current": 19004,
+    "peak_today": 23582,
+    "last_week_rank": 86,
+    "weekly_rank_change": -4,
+    "delta_current": 1199,
+    "delta_percent": 6.7,
+    "delta_rank": -3,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/813780"
+   },
+   {
+    "rank": 91,
     "appid": "5335510",
     "name": "Moon Sweepers",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/5335510/header.jpg",
-    "current": 20917,
-    "peak_today": 24273,
-    "last_week_rank": 149,
-    "weekly_rank_change": 63,
-    "delta_current": 3113,
-    "delta_percent": 17.5,
+    "current": 25151,
+    "peak_today": 26815,
+    "last_week_rank": 100,
+    "weekly_rank_change": 9,
+    "delta_current": 4234,
+    "delta_percent": 20.2,
     "delta_rank": -5,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/5335510"
    },
    {
-    "rank": 87,
-    "appid": "813780",
-    "name": "Age of Empires II: Definitive Edition",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/813780/header.jpg",
-    "current": 17805,
-    "peak_today": 21239,
-    "last_week_rank": 86,
-    "weekly_rank_change": -1,
-    "delta_current": 5000,
-    "delta_percent": 39.0,
-    "delta_rank": 0,
+    "rank": 92,
+    "appid": "960090",
+    "name": "Bloons TD 6",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/960090/header.jpg",
+    "current": 10505,
+    "peak_today": 10841,
+    "last_week_rank": 83,
+    "weekly_rank_change": -9,
+    "delta_current": 937,
+    "delta_percent": 9.8,
+    "delta_rank": -7,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/813780"
+    "url": "https://store.steampowered.com/app/960090"
    },
    {
-    "rank": 88,
-    "appid": "739630",
-    "name": "Phasmophobia",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/739630/header.jpg",
-    "current": 10289,
-    "peak_today": 10904,
-    "last_week_rank": 80,
-    "weekly_rank_change": -8,
-    "delta_current": 3630,
-    "delta_percent": 54.5,
-    "delta_rank": -5,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/739630"
-   },
-   {
-    "rank": 89,
-    "appid": "2183900",
-    "name": "Warhammer 40,000: Space Marine 2",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/header.jpg",
-    "current": 10131,
-    "peak_today": 17290,
-    "last_week_rank": 104,
-    "weekly_rank_change": 15,
-    "delta_current": 1742,
-    "delta_percent": 20.8,
-    "delta_rank": 1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/2183900"
-   },
-   {
-    "rank": 90,
-    "appid": "2622380",
-    "name": "ELDEN RING NIGHTREIGN",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2622380/header.jpg",
-    "current": 11880,
-    "peak_today": 32034,
-    "last_week_rank": 116,
-    "weekly_rank_change": 26,
-    "delta_current": 3456,
-    "delta_percent": 41.0,
-    "delta_rank": 5,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/2622380"
-   },
-   {
-    "rank": 91,
+    "rank": 93,
     "appid": "1818450",
     "name": "STALZONE",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/1818450/header.jpg",
-    "current": 8273,
-    "peak_today": 33492,
-    "last_week_rank": 85,
-    "weekly_rank_change": -6,
-    "delta_current": 1409,
-    "delta_percent": 20.5,
-    "delta_rank": 0,
+    "current": 9420,
+    "peak_today": 33655,
+    "last_week_rank": 90,
+    "weekly_rank_change": -3,
+    "delta_current": 1147,
+    "delta_percent": 13.9,
+    "delta_rank": -2,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/1818450"
    },
    {
-    "rank": 92,
-    "appid": "4126040",
-    "name": "Aniimo",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4126040/header.jpg",
-    "current": 11857,
-    "peak_today": 17831,
-    "last_week_rank": 73,
-    "weekly_rank_change": -19,
-    "delta_current": 919,
-    "delta_percent": 8.4,
-    "delta_rank": -3,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/4126040"
-   },
-   {
-    "rank": 93,
+    "rank": 94,
     "appid": "594650",
     "name": "Hunt: Showdown 1896",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/594650/header.jpg",
-    "current": 8248,
-    "peak_today": 26546,
-    "last_week_rank": 81,
-    "weekly_rank_change": -12,
-    "delta_current": 1963,
-    "delta_percent": 31.2,
-    "delta_rank": -5,
+    "current": 9758,
+    "peak_today": 26715,
+    "last_week_rank": 85,
+    "weekly_rank_change": -9,
+    "delta_current": 1510,
+    "delta_percent": 18.3,
+    "delta_rank": -1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/594650"
    },
    {
-    "rank": 94,
+    "rank": 95,
     "appid": "251570",
     "name": "7 Days to Die",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/251570/header.jpg",
-    "current": 17747,
-    "peak_today": 26139,
-    "last_week_rank": 91,
-    "weekly_rank_change": -3,
-    "delta_current": 3868,
-    "delta_percent": 27.9,
-    "delta_rank": -2,
+    "current": 20691,
+    "peak_today": 26800,
+    "last_week_rank": 94,
+    "weekly_rank_change": -1,
+    "delta_current": 2944,
+    "delta_percent": 16.6,
+    "delta_rank": -1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/251570"
    },
    {
-    "rank": 95,
+    "rank": 96,
     "appid": "534380",
     "name": "Dying Light 2 Stay Human: Reloaded Edition",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/534380/header.jpg",
-    "current": 9899,
-    "peak_today": 24692,
+    "current": 10601,
+    "peak_today": 24827,
     "last_week_rank": 99,
-    "weekly_rank_change": 4,
-    "delta_current": 2428,
-    "delta_percent": 32.5,
-    "delta_rank": 2,
+    "weekly_rank_change": 3,
+    "delta_current": 702,
+    "delta_percent": 7.1,
+    "delta_rank": -1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/534380"
    },
    {
-    "rank": 96,
+    "rank": 97,
     "appid": "3932890",
     "name": "Escape from Tarkov",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/3932890/header.jpg",
-    "current": 15160,
-    "peak_today": 33984,
-    "last_week_rank": 95,
-    "weekly_rank_change": -1,
-    "delta_current": 2887,
-    "delta_percent": 23.5,
-    "delta_rank": 4,
+    "current": 28968,
+    "peak_today": 34740,
+    "last_week_rank": 98,
+    "weekly_rank_change": 1,
+    "delta_current": 13808,
+    "delta_percent": 91.1,
+    "delta_rank": -1,
     "is_new_top100": false,
     "url": "https://store.steampowered.com/app/3932890"
    },
    {
-    "rank": 97,
-    "appid": "2073850",
-    "name": "THE FINALS",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2073850/header.jpg",
-    "current": 10280,
-    "peak_today": 12181,
-    "last_week_rank": 84,
-    "weekly_rank_change": -13,
-    "delta_current": 1573,
-    "delta_percent": 18.1,
-    "delta_rank": -1,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/2073850"
-   },
-   {
     "rank": 98,
-    "appid": "4162040",
-    "name": "Zenless Zone Zero",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4162040/header.jpg",
-    "current": 5642,
-    "peak_today": 7155,
-    "last_week_rank": 87,
-    "weekly_rank_change": -11,
-    "delta_current": 1000,
-    "delta_percent": 21.5,
-    "delta_rank": 1,
+    "appid": "4126040",
+    "name": "Aniimo",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/4126040/header.jpg",
+    "current": 12204,
+    "peak_today": 16137,
+    "last_week_rank": 76,
+    "weekly_rank_change": -22,
+    "delta_current": 347,
+    "delta_percent": 2.9,
+    "delta_rank": -6,
     "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/4162040"
+    "url": "https://store.steampowered.com/app/4126040"
    },
    {
     "rank": 99,
-    "appid": "2272360",
-    "name": "Warhammer 40,000: Dawn of War IV",
-    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2272360/header.jpg",
-    "current": 11984,
-    "peak_today": 14277,
-    "last_week_rank": 70,
-    "weekly_rank_change": -29,
-    "delta_current": 1819,
-    "delta_percent": 17.9,
-    "delta_rank": -5,
-    "is_new_top100": false,
-    "url": "https://store.steampowered.com/app/2272360"
-   },
-   {
-    "rank": 100,
     "appid": "2073620",
     "name": "Arena Breakout: Infinite",
     "image": "https://cdn.akamai.steamstatic.com/steam/apps/2073620/header.jpg",
-    "current": 12746,
-    "peak_today": 20826,
-    "last_week_rank": 94,
-    "weekly_rank_change": -6,
+    "current": 14466,
+    "peak_today": 22981,
+    "last_week_rank": 95,
+    "weekly_rank_change": -4,
+    "delta_current": 1720,
+    "delta_percent": 13.5,
+    "delta_rank": 1,
+    "is_new_top100": false,
+    "url": "https://store.steampowered.com/app/2073620"
+   },
+   {
+    "rank": 100,
+    "appid": "714010",
+    "name": "Aimlabs",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/714010/header.jpg",
+    "current": 2412,
+    "peak_today": 5124,
+    "last_week_rank": 93,
+    "weekly_rank_change": -7,
     "delta_current": null,
     "delta_percent": null,
     "delta_rank": null,
     "is_new_top100": true,
-    "url": "https://store.steampowered.com/app/2073620"
+    "url": "https://store.steampowered.com/app/714010"
    }
   ]
  },
@@ -2224,7 +2233,7 @@
    "id": "BV16io9YTEqH",
    "title": "《崩坏：星穹铁道》动画短片：「那安息的长夜」",
    "channel": "崩坏星穹铁道",
-   "views": 6884200,
+   "views": 6884630,
    "thumbnail": "https://i2.hdslb.com/bfs/archive/e1cf64a913adfc4f5270eb8d433fef3fa8ccc6ea.jpg",
    "url": "https://www.bilibili.com/video/BV16io9YTEqH"
   },
@@ -2232,7 +2241,7 @@
    "id": "BV1HTZpYSExJ",
    "title": "《绝区零》星徽骑士EP丨拂晓之空 闪耀之誓",
    "channel": "绝区零",
-   "views": 2311670,
+   "views": 2312132,
    "thumbnail": "https://i0.hdslb.com/bfs/archive/0befc44eedcb3d02d9a74fc266dfb665584cb219.jpg",
    "url": "https://www.bilibili.com/video/BV1HTZpYSExJ"
   },
@@ -2240,7 +2249,7 @@
    "id": "BV1JcZtYFEDq",
    "title": "《鸣潮》0.1版本PV | 缩拉里斯",
    "channel": "鸣潮",
-   "views": 3624925,
+   "views": 3625476,
    "thumbnail": "https://i2.hdslb.com/bfs/archive/50adc40a88c34dde385607e959a4bdffeea67dc7.jpg",
    "url": "https://www.bilibili.com/video/BV1JcZtYFEDq"
   },
@@ -2248,7 +2257,7 @@
    "id": "BV1H5Z4YhEsn",
    "title": "海龟汤（2）",
    "channel": "高斯Goh",
-   "views": 11799807,
+   "views": 11802266,
    "thumbnail": "https://i0.hdslb.com/bfs/archive/c8a1daa4391f2035a51909bbdb4ca172716e7b88.jpg",
    "url": "https://www.bilibili.com/video/BV1H5Z4YhEsn"
   },
@@ -2256,7 +2265,7 @@
    "id": "BV1NLZHYxEdH",
    "title": "《ARK no NIGHTS》即将上映",
    "channel": "明日方舟",
-   "views": 2250261,
+   "views": 2250369,
    "thumbnail": "https://i1.hdslb.com/bfs/archive/ec3ff9cf844dae6863fe3f9ee66e947001f551b3.jpg",
    "url": "https://www.bilibili.com/video/BV1NLZHYxEdH"
   },
@@ -2264,7 +2273,7 @@
    "id": "BV1GyZYYNErW",
    "title": "我的世界克苏鲁全集：一口气看完",
    "channel": "这名玩家",
-   "views": 25906936,
+   "views": 25908943,
    "thumbnail": "https://i1.hdslb.com/bfs/archive/1aa8b3a330458604faf74604d29cf3520983644c.jpg",
    "url": "https://www.bilibili.com/video/BV1GyZYYNErW"
   },
@@ -2272,7 +2281,7 @@
    "id": "BV1GEZEYdEwn",
    "title": "《王 牌 空 姐》",
    "channel": "老番茄",
-   "views": 4262173,
+   "views": 4263098,
    "thumbnail": "https://i1.hdslb.com/bfs/archive/e47ed3d07ad1bce4785214aea83cb03a3ac35c33.jpg",
    "url": "https://www.bilibili.com/video/BV1GEZEYdEwn"
   },
@@ -2280,7 +2289,7 @@
    "id": "BV19AZWY3EHr",
    "title": "发个旧视频证明还在永久免费",
    "channel": "慕讯公益",
-   "views": 1668158,
+   "views": 1668219,
    "thumbnail": "https://i1.hdslb.com/bfs/archive/7a55b2c7e33985862bb9cbb79f5bc8c5d52662ee.jpg",
    "url": "https://www.bilibili.com/video/BV19AZWY3EHr"
   },
@@ -2288,7 +2297,7 @@
    "id": "BV1eqZJYaESc",
    "title": "“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”",
    "channel": "换影循迹官方",
-   "views": 3411498,
+   "views": 3411515,
    "thumbnail": "https://i2.hdslb.com/bfs/archive/622e3d9a5d3dd5bbe81eaf137a5adacf5597d432.jpg",
    "url": "https://www.bilibili.com/video/BV1eqZJYaESc"
   },
@@ -2296,7 +2305,7 @@
    "id": "BV17tZhYMEDq",
    "title": "射手，我们该算算旧账了！",
    "channel": "尴尬的铁根er",
-   "views": 5168836,
+   "views": 5168966,
    "thumbnail": "https://i1.hdslb.com/bfs/archive/48721f89537d8266b2a450574ba6932cf9c996bd.jpg",
    "url": "https://www.bilibili.com/video/BV17tZhYMEDq"
   },
@@ -2304,7 +2313,7 @@
    "id": "BV1qKZzYsECv",
    "title": "最感动结局《说谎公主与盲眼王子》",
    "channel": "谢谢我很喜欢丨",
-   "views": 7093254,
+   "views": 7093696,
    "thumbnail": "https://i2.hdslb.com/bfs/archive/bfb36f66382cf35b8618b876c0749d338a0a1a11.jpg",
    "url": "https://www.bilibili.com/video/BV1qKZzYsECv"
   },
@@ -2312,7 +2321,7 @@
    "id": "BV1bRZWYiEmb",
    "title": "4月1日版本更新速览丨新干员新武器即将加入！",
    "channel": "三角洲行动",
-   "views": 3345289,
+   "views": 3345302,
    "thumbnail": "https://i2.hdslb.com/bfs/archive/8c522844633eef2a315b8a01401c8fcbe904d0fd.jpg",
    "url": "https://www.bilibili.com/video/BV1bRZWYiEmb"
   },
@@ -2320,7 +2329,7 @@
    "id": "BV1pJfNYrExn",
    "title": "当我在游戏里为“狙击手”拍照...【绝区零摄影】",
    "channel": "语堂天天啃土",
-   "views": 2555159,
+   "views": 2555232,
    "thumbnail": "https://i1.hdslb.com/bfs/archive/c790eacf98e1979d0d32744987e4d8d16a0a0bb5.jpg",
    "url": "https://www.bilibili.com/video/BV1pJfNYrExn"
   },
@@ -2328,7 +2337,7 @@
    "id": "BV1j4Z4YpELF",
    "title": "请选择你的穿搭！永劫无间新模式“衣V衣”实机演示",
    "channel": "永劫无间官方",
-   "views": 2690604,
+   "views": 2690612,
    "thumbnail": "https://i0.hdslb.com/bfs/archive/625630e44c77d5bf415fb4c4fe442d713aaa36c3.jpg",
    "url": "https://www.bilibili.com/video/BV1j4Z4YpELF"
   },
@@ -2336,7 +2345,7 @@
    "id": "BV1EKZnYkEqB",
    "title": "双影奇境 第八期，大结局，鲤鱼Ace解说",
    "channel": "鲤鱼Ace",
-   "views": 11531302,
+   "views": 11538355,
    "thumbnail": "https://i1.hdslb.com/bfs/archive/38a9d7c7ea20a70431c5f54dec4dce84d6bd074a.jpg",
    "url": "https://www.bilibili.com/video/BV1EKZnYkEqB"
   },
@@ -2344,7 +2353,7 @@
    "id": "BV1tNfAYVEDT",
    "title": "【崩铁】遐蝶综合测评：死龙一喷！武器对比+抽取建议+配队思路+星魂提升，砍队友型大C",
    "channel": "卡特亚",
-   "views": 3363176,
+   "views": 3363221,
    "thumbnail": "https://i0.hdslb.com/bfs/archive/1c0432806a7dfada62d5be0d7e2dd9f50c261b0a.jpg",
    "url": "https://www.bilibili.com/video/BV1tNfAYVEDT"
   },
@@ -2352,7 +2361,7 @@
    "id": "BV1anZnYAERq",
    "title": "牛奶奶才是唯一真神.丨恐怖游戏《地狱钱汤》重制版03",
    "channel": "小熊flippy",
-   "views": 800673,
+   "views": 800787,
    "thumbnail": "https://i2.hdslb.com/bfs/archive/1a2fc124d288f705c8436ac4f74b7d3d369107f4.jpg",
    "url": "https://www.bilibili.com/video/BV1anZnYAERq"
   },
@@ -2360,7 +2369,7 @@
    "id": "BV1QTZWYBE8W",
    "title": "还有12小时，我们做了4年的游戏就要上线了……",
    "channel": "开放空间官方",
-   "views": 1426604,
+   "views": 1426807,
    "thumbnail": "https://i1.hdslb.com/bfs/archive/4cbc55d8f6931a03044b97f06ca68bdd9848e99c.jpg",
    "url": "https://www.bilibili.com/video/BV1QTZWYBE8W"
   },
@@ -2368,7 +2377,7 @@
    "id": "BV1T2ZBYuEwV",
    "title": "大合集",
    "channel": "和平精英毁约y",
-   "views": 4750337,
+   "views": 4750339,
    "thumbnail": "https://i0.hdslb.com/bfs/archive/8abebe93804672a68a77f5c1e0b2b12906be2a30.jpg",
    "url": "https://www.bilibili.com/video/BV1T2ZBYuEwV"
   },
@@ -2376,12 +2385,303 @@
    "id": "BV1VmZqYUE87",
    "title": "就算失败，我也想知道自己倒在距离终点多远的地方",
    "channel": "阿喵的小生活",
-   "views": 5611244,
+   "views": 5611281,
    "thumbnail": "https://i0.hdslb.com/bfs/archive/04a15809b8ccde2447e1a0a42395f0a199f50543.jpg",
    "url": "https://www.bilibili.com/video/BV1VmZqYUE87"
   }
  ],
  "news": [
+  {
+   "source": "IGN",
+   "lang": "en",
+   "title": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+   "url": "https://www.ign.com/articles/best-deals-for-december-26-2026",
+   "publishedAt": "2026-12-26T22:16:49+00:00",
+   "title_ko": "오늘의 최고 할인: 메트로이드 레이비너스, 드래곤 퀘스트 XI S, 스플래툰 3 아트북 외"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+   "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+   "publishedAt": "2026-12-26T19:44:26+00:00",
+   "title_ko": "비공식 포트를 통해 PC 버전으로 이식된 잭 앤 덱스터 레이싱 게임"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+   "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+   "publishedAt": "2026-12-26T18:29:55+00:00",
+   "title_ko": "스파이크 춘소프트, 단간론파 2x2 유출 영상에 대해 강경 대응 및 법적 조치 시사"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+   "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+   "publishedAt": "2026-12-26T18:00:00+00:00",
+   "title_ko": "씨프: 더 타니쉬드 미러는 26년 만의 공식 추가 콘텐츠이지만 팬 미션들의 기여가 큼"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+   "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+   "publishedAt": "2026-12-26T18:00:00+00:00",
+   "title_ko": "곤충 뇌를 이용한 둠 플레이 등 2026년 하드웨어 하이라이트 소개"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "SOOP, 내년 콘텐츠·이벤트 지원 총 120억 원으로 확대",
+   "url": "https://www.gamemeca.com/view.php?gid=1786422",
+   "publishedAt": "2026-12-26T17:53:15+00:00"
+  },
+  {
+   "source": "IGN",
+   "lang": "en",
+   "title": "What to Expect From Nintendo in 2027",
+   "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+   "publishedAt": "2026-12-26T17:00:00+00:00",
+   "title_ko": "닌텐도의 2027년 전망"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+   "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+   "publishedAt": "2026-12-26T17:00:00+00:00",
+   "title_ko": "PC 게이머 FPS 전문 에디터 모건 파크의 올해의 게임 Top 10"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+   "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+   "publishedAt": "2026-12-26T16:00:00+00:00",
+   "title_ko": "스타듀 밸리는 여전히 코지 게임의 제왕이며 이는 건전한 현상임"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+   "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
+   "publishedAt": "2026-12-26T16:00:00+00:00",
+   "title_ko": "레이저 울버린 V4 Pro는 커스터마이징을 강화하여 테스트한 제품 중 최고임"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "Remember when copy protection was fun?",
+   "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+   "publishedAt": "2026-12-26T15:00:00+00:00",
+   "title_ko": "복제 방지 기술이 재미있었던 시절을 기억하는가?"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "[포토] 유저 참여 공간 가득, SOOP 스트리머 대상 현장",
+   "url": "https://www.gamemeca.com/view.php?gid=1786413",
+   "publishedAt": "2026-12-26T14:34:28+00:00"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
+   "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+   "publishedAt": "2026-12-26T14:00:00+00:00",
+   "title_ko": "2026년 최고의 게이밍 CPU로 선정된 인텔 코어 울트라 7 270K 플러스"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+   "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+   "publishedAt": "2026-12-26T14:00:00+00:00",
+   "title_ko": "스팀 머신에 대한 인터넷의 평가와 상관없이 밸브가 소신을 지키기를 바람"
+  },
+  {
+   "source": "4Gamer",
+   "lang": "ja",
+   "title": "TVアニメ「機動戦士ガンダムRG XARX-ZERO」，2027年4月放送開始。新作ゲーム「GUNDAM ROGUE ORBIT」と世界観を共有する“RGプロジェクト”の一環",
+   "url": "https://www.4gamer.net/games/013/G101360/20261225072/",
+   "publishedAt": "2026-12-26T13:30:00+00:00",
+   "title_ko": "TV 애니메이션 '기동전사 건담 RG XARX-ZERO' 2027년 4월 방영, 신작 게임과 세계관 공유"
+  },
+  {
+   "source": "Eurogamer",
+   "lang": "en",
+   "title": "The 50 best games of 2026, ranked: 50-41",
+   "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+   "publishedAt": "2026-12-26T13:00:00+00:00",
+   "title_ko": "2026년 최고의 게임 50선 랭킹: 50~41위"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "SOOP 홍기석 부문장 \"플랫폼서 가장 중요한 건 커뮤니티\"",
+   "url": "https://www.gamemeca.com/view.php?gid=1786412",
+   "publishedAt": "2026-12-26T12:37:37+00:00"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "Best deals on gaming laptops",
+   "url": "https://www.pcgamer.com/gaming-laptop-deals/",
+   "publishedAt": "2026-12-26T12:15:06+00:00",
+   "title_ko": "게이밍 노트북 베스트 딜"
+  },
+  {
+   "source": "PC Gamer",
+   "lang": "en",
+   "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+   "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+   "publishedAt": "2026-12-26T12:00:00+00:00",
+   "title_ko": "2026년 최고의 게이밍 핸드헬드로 선정된 에이서 프레데터 아틀라스 8"
+  },
+  {
+   "source": "4Gamer",
+   "lang": "ja",
+   "title": "「プリコネフェス2027」は2027年2月13日にオンライン開催。エウロスやラビリスタ（ニューイヤー），アネモネ（ニューイヤー）の発表も",
+   "url": "https://www.4gamer.net/games/387/G038749/20261225030/",
+   "publishedAt": "2026-12-26T12:00:00+00:00",
+   "title_ko": "‘프리코네 페스 2027’ 2027년 2월 13일 온라인 개최, 신규 캐릭터 정보 공개"
+  },
+  {
+   "source": "GamesIndustry.biz",
+   "lang": "en",
+   "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
+   "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+   "publishedAt": "2026-12-26T11:55:00+00:00",
+   "title_ko": "텐센트로부터 독립한 벌크헤드 CEO 조 브라머 인터뷰"
+  },
+  {
+   "source": "Eurogamer",
+   "lang": "en",
+   "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+   "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
+   "publishedAt": "2026-12-26T10:00:00+00:00",
+   "title_ko": "젤다의 전설 시간의 오카리나 사리아의 노래를 처음 들었을 때의 감상"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "캡콤, 바이오하자드 레퀴엠 스팀판 데누보 삭제",
+   "url": "https://www.gamemeca.com/view.php?gid=1786407",
+   "publishedAt": "2026-12-26T09:36:55+00:00"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "섀도우버스, AI 부정 막으려 대회 참가자 촬영 의무화",
+   "url": "https://www.gamemeca.com/view.php?gid=1786394",
+   "publishedAt": "2026-12-26T09:35:47+00:00"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "일본 질병분류, 게임장애 대신 ‘게임행동증’반영",
+   "url": "https://www.gamemeca.com/view.php?gid=1786393",
+   "publishedAt": "2026-12-26T09:35:10+00:00"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "‘압긍’ 기록한 댄스 액션 아덴, 후속작 공식 발표",
+   "url": "https://www.gamemeca.com/view.php?gid=1786395",
+   "publishedAt": "2026-12-26T09:34:07+00:00"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "일본 도스파라 운영사, 727만 고객 정보 유출 정황",
+   "url": "https://www.gamemeca.com/view.php?gid=1786396",
+   "publishedAt": "2026-12-26T09:33:40+00:00"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "블리자드, 중국 공안 공조해 와우 사설 서버 40명 체포",
+   "url": "https://www.gamemeca.com/view.php?gid=1786406",
+   "publishedAt": "2026-12-26T09:32:59+00:00"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "스팀 ‘AI 사용’ 표기 게임 추천율, 기존 대비 18%p 낮아",
+   "url": "https://www.gamemeca.com/view.php?gid=1786408",
+   "publishedAt": "2026-12-26T09:31:35+00:00"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "LPL 창단 멤버 OMG·NIP, 2027년 리그 불참 선언",
+   "url": "https://www.gamemeca.com/view.php?gid=1786409",
+   "publishedAt": "2026-12-26T09:30:33+00:00"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "강력해진 UN군이 온다, 타르코프 시즌 2 상세 정보 공개",
+   "url": "https://www.gamemeca.com/view.php?gid=1786248",
+   "publishedAt": "2026-12-26T07:00:00+00:00"
+  },
+  {
+   "source": "4Gamer",
+   "lang": "ja",
+   "title": "「Escape from Tarkov」のSeason2“UNTAR Control”が開幕。4Gamerプロモコード配布中",
+   "url": "https://www.4gamer.net/games/375/G037564/20261225017/",
+   "publishedAt": "2026-12-26T07:00:00+00:00",
+   "title_ko": "탈콥 시즌2 UNTAR Control 개막, 프로모 코드 배포 중"
+  },
+  {
+   "source": "4Gamer",
+   "lang": "ja",
+   "title": "「プロセカ」，総集編イベント「バーチャル・シンガー Memories」を開催",
+   "url": "https://www.4gamer.net/games/476/G047609/20261225054/",
+   "publishedAt": "2026-12-26T06:00:00+00:00",
+   "title_ko": "프로세카, 총집편 이벤트 '버추얼 싱어 메모리즈' 개최"
+  },
+  {
+   "source": "4Gamer",
+   "lang": "ja",
+   "title": "都市伝説を拳で鎮圧せよ。「世界虚構管理連盟: WPCA」クローズドαテストで見えたハンティングアクションの気持ちよさ【プレイレポ】",
+   "url": "https://www.4gamer.net/games/039/G103932/20261225032/",
+   "publishedAt": "2026-12-26T03:00:00+00:00",
+   "title_ko": "세계허구관리연맹 WPCA 클로즈드 알파 테스트 플레이 리포트"
+  },
+  {
+   "source": "4Gamer",
+   "lang": "ja",
+   "title": "「GTA6」のバイスシティで昼飯にするなら？リトルキューバのパン屋を想像して作るキューバサンド。俺のコラボカフェ：Menu 095",
+   "url": "https://www.4gamer.net/games/448/G044868/20261221040/",
+   "publishedAt": "2026-12-26T02:15:00+00:00",
+   "title_ko": "GTA6 바이스 시티 리틀 쿠바 빵집을 상상하며 만든 쿠바샌드 콜라보 카페 메뉴"
+  },
+  {
+   "source": "게임메카",
+   "lang": "ko",
+   "title": "[인디言] 30년 아트 베테랑 \"AI가 두려워 AI와 만들었다\"",
+   "url": "https://www.gamemeca.com/view.php?gid=1786341",
+   "publishedAt": "2026-12-26T02:10:00+00:00"
+  },
+  {
+   "source": "4Gamer",
+   "lang": "ja",
+   "title": "「勝利の女神：NIKKE」，新年SP放送を12月27日19：00から配信。冬の装いのラプンツェルと紅蓮を描いたビジュアルも公開",
+   "url": "https://www.4gamer.net/games/456/G045622/20261225046/",
+   "publishedAt": "2026-12-26T02:00:00+00:00",
+   "title_ko": "니케, 연말 특별 방송 12월 27일 진행 및 겨울 의상 비주얼 공개"
+  },
+  {
+   "source": "GameLook",
+   "lang": "zh",
+   "title": "腾讯 Hy3D+ Astra 6.3，我找到了性价比最高的 3D 游戏开发组合【附3个玩法】",
+   "url": "http://www.gamelook.com.cn/2026/12/609563/",
+   "publishedAt": "2026-12-26T01:47:20+00:00",
+   "title_ko": "텐센트 Hy3D+ Astra 6.3을 활용한 가성비 3D 게임 개발 조합"
+  },
   {
    "source": "게임메카",
    "lang": "ko",
@@ -2395,7 +2695,7 @@
    "title": "Boxing Day PC gaming deals 2026",
    "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
    "publishedAt": "2026-12-25T20:00:00+00:00",
-   "title_ko": "박싱데이 PC 게이밍 할인 2026"
+   "title_ko": "2026년 박싱데이 PC 게이밍 할인 정보"
   },
   {
    "source": "PC Gamer",
@@ -2403,7 +2703,7 @@
    "title": "Genuine question: does anyone really care about DLSS 5 now?",
    "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
    "publishedAt": "2026-12-25T18:00:00+00:00",
-   "title_ko": "진지한 질문: 지금 DLSS 5를 진정으로 신경 쓰는 사람이 있는가?"
+   "title_ko": "DLSS 5에 대해 진정으로 관심을 갖는 사람이 있는가?"
   },
   {
    "source": "PC Gamer",
@@ -2411,39 +2711,7 @@
    "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
    "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
    "publishedAt": "2026-12-25T18:00:00+00:00",
-   "title_ko": "파라라이브스는 오랜만에 마음에 든 인생 시뮬레이션이자 장르에 대한 희망의 불꽃 같다"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-   "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-   "publishedAt": "2026-12-25T17:00:00+00:00",
-   "title_ko": "올해 가장 좋아하는 협동 게임은 리플레이성이 부족하지만, 그것이 바로 내가 이 게임을 사랑하는 이유다"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-   "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-   "publishedAt": "2026-12-25T16:00:00+00:00",
-   "title_ko": "저녁과 주말을 도커 컨테이너 설치에 쓰며 NAS에 빠지는 것은 결코 너무 늦지 않다는 것을 배웠다"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-   "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-   "publishedAt": "2026-12-25T16:00:00+00:00",
-   "title_ko": "2026년 AI는 자본주의 하의 윤리적 소비가 불가능한 순간에 도달했다"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
-   "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
-   "publishedAt": "2026-12-25T15:00:00+00:00",
-   "title_ko": "둠, 듀크 Nukem 등의 크리에이터들이 나누는 가장 깊은 PC 게이밍 크리스마스 추억"
+   "title_ko": "파라라이브스는 오랜만에 마음에 든 시뮬레이션 게임으로 장르의 희망이 됨"
   },
   {
    "source": "4Gamer",
@@ -2451,15 +2719,7 @@
    "title": "「ペルソナ4 リバイバル」，雪の日に流れる楽曲「SNOWFLAKES -Revival-」の先行配信を開始。リリックビデオも公開",
    "url": "https://www.4gamer.net/games/918/G091829/20261225073/",
    "publishedAt": "2026-12-25T14:26:44+00:00",
-   "title_ko": "페르소나 4 리바이발, 눈 오는 날 흐르는 악곡 'SNOWFLAKES -Revival-' 선행 배포 개시"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
-   "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
-   "publishedAt": "2026-12-25T14:00:00+00:00",
-   "title_ko": "PC 게이머 하드웨어 어워즈: 2026년 최고의 PC 컨트롤러는 GameSir Nova Lite 2"
+   "title_ko": "페르소나 4 리바이브럴, 눈 오는 날의 곡 'SNOWFLAKES -Revival-' 선행配信 시작"
   },
   {
    "source": "4Gamer",
@@ -2467,7 +2727,7 @@
    "title": "日本のインディーゲームをSteam特設ページで紹介。「JAPAN INDIE GAME 祭」に出展する発売済みの国産インディーゲームの募集がスタート",
    "url": "https://www.4gamer.net/games/991/G999101/20261225071/",
    "publishedAt": "2026-12-25T13:00:19+00:00",
-   "title_ko": "일본 인디게임을 Steam 특설 페이지에서 소개, 참가작 모집 시작"
+   "title_ko": "일본 인디 게임을 스팀 특설 페이지에서 소개하는 행사 출품작 모집 시작"
   },
   {
    "source": "4Gamer",
@@ -2475,15 +2735,7 @@
    "title": "フロム・ソフトウェア，お年玉くじ付きニューイヤーカードの登録受付を開始。絵柄は「The Duskbloods」「ARMORED CORE PRISONER'S VIGIL」の2種類",
    "url": "https://www.4gamer.net/games/897/G089770/20261225070/",
    "publishedAt": "2026-12-25T12:26:30+00:00",
-   "title_ko": "프롬 소프트웨어, 'The Duskbloods'와 'ARMORED CORE PRISONER'S VIGIL' 뉴이어 카드 등록受付 개시"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-   "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
-   "publishedAt": "2026-12-25T12:00:00+00:00",
-   "title_ko": "PC 게이머 하드웨어 어워즈: 2026년 최고의 게이밍 노트북은 Razer Blade 16"
+   "title_ko": "프롬 소프트웨어, 'The Duskbloods' 등 연하장 등록受付 시작"
   },
   {
    "source": "4Gamer",
@@ -2491,7 +2743,7 @@
    "title": "PC＆スマホで遊べる「麻雀ファイトガール」の“コナステ版”が制作決定。事前登録特典の一部はアーケード版ですぐに使える",
    "url": "https://www.4gamer.net/games/070/G107047/20261225067/",
    "publishedAt": "2026-12-25T11:49:44+00:00",
-   "title_ko": "PC 및 스마트폰으로 즐기는 '마종 파이트 걸'의 콘스테판 제작 결정"
+   "title_ko": "PC 및 모바일로 즐기는 '마종 파이트 걸' 콘스테판 제작 결정"
   },
   {
    "source": "4Gamer",
@@ -2499,7 +2751,7 @@
    "title": "かわいくて少し不穏なゴシック探索ADV「絶滅博物館でお茶会を」，体験版をSteamで公開。主人公と謎の少女が不思議な世界を巡る",
    "url": "https://www.4gamer.net/games/035/G103501/20261225045/",
    "publishedAt": "2026-12-25T10:42:22+00:00",
-   "title_ko": "귀엽고 조금 불온한 고딕 탐색 ADV '절멸박물관에서 다과회를' 체험판 스팀 공개"
+   "title_ko": "고딕 탐색 ADV '절멸 박물관에서 다과회를' 스팀 체험판 공개"
   },
   {
    "source": "4Gamer",
@@ -2507,7 +2759,7 @@
    "title": "ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた",
    "url": "https://www.4gamer.net/games/041/G104119/20261222011/",
    "publishedAt": "2026-12-25T10:39:55+00:00",
-   "title_ko": "로그라이트 액션 '봉신연의 역명승천' 잼페스타 2027 세계 최초 시뢰"
+   "title_ko": "로그라이트 액션 '봉신연희 역명승천' 잼페스타 2027 세계 최초 시연"
   },
   {
    "source": "4Gamer",
@@ -2515,7 +2767,7 @@
    "title": "「ぷよクエ」， “ゆくぷよくるぷよキャンペーン”を開催",
    "url": "https://www.4gamer.net/games/202/G020261/20261225051/",
    "publishedAt": "2026-12-25T10:32:11+00:00",
-   "title_ko": "푸요푸요 퀘스트, '유쿠푸요쿠루푸요 캠페인' 개최"
+   "title_ko": "뿌요뿌요 퀘스트, 연말연시 캠페인 개최"
   },
   {
    "source": "4Gamer",
@@ -2523,63 +2775,7 @@
    "title": "にじさんじ「ChroNoiR」のニューシングル「白夜城」が2027年1月27日発売決定。店舗別特典も発表",
    "url": "https://www.4gamer.net/games/004/G100451/20261225053/",
    "publishedAt": "2026-12-25T10:28:52+00:00",
-   "title_ko": "니지산지 'ChroNoiR' 뉴 싱글 '백야성' 2027년 1월 27일 발매 결정"
-  },
-  {
-   "source": "4Gamer",
-   "lang": "ja",
-   "title": "実写群像劇ADV「シブヤスクランブルストーリーズ」，クラウドファンディングの支援額が開始7日目に1000万円突破。累計1億4000万円を超え，国内の完全新作ゲーム開発で最高記録を更新",
-   "url": "https://www.4gamer.net/games/905/G090534/20261225049/",
-   "publishedAt": "2026-12-25T10:28:29+00:00",
-   "title_ko": "실사 군상극 ADV, 클라우드 펀딩 지원액 1억 4천만 원 돌파"
-  },
-  {
-   "source": "4Gamer",
-   "lang": "ja",
-   "title": "「チェンクロ」，メインストーリー「ミレニアムの未来 III」を追加",
-   "url": "https://www.4gamer.net/games/223/G022384/20261225048/",
-   "publishedAt": "2026-12-25T10:01:38+00:00",
-   "title_ko": "체인 크로니클, 메인 스토리 '미​레니엄의 미래 III' 추가"
-  },
-  {
-   "source": "4Gamer",
-   "lang": "ja",
-   "title": "心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる。一人称視点の3Dホラーゲーム「怖録」，早期アクセスを開始",
-   "url": "https://www.4gamer.net/games/070/G107045/20261225043/",
-   "publishedAt": "2026-12-25T09:42:30+00:00",
-   "title_ko": "심령계 스트리머로서 도시전설의 진상을 확인하는 3D 호러 게임 '고록' 얼리 액세스 개시"
-  },
-  {
-   "source": "4Gamer",
-   "lang": "ja",
-   "title": "「ガーディアンヒーローズ」「ダイナマイト刑事」のサウンドトラックが配信中",
-   "url": "https://www.4gamer.net/games/991/G999109/20261225040/",
-   "publishedAt": "2026-12-25T09:41:51+00:00",
-   "title_ko": "가디언 히어로즈, 다나마이트 형사 사운드트랙 배포 중"
-  },
-  {
-   "source": "4Gamer",
-   "lang": "ja",
-   "title": "「P5X」，Ver.5.1アップデートで「P3R」のエリザベスが登場",
-   "url": "https://www.4gamer.net/games/693/G069335/20261225039/",
-   "publishedAt": "2026-12-25T09:29:03+00:00",
-   "title_ko": "P5X, Ver.5.1 업데이트로 P3R의 엘리자베스 등장"
-  },
-  {
-   "source": "4Gamer",
-   "lang": "ja",
-   "title": "「WePlay Expo JAPAN 2027」，「インディー出展」のエントリー受付を開始",
-   "url": "https://www.4gamer.net/games/991/G999110/20261225035/",
-   "publishedAt": "2026-12-25T09:25:18+00:00",
-   "title_ko": "WePlay Expo JAPAN 2027, 인디 출전 엔트리 접수 개시"
-  },
-  {
-   "source": "4Gamer",
-   "lang": "ja",
-   "title": "Switch2用ゲームパッドやPC用レバーレスコントローラが入ったホリの福袋3種類の予約受付を開始。各150セット限定",
-   "url": "https://www.4gamer.net/games/999/G999902/20261225037/",
-   "publishedAt": "2026-12-25T09:22:40+00:00",
-   "title_ko": "Switch2용 게임패드 등 포함 호리 복주머니 3종 예약 접수 개시"
+   "title_ko": "니지산지 'ChroNoiR' 새 싱글 '백야성' 2027년 1월 27일 발매 결정"
   },
   {
    "source": "Eurogamer",
@@ -2587,7 +2783,7 @@
    "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
    "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
    "publishedAt": "2026-12-25T08:00:00+00:00",
-   "title_ko": "연휴 기간 동안 우리가 플레이할 게임들"
+   "title_ko": "이번 연말 연시에 플레이할 추천 게임 소개"
   },
   {
    "source": "게임메카",
@@ -2597,75 +2793,12 @@
    "publishedAt": "2026-12-25T05:40:30+00:00"
   },
   {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "웹 MMORPG 골렘리치 1월 공개 테스트 진행",
-   "url": "https://www.gamemeca.com/view.php?gid=1786378",
-   "publishedAt": "2026-12-25T05:37:50+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "길 잃은 손님 데려오는 웹 RPG '던전에서 주워 왔다' 공개",
-   "url": "https://www.gamemeca.com/view.php?gid=1786377",
-   "publishedAt": "2026-12-25T05:35:50+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "지브리 풍 경영시뮬 '호텔 갤럭틱' 2027년 1월 정식 출시",
-   "url": "https://www.gamemeca.com/view.php?gid=1786375",
-   "publishedAt": "2026-12-25T05:29:34+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "2008년 겨울 배경, 공포 웹브라우저 게임 '토샤' 무료 공개",
-   "url": "https://www.gamemeca.com/view.php?gid=1786376",
-   "publishedAt": "2026-12-25T05:27:22+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "보디빌딩 도핑 검사 시뮬레이터 '내티 오어 낫' 공개",
-   "url": "https://www.gamemeca.com/view.php?gid=1786374",
-   "publishedAt": "2026-12-25T05:24:33+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "콜로니 생존게임 '월 월드 스트래티지' 디펜스 모드 추가",
-   "url": "https://www.gamemeca.com/view.php?gid=1786373",
-   "publishedAt": "2026-12-25T05:20:44+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "블록 빨아들여 그림 찾아내는 퍼즐게임 '모츠' 출시",
-   "url": "https://www.gamemeca.com/view.php?gid=1786372",
-   "publishedAt": "2026-12-25T05:10:40+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "요괴 깃든 카드로 겨루는 '잔향' 글로벌 앞서 해보기 시작",
-   "url": "https://www.gamemeca.com/view.php?gid=1786371",
-   "publishedAt": "2026-12-25T05:09:17+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "[이구동성] 엔씨의 선수교체",
-   "url": "https://www.gamemeca.com/view.php?gid=1786325",
-   "publishedAt": "2026-12-25T04:06:00+00:00"
-  },
-  {
    "source": "GameLook",
    "lang": "zh",
    "title": "AI智能体TapTap制造“11个月催生2.2万款游戏”！赵天一：数百款收入破万元",
    "url": "http://www.gamelook.com.cn/2026/12/609630/",
    "publishedAt": "2026-12-25T03:49:29+00:00",
-   "title_ko": "AI 에이전트 TapTap, 11개월 만에 2.2만 개 게임 생산"
+   "title_ko": "AI 에이전트 TapTap으로 11개월간 2.2만 개 게임 제작, 수백 개 매출 1만 위안 돌파"
   },
   {
    "source": "GameLook",
@@ -2673,7 +2806,7 @@
    "title": "买量大佬发力！点点第四款休闲SLG出炉，三七下场3D消除",
    "url": "http://www.gamelook.com.cn/2026/12/609528/",
    "publishedAt": "2026-12-25T03:40:19+00:00",
-   "title_ko": "점점 치열해지는 마케팅, 텐센트와 37게임즈의 캐주얼 및 3D 매치 시장 진입"
+   "title_ko": "삼칠 등 대형사들의 3D 캐주얼 SLG 및 3D 퍼즐 진출"
   },
   {
    "source": "GameLook",
@@ -2681,99 +2814,35 @@
    "title": "《三体短篇集：平行之境》动画剧集发布，网友热议：“有爱死机那味儿”！",
    "url": "http://www.gamelook.com.cn/2026/12/609566/",
    "publishedAt": "2026-12-25T02:10:09+00:00",
-   "title_ko": "삼체 단편집: 평행지경 애니메이션 시리즈 공개"
+   "title_ko": "삼체 단편집: 평행지경 애니메이션 시리즈 공개에 대한 유저 반응"
   },
   {
    "source": "GameLook",
    "lang": "zh",
    "title": "字节下场 AI 3D模型生成！朱诗敏：Seed3D 3.0如何搞定3D美术资产生成？",
    "url": "http://www.gamelook.com.cn/2026/12/609516/",
-   "publishedAt": "2026-12-25T01:55:30+00:00",
-   "title_ko": "바이트댄스, AI 3D 모델 생성 기술 'Seed3D 3.0' 공개"
+   "publishedAt": "2026-12-25T01:55:30+00:00"
   },
   {
    "source": "GameLook",
    "lang": "zh",
    "title": "三角洲爆红，天美J3总经理姚远：“每天花一小时逛社区，核心玩家要认真对待”",
    "url": "http://www.gamelook.com.cn/2026/12/609505/",
-   "publishedAt": "2026-12-25T01:26:41+00:00",
-   "title_ko": "델타포스 대흥행, 텐센트 J3 매니저 '매일 커뮤니티를 살펴라'"
+   "publishedAt": "2026-12-25T01:26:41+00:00"
   },
   {
    "source": "GameLook",
    "lang": "zh",
    "title": "AI摧毁线上电竞？Cygame《影之诗》防AI作弊，强制选手“直播身体手部操作”",
    "url": "http://www.gamelook.com.cn/2026/12/609617/",
-   "publishedAt": "2026-12-25T01:02:53+00:00",
-   "title_ko": "AI가 온라인 이스포츠를 파괴하는가? 사이게임즈 그림스, 생방송 손동작 인증 도입"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "프로그래밍 지식 필요, 병렬 잭라이크 퍼즐 'PAC' 스팀 출시",
-   "url": "https://www.gamemeca.com/view.php?gid=1786368",
-   "publishedAt": "2026-12-25T00:24:27+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "뒤엉킨 전선 푸는 협동 배선복구 '언탱글 디 인터넷' 화제",
-   "url": "https://www.gamemeca.com/view.php?gid=1786363",
-   "publishedAt": "2026-12-25T00:20:45+00:00"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "캡콤 사장 \"창작 핵심은 인간의 영역, AI 결과물 안 넣는다\"",
-   "url": "https://www.gamemeca.com/view.php?gid=1786359",
-   "publishedAt": "2026-12-25T00:17:57+00:00"
+   "publishedAt": "2026-12-25T01:02:53+00:00"
   },
   {
    "source": "GameLook",
    "lang": "zh",
    "title": "与玩家一年共筑之后《传奇世界重制版》今日正式上线",
    "url": "http://www.gamelook.com.cn/2026/12/609606/",
-   "publishedAt": "2026-12-25T00:16:19+00:00",
-   "title_ko": "전설의 세계 리메이크 버전 오늘 공식 출시"
-  },
-  {
-   "source": "게임메카",
-   "lang": "ko",
-   "title": "'누가·어디서·무엇을' 랜덤으로 정하는 '슬롯 인카운터' 출시",
-   "url": "https://www.gamemeca.com/view.php?gid=1786367",
-   "publishedAt": "2026-12-25T00:13:17+00:00"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-   "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-   "publishedAt": "2026-12-24T22:17:16+00:00",
-   "title_ko": "패스 오브 엑자일 2의 카루이 진영, 대규모 부패 무기 공개"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-   "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-   "publishedAt": "2026-12-24T22:02:10+00:00",
-   "title_ko": "페이블 4 개발진, 시뮬레이션 요소를 파괴하는 플레이를 지지"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-   "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-   "publishedAt": "2026-12-24T21:55:31+00:00",
-   "title_ko": "구스타프 코토르 리메이크, 규모가 너무 커서 5년이 걸렸다"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "Fortnite players get another $48 million in refunds from the US government",
-   "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-   "publishedAt": "2026-12-24T19:33:04+00:00",
-   "title_ko": "포트나이트 플레이어, 미국 정부로부터 4,800만 달러 환불"
+   "publishedAt": "2026-12-25T00:16:19+00:00"
   },
   {
    "source": "IGN",
@@ -2781,23 +2850,7 @@
    "title": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
    "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
    "publishedAt": "2026-12-24T18:26:12+00:00",
-   "title_ko": "페이블의 비싼 이혼 시스템으로 모든 NPC와 결혼하기 어려울 것"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-   "publishedAt": "2026-12-24T18:03:33+00:00",
-   "title_ko": "패스 오브 엑자일 2 리뷰: 현대 액션 RPG의 정점에 도달하다"
-  },
-  {
-   "source": "PC Gamer",
-   "lang": "en",
-   "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
-   "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
-   "publishedAt": "2026-12-24T18:00:00+00:00",
-   "title_ko": "스타워즈 갤럭틱 레이서 체험기"
+   "title_ko": "페이블은 이혼 비용이 너무 비싸 모든 NPC와 결혼하기 어려울 것"
   },
   {
    "source": "IGN",
@@ -2813,7 +2866,7 @@
    "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
    "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
    "publishedAt": "2026-12-24T13:17:00+00:00",
-   "title_ko": "존과 브렌다 로메로가 말하는 게임 산업 위기"
+   "title_ko": "존과 브렌다 로메로 부부의 게임 산업 위기 진단"
   },
   {
    "source": "Eurogamer",
@@ -2821,7 +2874,7 @@
    "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
    "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
    "publishedAt": "2026-12-24T12:41:10+00:00",
-   "title_ko": "캡콤 최근 성공의 비결은 우수한 QA"
+   "title_ko": "캡콤의 최근 성공 비결은 우수한 QA"
   },
   {
    "source": "Eurogamer",
@@ -2829,7 +2882,7 @@
    "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
    "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
    "publishedAt": "2026-12-24T12:40:10+00:00",
-   "title_ko": "생성형 AI 멀웨어 공격으로 ROM 사이트와 인디 게임 워크숍 페이지 피해"
+   "title_ko": "2026년 말 생성형 AI 악성코드 공격으로 ROM 사이트 및 인디 게임 워크숍 피해 발생"
   },
   {
    "source": "Eurogamer",
@@ -2837,7 +2890,7 @@
    "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
    "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
    "publishedAt": "2026-12-24T10:00:50+00:00",
-   "title_ko": "붉은 사막 스위치 2 출시 예정 및 펄어비스의 새로운 사막 MMO 개발"
+   "title_ko": "붉은 사막 스위치 2 출시 예정 및 펄어비스의 신규 사막 MMO 제작"
   },
   {
    "source": "Eurogamer",
@@ -2845,7 +2898,7 @@
    "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
    "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
    "publishedAt": "2026-12-24T10:00:00+00:00",
-   "title_ko": "파이어 엠블렘 포춘스 위브의 대사 하나가 플레이 방식을 바꾸다"
+   "title_ko": "파이어 엠블렘 포춘스 웨이브의 대사 하나가 게임 플레이 방식을 바꾸다"
   },
   {
    "source": "Eurogamer",
@@ -2853,7 +2906,7 @@
    "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
    "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
    "publishedAt": "2026-12-24T09:55:40+00:00",
-   "title_ko": "포트나이트 일부 플레이어 V-Buck 환불 수령"
+   "title_ko": "포트나이트, FTC 소송 결과로 일부 유저에게 V벅 환불 진행"
   },
   {
    "source": "GameLook",
@@ -2861,7 +2914,7 @@
    "title": "Steam 2026官方报告：玩家仅10%时间玩新游戏，两年下降33%；老游戏上升24%",
    "url": "http://www.gamelook.com.cn/2026/12/609494/",
    "publishedAt": "2026-12-24T04:44:22+00:00",
-   "title_ko": "스팀 2026 공식 보고서: 플레이어 신작 플레이 시간 10% 불과"
+   "title_ko": "스팀 2026년 보고서: 플레이어의 신작 플레이 시간 2년 만에 33% 감소, 구작은 24% 증가"
   },
   {
    "source": "GameLook",
@@ -2869,7 +2922,7 @@
    "title": "Cygames欲哭无泪：《赛马娘》《碧蓝幻想》停服半个月后恢复服务器",
    "url": "http://www.gamelook.com.cn/2026/12/609481/",
    "publishedAt": "2026-12-24T04:38:06+00:00",
-   "title_ko": "사이게임즈 우마무스메 및 그랑블루 판타지 서버 복구"
+   "title_ko": "사이게임즈, 우마무스메·그랑블루 판타지 반 달 만에 서버 복구"
   },
   {
    "source": "GameLook",
@@ -2877,7 +2930,7 @@
    "title": "《塞尔达传说》电影首支预告片发布：实景质感获玩家赞誉，加侬多夫选角惹争议",
    "url": "http://www.gamelook.com.cn/2026/12/609437/",
    "publishedAt": "2026-12-24T03:35:58+00:00",
-   "title_ko": "젤다의 전설 영화 첫 예고편 공개 및 캐스팅 논란"
+   "title_ko": "젤다의 전설 영화 첫 예고편 공개, 가농도프 캐스팅 논란"
   },
   {
    "source": "GameLook",
@@ -2885,7 +2938,7 @@
    "title": "轰动游戏圈！超级主播隐姓埋名4年做游戏，爆卖400万套、还拒绝TGA提名？",
    "url": "http://www.gamelook.com.cn/2026/12/609438/",
    "publishedAt": "2026-12-24T03:04:00+00:00",
-   "title_ko": "슈퍼 스트리머가 숨겨진 4년 동안 게임 제작, 400만 장 판매"
+   "title_ko": "4년간 정체를 숨기고 게임을 개발해 400만 장을 판매한 슈퍼 스트리머"
   },
   {
    "source": "GameLook",
@@ -2893,7 +2946,7 @@
    "title": "案例太真！巨人CDO朱永明：AI数字员工涌入公司，如何熬过混乱构建新秩序？",
    "url": "http://www.gamelook.com.cn/2026/12/609417/",
    "publishedAt": "2026-12-24T02:00:37+00:00",
-   "title_ko": "AI 디지털 직원의 회사 유입과 새로운 질서 구축"
+   "title_ko": "AI 디지털 사원이 회사에 유입될 때 새로운 질서를 구축하는 방법"
   },
   {
    "source": "GameLook",
@@ -2901,7 +2954,7 @@
    "title": "鹰角开拓芯投资总监：每年看上千项目，AI时代“厉害的人会更厉害”！",
    "url": "http://www.gamelook.com.cn/2026/12/609412/",
    "publishedAt": "2026-12-24T01:52:15+00:00",
-   "title_ko": "하늘뿔 투자 총괄이 말하는 AI 시대 인재의 중요성"
+   "title_ko": "매년 수천 개 프로젝트를 보는 鹰角投資 총괄의 AI 시대 인재론"
   },
   {
    "source": "GameLook",
@@ -2909,7 +2962,7 @@
    "title": "米哈游UE5旗舰定名《雨之城》，都市开放世界“压轴之作”挑战有多大？",
    "url": "http://www.gamelook.com.cn/2026/12/609400/",
    "publishedAt": "2026-12-24T01:48:27+00:00",
-   "title_ko": "미호요 UE5 오픈월드 신작 '우의 도시' 도전 과제"
+   "title_ko": "미호요 UE5 플래그십 '우의성' 도시 오픈월드 개발의 도전 과제"
   },
   {
    "source": "IGN",
@@ -2917,7 +2970,7 @@
    "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
    "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
    "publishedAt": "2026-12-24T01:35:01+00:00",
-   "title_ko": "레고 레이서 출시 27년 만에 신규 트랙 추가"
+   "title_ko": "출시 27년 만에 신규 트랙을 추가한 레고 레이서즈"
   },
   {
    "source": "IGN",
@@ -2925,7 +2978,7 @@
    "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
    "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
    "publishedAt": "2026-12-23T23:15:34+00:00",
-   "title_ko": "모던 워페어 4의 콜 오브 듀티 성장세"
+   "title_ko": "모던 워페어 4로 연이은 성장을 이뤄낸 콜 오브 듀티"
   },
   {
    "source": "IGN",
@@ -2933,7 +2986,7 @@
    "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
    "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
    "publishedAt": "2026-12-23T22:49:53+00:00",
-   "title_ko": "GTA 6가 포르자 지평을 넘어선 5가지 방법"
+   "title_ko": "GTA 6가 포르자보다 뛰어난 5가지 요소"
   },
   {
    "source": "Eurogamer",
@@ -2941,7 +2994,7 @@
    "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
    "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
    "publishedAt": "2026-12-23T20:58:00+00:00",
-   "title_ko": "파이널 판타지 7 리벨레이션, 플레이어 가이드 빈도 조절 허용"
+   "title_ko": "파이널 판타지 7 레벨레이션, 플레이어에게 가이드 빈도 선택권 제공"
   },
   {
    "source": "IGN",
@@ -2949,7 +3002,7 @@
    "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
    "url": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
    "publishedAt": "2026-12-23T20:56:22+00:00",
-   "title_ko": "와우 레이드 리더가 세계 최초 처치를 위해 AI를 사용하는 방법"
+   "title_ko": "와우 레이드 리더가 세계 최초 클리어 경쟁을 위해 AI를 활용하는 방법"
   },
   {
    "source": "IGN",
@@ -2957,55 +3010,49 @@
    "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
    "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
    "publishedAt": "2026-12-23T20:45:25+00:00",
-   "title_ko": "레지던트 이블 리퀴엠 DLC에 크리스 레드필드 등장 여부"
+   "title_ko": "레지던트 이블 레퀴엠 DLC에서 크리스 레드필드를 플레이하기 어려운 이유"
   },
   {
    "source": "IGN",
    "lang": "en",
    "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
    "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
-   "publishedAt": "2026-12-23T20:40:43+00:00",
-   "title_ko": "GTA 6 루시아 배우, 트래비스 스콧 뮤직비디오 출연"
+   "publishedAt": "2026-12-23T20:40:43+00:00"
   },
   {
    "source": "IGN",
    "lang": "en",
    "title": "Silver Palace Quick Review",
    "url": "https://www.ign.com/articles/silver-palace-quick-review",
-   "publishedAt": "2026-12-23T19:00:00+00:00",
-   "title_ko": "실버 팰리스 간략 리뷰"
+   "publishedAt": "2026-12-23T19:00:00+00:00"
   },
   {
    "source": "Eurogamer",
    "lang": "en",
    "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
    "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-   "publishedAt": "2026-12-23T18:53:00+00:00",
-   "title_ko": "할로 나이트 실크송 두 번째 무료 확장팩 '스틸슬레이어' 내년 출시"
+   "publishedAt": "2026-12-23T18:53:00+00:00"
   },
   {
    "source": "IGN",
    "lang": "en",
    "title": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It 'Has to Blow People Away'",
    "url": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
-   "publishedAt": "2026-12-23T18:17:30+00:00",
-   "title_ko": "쥬라기 공원 서바이벌 개발 지연 이유"
+   "publishedAt": "2026-12-23T18:17:30+00:00"
   },
   {
    "source": "Eurogamer",
    "lang": "en",
    "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
    "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-   "publishedAt": "2026-12-23T18:09:30+00:00",
-   "title_ko": "스타워즈 코토르 2 리바이벌 가능성 높음"
+   "publishedAt": "2026-12-23T18:09:30+00:00"
   },
   {
    "source": "IGN",
    "lang": "en",
    "title": "Can Final Fantasy 7 Revelation Do the Great Original Story Justice?",
    "url": "https://www.ign.com/articles/can-final-fantasy-7-revelation-do-the-great-original-story-justice",
-   "publishedAt": "2026-12-23T18:00:00+00:00",
-   "title_ko": "파이널 판타지 7 리벨레이션이 원작 스토리를 정의할 수 있을까"
+   "publishedAt": "2026-12-23T18:00:00+00:00"
   },
   {
    "source": "IGN",
@@ -3022,13 +3069,6 @@
    "publishedAt": "2026-12-23T16:40:17+00:00"
   },
   {
-   "source": "IGN",
-   "lang": "en",
-   "title": "Metro 2039: Meet Hunter Fuhrer, the Big Bad of the Upcoming FPS Sequel – IGN First",
-   "url": "https://www.ign.com/articles/metro-2039-meet-hunter-fuhrer-the-big-bad-of-the-upcoming-fps-sequel-ign-first",
-   "publishedAt": "2026-12-23T15:00:00+00:00"
-  },
-  {
    "source": "Eurogamer",
    "lang": "en",
    "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
@@ -3041,13 +3081,6 @@
    "title": "Happy holidays from GamesIndustry.biz",
    "url": "https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1",
    "publishedAt": "2026-12-23T13:06:30+00:00"
-  },
-  {
-   "source": "IGN",
-   "lang": "en",
-   "title": "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone",
-   "url": "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai",
-   "publishedAt": "2026-12-23T13:00:34+00:00"
   },
   {
    "source": "Eurogamer",
@@ -3071,32 +3104,11 @@
    "publishedAt": "2026-12-23T10:00:00+00:00"
   },
   {
-   "source": "Eurogamer",
-   "lang": "en",
-   "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-   "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-   "publishedAt": "2026-12-23T09:57:10+00:00"
-  },
-  {
-   "source": "Eurogamer",
-   "lang": "en",
-   "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
-   "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-   "publishedAt": "2026-12-23T09:37:00+00:00"
-  },
-  {
    "source": "GamesIndustry.biz",
    "lang": "en",
    "title": "Do game subscription platforms owe developers more? | Opinion",
    "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
    "publishedAt": "2026-12-23T09:00:00+00:00"
-  },
-  {
-   "source": "GameLook",
-   "lang": "zh",
-   "title": "腾讯光子：LAP拉普，AI×3D 场景全链路资产生成实践",
-   "url": "http://www.gamelook.com.cn/2026/12/609361/",
-   "publishedAt": "2026-12-23T04:42:18+00:00"
   },
   {
    "source": "GameSpot",
@@ -3115,15 +3127,15 @@
   {
    "source": "GamesIndustry.biz",
    "lang": "en",
-   "title": "New satirical comedy based on Bungie's development of Halo in the works",
-   "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+   "title": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
+   "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
    "publishedAt": "2026-12-22T09:00:00+00:00"
   },
   {
    "source": "GamesIndustry.biz",
    "lang": "en",
-   "title": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
-   "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
+   "title": "New satirical comedy based on Bungie's development of Halo in the works",
+   "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
    "publishedAt": "2026-12-22T09:00:00+00:00"
   },
   {
@@ -3274,13 +3286,6 @@
    "publishedAt": "2026-12-18T13:34:20+00:00"
   },
   {
-   "source": "GamesIndustry.biz",
-   "lang": "en",
-   "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
-   "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
-   "publishedAt": "2026-12-18T11:22:30+00:00"
-  },
-  {
    "source": "GameSpot",
    "lang": "en",
    "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
@@ -3291,131 +3296,148 @@
  "insights": {
   "highlights": [
    {
-    "text": "한국 유튜브에서는 e스포츠 리그인 SLL Winter 결승진출전과 리니지M, 메이플스토리 등의 하드코어 장르 콘텐츠가 꾸준히 상위권을 유지하고 있다.",
+    "text": "브롤스타즈가 글로벌 유튜브 인기 순위 최상위를 독점하며 배틀패스 및 이벤트 관련 콘텐츠로 전 세계적인 화력을 지속하고 있다.",
     "news_refs": []
    },
    {
-    "text": "일본에서는 VCR 프로젝트의 GTA와 마인크래프트 스트리밍 콘텐츠가 며칠째 압도적인 화제성을 기록하고 있다.",
+    "text": "일본 지역에서는 VCR GTA 등 스트리머 대형 합동 서버 이벤트가 지속적으로 막바지 화제성을 이어가며 영상 플랫폼을 장악하고 있다.",
     "news_refs": []
    },
    {
-    "text": "중국 빌리빌리에서는 붕괴: 스타레일, 绝区零(절구제로), 鸣潮(명조) 등 주요 서브컬처 타이틀의 고퀄리티 애니메이션 및 PV 영상이 장기간 반복 노출되고 있다.",
-    "news_refs": []
-   },
-   {
-    "text": "글로벌 시장에서는 로블록스 기반의 시뮬레이터 및 크리스마스 파티 게임 콘텐츠와 함께 《Path of Exile 2》 리뷰 및 업데이트 소식이 주목받고 있다.",
+    "text": "스팀의 2026년 공식 보고서에서 신작 점유율 하락과 구작 점유율 상승 데이터가 확인되며 라이브 서비스 및 롱테일 운영의 중요성이 대두되고 있다.",
     "news_refs": [
-     52
+     67
     ]
+   },
+   {
+    "text": "중국 시장에서는 대형 서브컬처 IP들의 애니메이션 단편 및 버전 PV가 지속적인 팬덤 반응을 유도하고 있다.",
+    "news_refs": []
    }
   ],
   "regional": {
    "KR": {
-    "summary": "SLL Winter 결승진출전 관련 e스포츠 영상과 리니지M, 메이플스토리 등 대형 IP의 도전 콘텐츠가 지속적으로 인기를 끌고 있다.",
+    "summary": "로스트아크, 마인크래프트, 리니지M 등 기존 주요 IP의 방송 및 대형 업데이트, 그리고 '술 마시는 게임'류의 인디/스팀 타이틀 방송 콘텐츠가 인기를 끌고 있다.",
     "tags": [
+     "로스트아크",
+     "마인크래프트",
      "리니지M",
-     "메이플스토리",
-     "SLL Winter",
-     "치지직"
+     "인디게임"
     ]
    },
    "NA": {
-    "summary": "로블록스 플랫폼 기반의 시뮬레이터 및 펫 육성 게임과 마인크래프트 변형 콘텐츠, 브롤스타즈 애니메이션이 상위권을 차지하고 있다.",
+    "summary": "브롤스타즈 신규 배틀패스, 클래시 로얄, 포켓몬, 로블록스 등 캐주얼 및 멀티플레이어 경쟁작 관련 영상이 상위권을 형성하고 있다.",
     "tags": [
-     "Roblox",
-     "Minecraft",
-     "Brawl Stars",
-     "Goose Goose Duck"
+     "브롤스타즈",
+     "클래시로얄",
+     "로블록스",
+     "포켓몬"
     ]
    },
    "JP": {
-    "summary": "VCR 스토리 이벤트 내 GTA와 마인크래프트 스트리밍 콘텐츠가 수일째 지속적인 조회수를 기록하며 화제를 모으고 있다.",
+    "summary": "VCR GTA 스트리머 서버 시리즈의 피날레와 함께 우마娘, 프로스피A, 프로젝트 세카이 등 모바일 IP들의 연말 이벤트 및 방송이 주목받고 있다.",
     "tags": [
      "GTA",
-     "Minecraft",
-     "VCR STORY",
-     "홀로라이브"
+     "우마무스메",
+     "프로젝트세카이",
+     "스트리머"
     ]
    },
    "CN": {
-    "summary": "호요버스와 쿠로게임즈의 주요 라이브 서비스 게임 애니메이션 및 PV가 연속으로 상위 화제성을 독점하고 있다.",
+    "summary": "붕괴: 스타레일, 젠레스 존 제로, 명조 등 주요 서브컬처 타이틀의 고품질 애니메이션 단편 및 버전 PV가 빌리빌리 상위권을 유지하고 있다.",
     "tags": [
-     "붕괴 스타레일",
-     "절구제로",
+     "붕괴스타레일",
+     "젠레스존제로",
      "명조",
      "빌리빌리"
     ]
    },
    "common": {
-    "summary": "샌드박스 플랫폼(로블록스, 마인크래프트)과 대형 멀티플레이어 타이틀이 서구권과 일본에서 지속적인 스트리밍 수요를 형성하고 있다.",
+    "summary": "브롤스타즈의 무료 배틀패스 플러스 관련 영상이 한국을 제외한 북미, 캐나다, 일본 등 글로벌 다수 지역의 유튜브 인기 동영상 상위권에 동시 진입했다.",
     "tags": [
-     "Roblox",
-     "Minecraft",
-     "스트리밍"
+     "브롤스타즈",
+     "글로벌트렌드"
     ]
    }
   },
   "news_brief": {
    "KR": {
     "summary": [
-     "에픽게임즈 스토어에서 데스루프가 24시간 동안 무료로 배포되었다.",
-     "호러 웹브라우저 게임 '토샤' 및 3D 대전 게임 '아스트라야' 데모가 공개되었다.",
-     "지브리풍 경영 시뮬레이션 '호텔 갤럭틱'이 2027년 1월 정식 출시를 앞두고 있다."
+     "SOOP이 내년 콘텐츠 및 이벤트 지원을 총 120억 원으로 확대한다고 밝혔다.",
+     "카콤이 바이오하자드 레퀴엠 스팀판의 데누보 보안을 삭제했다.",
+     "섀도우버스가 AI 부정행위 방지를 위해 대회 참가자의 신체 및 수부 조작 촬영을 의무화했다."
     ],
     "tags": [
-     "에픽게임즈",
-     "데스루프",
-     "호텔 갤럭틱",
-     "인디게임"
+     "SOOP",
+     "바이오하자드",
+     "섀도우버스",
+     "e스포츠"
     ]
    },
    "NA": {
     "summary": [
-     "PC 게이머들이 연말 박싱데이 할인 기간과 관련 하드웨어 어워즈 수상작들을 주목하고 있다.",
-     "패스 오브 엑자일 2가 현대 액션 RPG의 정점으로 평가받으며 긍정적인 리뷰를 기록하고 있다.",
-     "세이버 인터랙티브 CEO가 KOTOR 리메이크와 쥬라기 공원 개발 상황에 대해 언급했다."
+     "PC 게이머가 2026년 최고의 게임 10선과 하드웨어 어워드 결과를 발표했다.",
+     "에픽게임즈 스토어가 데스루프를 24시간 무료 배포했다.",
+     "인텔 코어 울트라 7 270K 플러스가 2026년 최고의 게이밍 CPU로 선정됐다."
     ],
     "tags": [
-     "Path of Exile 2",
-     "PC Gamer",
-     "KOTOR",
-     "하드웨어"
+     "PC게이머",
+     "에픽게임즈",
+     "하드웨어",
+     "어워드"
     ]
    },
    "JP": {
     "summary": [
-     "실사 군상극 ADV '시브ヤスクランブルストーリーズ'가 클라우드 펀딩 1억 4천만 원을 돌파하며 국내 완전新作 개발 기록을 경신했다.",
-     "프롬 소프트웨어가 '더 더스크블러드'와 '아머드 코어' 일러스트가 담긴 뉴이어 카드 등록을 시작했다.",
-     "페르소나4 리바이발의 'SNOWFLAKES -Revival-' 음원 선행 배포가 시작되었다."
+     "기동전사 건담 RG XARX-ZERO 애니메이션이 2027년 4월 방영을 확정하고 신작 게임과 세계관을 공유한다.",
+     "사이게임즈의 프리코네 페스 2027이 내년 2월 온라인 개최를 발표했다.",
+     "프롬 소프트웨어가 The Duskbloods 등이 담긴 연하장 등록을 시작했다."
     ],
     "tags": [
-     "시부야스크란블",
-     "프롬 소프트웨어",
-     "페르소나4",
-     "4Gamer"
+     "건담",
+     "프린세스커넥트",
+     "프롬소프트웨어",
+     "애니메이션"
     ]
    },
    "CN": {
     "summary": [
-     "스팀 2026 공식 보고서에 따르면 플레이어의 신작 플레이 비중이 감소하고 노장 게임 비중이 증가했다.",
-     "사이게임즈의 '우마무스메'와 '그랑블루 판타지'가 서비스 중단 반 달 만에 서버를 재개했다.",
-     "텐센트와 넷이즈 등 주요 대형사의 AI 에이전트 활용 및 3D 모델 생성 기술 도입 사례가 공유되었다."
+     "텐센트 기술 및 바이트댄스의 Seed3D 3.0 등 AI 기반 3D 모델 생성 및 게임 개발 툴 활용 사례가 조명받고 있다.",
+     "스팀 2026 공식 보고서에서 플레이어의 신작 플레이 시간이 감소하고 구작 비중이 증가한 트렌드가 확인됐다.",
+     "타이탄 등 대형 퍼블리셔의 신규 3D 캐주얼 SLG 및 3D消除 타이틀 출시가 이어지고 있다."
     ],
     "tags": [
-     "Steam",
-     "사이게임즈",
      "AI",
-     "GameLook"
+     "스팀보고서",
+     "텐센트",
+     "바이트댄스"
     ]
    }
   },
   "for_me": [
-   "스팀 2026 보고서 데이터에서 플레이어들이 신작보다 기존 라이브 서비스 및 노장 게임에 더 많은 시간을 소비하는 경향이 관찰되었다.",
-   "인디 및 중소 규모 개발사들이 스팀 인디 게임 제전이나 플랫폼 특설 페이지를 통해 초기 노출을 확보하는 사례가 다수 확인된다."
+   "스팀 공식 보고서 데이터에서 게이머의 신작 플레이 시간이 줄고 구작 점유율이 상승하는 롱테일 현상이 수치로 확인되었다.",
+   "AI 기반 3D 자산 생성 툴(Seed3D 등)과 에이전트를 활용한 개발 효율화 사례가 중국 개발 생태계에서 구체적인 수치와 함께 언급되고 있다.",
+   "대회 환경에서 AI 부정행위를 막기 위해 물리적 촬영을 의무화하는 등 e스포츠 운영 단에서 실질적인 대응책이 도입되고 있다."
   ],
-  "watchlist": [],
+  "watchlist": [
+   {
+    "keyword": "인디",
+    "note": "인디 게임 개발 관련해 5년간 혼자 개발한 픽셀 게임의 출시 소식 및 3동 베테랑의 AI 활용 개발 사례 뉴스가 관찰되었다."
+   },
+   {
+    "keyword": "로블록스",
+    "note": "북미 지역 유튜브 인기 영상 목록에 로블록스 관련 콘텐츠가 꾸준히 상위권을 유지하고 있다."
+   }
+  ],
   "model": "gemini-flash-lite-latest"
  },
- "watchlist_hits": [],
+ "watchlist_hits": [
+  {
+   "keyword": "인디",
+   "type": "news",
+   "title": "[인디言] 30년 아트 베테랑 \"AI가 두려워 AI와 만들었다\"",
+   "url": "https://www.gamemeca.com/view.php?gid=1786341",
+   "source": "게임메카"
+  }
+ ],
  "warnings": []
 }
